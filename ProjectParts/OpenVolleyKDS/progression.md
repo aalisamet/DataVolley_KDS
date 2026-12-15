@@ -80,3 +80,5 @@ Bu bölüm ilk simülatör kabulünü kaydeder. Analiz ve gerçek DVW pilotları
 - [x] v2.03 · Beş dosyada 828 ralli, 826 rotasyon, 1.141 hücum ve doğrudan pas bağları doğrulandı.
 
 - [x] v2.04 · HOME 02 için 1/5, 5/7 ve 9/34 payları doğrulandı. Eksik pencerede değişim hesaplanmıyor.
+
+- [x] v2.05 · Oyuncunun P1–P6 verimi ve ilk hücumları ayrıldı. P6 içinde iki hata ve eksik konum sınandı.

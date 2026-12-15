@@ -75,3 +75,9 @@ Python analiz ve izleyici testleri, Java paketleme ve iki pilotun tekrarı geçt
 HOME 02 için 1/5, 5/7 ve 9/34 payları doğrulandı. Eksik pencerede değişim hesaplanmıyor.
 
 Python analiz ve izleyici testleri, Java paketleme geçti. [Plan](../../../docs/V2-PLAN.md)
+
+## v2.05 · 2026-12-15
+
+Oyuncunun P1–P6 verimi ve ilk hücumları ayrıldı. P6 içinde iki hata ve eksik konum sınandı.
+
+Python analiz ve izleyici testleri, Java paketleme geçti. [Plan](../../../docs/V2-PLAN.md)

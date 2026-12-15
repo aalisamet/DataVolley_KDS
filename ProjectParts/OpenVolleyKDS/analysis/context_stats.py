@@ -76,3 +76,25 @@ def workload(rows, team, player):
         a, b = result['current']['rate'], result[key]['rate']
         result[key]['changePoints'] = None if None in (a, b) else 100 * (a - b)
     return result
+
+
+def player_rotations(rows, team, player):
+    groups = {str(k): Counter() for k in range(1, 7)}
+    groups['unknown'] = Counter()
+    for r, i, t in attempts(rows, team):
+        if t.get('playerId') != player:
+            continue
+        pos = str(r['setterPositionBefore'].get(team))
+        group = groups.get(pos, groups['unknown'])
+        group['attempts'] += 1
+        group[{'#': 'kills', '=': 'errors', '/': 'blocked'}.get(t['evaluationCode'], 'inPlay')] += 1
+        prior = r['touches'][:i]
+        initial = (r['servingTeam'] and r['servingTeam'] != team and prior
+                   and prior[0]['skill'] == 'SERVE' and prior[0]['team'] != team
+                   and any(x['skill'] == 'RECEPTION' for x in prior[1:])
+                   and all(x['team'] == team and x['skill'] in ('RECEPTION', 'SET') for x in prior[1:]))
+        group['firstAfterReception' if initial else 'other'] += 1
+    return {key: dict(attempts=c['attempts'], kills=c['kills'], errors=c['errors'], blocked=c['blocked'],
+                      firstAfterReception=c['firstAfterReception'], other=c['other'],
+                      efficiency=ratio(c['kills'] - c['errors'] - c['blocked'], c['attempts']))
+            for key, c in groups.items()}

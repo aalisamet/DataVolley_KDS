@@ -41,3 +41,16 @@ class QualityTests(unittest.TestCase):
         self.assertIsNone(workload(rows[:54], 'HOME', '02')['current']['rate'])
         self.assertIsNone(workload(rows[:55], 'HOME', '02')['previous']['rate'])
         self.assertIsNone(workload([dict(r, touches=[]) for r in rows[:66]], 'HOME', '02')['current']['rate'])
+
+    def test_rotations(self):
+        from context_stats import player_rotations
+        rows = pilot()[56:66]
+        p = player_rotations(rows, 'HOME', '02')
+        self.assertEqual((p['6']['errors'], p['6']['attempts'], p['6']['efficiency']), (2, 2, -1))
+        self.assertEqual(p['6']['firstAfterReception'], 2)
+        self.assertEqual(p['1']['other'], 1)
+        self.assertEqual(sum(v['attempts'] for v in p.values()), 5)
+        self.assertIsNone(p['4']['efficiency'])
+        r = dict(rows[-1], setterPositionBefore={})
+        self.assertEqual(player_rotations([r], 'HOME', '02')['unknown']['errors'], 1)
+        self.assertEqual(player_rotations([r], 'AWAY', '02')['unknown']['errors'], 0)
