@@ -21,6 +21,12 @@ function court() {
   }));
 }
 
+function attackStatus(analysis) {
+  const attacks = analysis.assessments.filter(a => a.type === 'EFFICIENCY_COLLAPSE');
+  if (!attacks.length) return 'Veri yetersiz';
+  return attacks.some(a => a.conditionMet) ? 'Eşik aşıldı' : 'Alarm yok';
+}
+
 function renderRows() {
   const selected = byId('only').checked ? state.rows.filter(row => row.analysis.anomalous) : state.rows;
   byId('rows').replaceChildren(...selected.slice().reverse().map(({rally, analysis}) => {
@@ -29,10 +35,11 @@ function renderRows() {
     const button = document.createElement('button');
     button.type = 'button';
     button.textContent = '#' + rally.sequence;
-    button.onclick = () => {byId('detail').textContent = JSON.stringify({rally, analysis}, null, 2);};
+    button.onclick = () => {byId('detail').textContent = JSON.stringify({model:state.model, rally, analysis}, null, 2);};
     tr.insertCell().append(button);
     for (const val of [rally.setNumber, `${rally.scoreAfter.HOME}–${rally.scoreAfter.AWAY}`,
       rally.servingTeam ?? 'Bilinmiyor', rally.winnerTeam,
+      attackStatus(analysis),
       analysis.alerts.length ? 'Yeni alarm' : analysis.anomalous ? 'İhlal sürüyor' : rally.rotationExclusion ? 'Rotasyon atlandı' : 'Alarm yok']) {
       tr.insertCell().textContent = val;
     }
@@ -72,12 +79,15 @@ function update(items) {
 const syntheticNote = byId('zoneNote').textContent;
 function sourceChanged() {
   const real = byId('source').value === 'DATAVOLLEY';
-  byId('pilotLabel').hidden = !real;
+  byId('pilotLabel').hidden = byId('modelLabel').hidden = !real;
+  const eligible = ['2019-03-01','2020-08-11'].includes(byId('pilot').value);
+  for (const option of [...byId('model').options].slice(2)) option.disabled = !eligible;
+  if (byId('model').selectedOptions[0].disabled) byId('model').value = 'demo';
   byId('scenarioLabel').hidden = byId('seedLabel').hidden = real;
   byId('seed').disabled = real;
   const issue = byId('pilot').selectedOptions[0]?.dataset.error;
   byId('notice').hidden = !real;
-  byId('notice').textContent = issue || 'Gerçek maç · Sabit demo eşikleri · Ralli aralığı oynatma hızını belirler.';
+  byId('notice').textContent = issue || (eligible ? 'Sabit ve öğrenilmiş yöntemleri aynı 10 ralliyle karşılaştırabilirsiniz.' : 'Öğrenilmiş seçenekler yalnız 2019 ve 2020 test maçlarında açılır.');
   byId('start').disabled = real && (!byId('pilot').value || Boolean(issue));
 }
 byId('source').onchange = byId('pilot').onchange = sourceChanged;
@@ -104,12 +114,18 @@ byId('setup').onsubmit = async (event) => {
   try {
     const real = byId('source').value === 'DATAVOLLEY';
     const intervalMs = Number(byId('interval').value);
-    const config = real ? {source:'DATAVOLLEY',pilotId:byId('pilot').value,intervalMs}
+    const config = real ? {source:'DATAVOLLEY',pilotId:byId('pilot').value,model:byId('model').value,intervalMs}
       : {scenario:byId('scenario').value,seed:Number(byId('seed').value),intervalMs};
     const match = await request('/matches', {method:'POST', headers:{'Content-Type':'application/json'},
       body: JSON.stringify(config)});
     if (run !== state.run) return;
     const source = real ? 'DataVolley · ' + match.pilotId : 'Sentetik veri';
+    const m = match.model;
+    const label = [...byId('model').options].find(o => o.value === m.id).text;
+    state.model = m;
+    byId('activeModel').textContent = source + ' · ' + label + ' v' + m.version +
+      ' · ' + m.window + ' ralli · En az ' + m.minAttempts + ' hücum' +
+      (m.calibration ? ' · Kalibrasyon ' + m.calibration : ' · Verim ≤ −0,40');
     byId('court').hidden = real;
     byId('zoneNote').textContent = real ? 'Bu görünümde DVW bölge verisi gösterilmiyor.' : syntheticNote;
     Object.assign(state, {rows:[],counts:{},alarms:0});

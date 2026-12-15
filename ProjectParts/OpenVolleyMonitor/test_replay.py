@@ -84,3 +84,22 @@ class ReplayTest(unittest.TestCase):
                 with self.assertRaises(HTTPError) as error:
                     self.start(key)
                 self.assertEqual(error.exception.code, 400)
+
+    def test_model_selection(self):
+        date = '2019-03-01'
+        for mode, expected in [('fixed', 4), ('learned', 5), ('likelihood', 5)]:
+            session = self.start(date, model=mode)
+            self.server.matches[session][2].start -= 60000
+            rows = self.request('matches/'+session)['items']
+            hits = [a['evidence'] for row in rows for a in row['analysis']['alerts']
+                    if a['type'] == 'EFFICIENCY_COLLAPSE']
+            self.assertEqual(len(hits), expected)
+            if mode != 'fixed':
+                for hit in hits:
+                    self.assertAlmostEqual(hit['residual'], hit['efficiency'] - hit['expectedEfficiency'])
+                    self.assertGreaterEqual(hit['attempts'], 5)
+                    self.assertLessEqual(hit['residual'], hit['threshold'])
+        for date, mode in [('2012-12-28', 'learned'), ('2020-08-11', 'unknown')]:
+            with self.assertRaises(HTTPError) as error:
+                self.start(date, model=mode)
+            self.assertEqual(error.exception.code, 400)

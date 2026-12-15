@@ -35,3 +35,7 @@ Beş izinli maç ve 828 ralli HTTP ile doğrulandı. Chrome gerçek maçı, izle
 ## OV-08 · 2026-12-15
 
 Kontrollü gecikme, tekrar, toparlanma ve set geçişi sınandı. Uzman etiketi yok. [Kanıt](../reports/validation.md)
+
+## OV-07 · 2026-12-15
+
+Aynı on rallilik pencerede sabit ve öğrenilmiş seçenekler, kronolojik iki turla eşleşti. [Kanıt](../../OpenVolleyMonitor/README.md)

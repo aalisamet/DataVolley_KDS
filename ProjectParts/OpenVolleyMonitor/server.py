@@ -3,6 +3,7 @@ import argparse
 import json
 import sys
 import uuid
+import time
 from http.server import BaseHTTPRequestHandler, HTTPServer
 from pathlib import Path
 from urllib.error import URLError
@@ -13,6 +14,8 @@ sys.path.insert(0, str(ROOT.parent / 'OpenVolleyKDS' / 'analysis'))
 from analyze import SimulatorClient
 from detectors import MatchAnalyzer
 from replay import DEFAULT_DIR, Replay, TEAMS, catalog
+
+from pilot_models import engine_for
 
 ASSETS = {'/': ('index.html', 'text/html'), '/app.js': ('app.js', 'application/javascript'),
           '/style.css': ('style.css', 'text/css')}
@@ -39,14 +42,20 @@ class Monitor(BaseHTTPRequestHandler):
             if not isinstance(config, dict):
                 raise ValueError('Geçersiz maç isteği.')
             replay = None
+            engine = MatchAnalyzer()
+            mode = config.pop('model', 'demo')
             if config.get('source') == 'DATAVOLLEY':
                 if set(config) != {'source', 'pilotId', 'intervalMs'}:
                     raise ValueError('Yalnız maç kimliği ve ralli aralığı kabul edilir.')
                 key = config['pilotId']
                 replay = Replay(self.server.dvw_dir, key, config['intervalMs'])
+                engine = engine_for(self.server.dvw_dir, key, mode)
+                replay.start = time.monotonic()
                 teams = {side: {'name': name} for side, name in zip(('HOME', 'AWAY'), TEAMS[key])}
                 match = dict(matchId=uuid.uuid4().hex, source='DATAVOLLEY', teams=teams, pilotId=key)
             elif config.get('source', 'SIMULATOR') == 'SIMULATOR':
+                if mode != 'demo':
+                    raise ValueError('Simülasyon yalnız demo modeli kullanır.')
                 match = self.server.client.start(config['scenario'], int(config['seed']), int(config['intervalMs']))
             else:
                 raise ValueError('Bilinmeyen veri kaynağı.')
@@ -54,7 +63,9 @@ class Monitor(BaseHTTPRequestHandler):
             return self.reply({'error': str(exc)}, 400)
         except URLError as exc:
             return self.reply({'error': f'Simülatör isteği başarısız: {exc.reason}'}, 502)
-        self.server.matches[match['matchId']] = (MatchAnalyzer(), [], replay)
+        match['model'] = dict(id=mode, version=1, window=engine.window.maxlen, minAttempts=5,
+                              calibration=getattr(engine, 'calibration_date', None))
+        self.server.matches[match['matchId']] = (engine, [], replay)
         self.reply(match, 201)
 
     def do_GET(self):

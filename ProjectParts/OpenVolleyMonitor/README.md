@@ -29,3 +29,9 @@ Tarayıcıda http://127.0.0.1:8090 üzerinden DataVolley kaynağını, maçı ve
 - GET /dvw-matches izinli beş tarih, takım adları ve varsa doğrulama hatasını verir.
 - POST /matches örneği `{"source":"DATAVOLLEY","pilotId":"2012-12-28","intervalMs":160}`. Serbest dosya yolu kabul edilmez. Yanıttaki matchId oynatma oturumudur. Rallideki matchId kaynak dosyanın özetidir.
 - GET /matches/{matchId}?after=0 mevcut geçmişi ve yeni olayları döndürür. nextAfter ile devam edilir. Son boş sayfada FINISHED görülür.
+
+## OV-07 · Model seçimi
+
+POST /matches isteğinde isteğe bağlı model alanı demo (5 ralli), fixed (10 ralli), learned (10 ralli ve fark CUSUM) veya likelihood (10 ralli ve olabilirlik CUSUM) değerini alır. Varsayılan demo korunur. Gerçek maçlarda sabit yöntemler −0,40 kullanır. İki öğrenilmiş seçenekte oyuncunun pencere öncesi hücum geçmişi ve kalibre edilmiş sapma eşiği kullanılır. Minimum beş hücum gerekir.
+
+2019 testinde 2012 ve 2015 eğitime, 2018 kalibrasyona girer. 2020 testinde 2018 eğitime eklenir ve 2019 kalibrasyon olur. Önceki kayıtların tamamı doğrulanmalıdır. Yanıttaki model alanı v1 yöntemini, pencereyi, deneme sınırını ve varsa kalibrasyon tarihini taşır. Java değişmedi.

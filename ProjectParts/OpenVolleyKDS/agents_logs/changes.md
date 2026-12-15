@@ -19,3 +19,7 @@ Feo'nun isteğiyle Python analizine rotasyon bazında öğrenilen olasılık ve 
 ## OV-03 · 2026-12-15
 
 Feo mevcut Python sunucusunda beş izinli DVW dosyasını listelemeyi ve seçilen maçı mevcut akıştan oynatmayı onayladı. Java API değişmedi. [Sözleşme ve test](../../OpenVolleyMonitor/README.md). Beş maçın 828 rallisi HTTP üzerinden doğrulandı. Chrome ile 2012 maçı 118. rallide 25–14 bitti.
+
+## 2026-12-15 · OV-07 / OV-11
+
+Feo yalnız Python izleyicisinde isteğe bağlı model seçimi ve kanıt alanlarını onayladı. [Model seçimi](../../OpenVolleyMonitor/README.md) önceki istemciler için demo varsayılanını korur. Java API değişmedi.
