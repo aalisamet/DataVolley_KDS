@@ -52,3 +52,5 @@ Bu bölüm ilk simülatör kabulünü kaydeder. Analiz ve gerçek DVW pilotları
 - [x] OV-04 · İki kronolojik tur sabitlendi. Her iki deney ikişer çalıştırmada referanslarla aynı sonucu verdi. [Kanıt](reports/protocol.md)
 
 - [x] OV-05 · Bernoulli CUSUM ayrı kalibrasyonla sınandı. Önceki pilot değişmedi. [Kanıt](reports/likelihood.md)
+
+- [x] OV-06 · Beş ayar aynı 370 test rallisinde karşılaştırıldı. Beş sentetik HTTP senaryosu geçti. [Kanıt](reports/comparison.md)

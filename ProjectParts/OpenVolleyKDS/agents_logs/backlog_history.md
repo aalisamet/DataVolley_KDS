@@ -19,3 +19,7 @@ Beş dosya, 20 set, 828 puan ve 826 uygun rotasyon doğrulandı. [Kanıt](../rep
 ## OV-05 · 2026-12-15
 
 Bernoulli CUSUM ayrı kalibrasyonla sınandı. Önceki pilot değişmedi. [Kanıt](../reports/likelihood.md)
+
+## OV-06 · 2026-12-15
+
+Beş ayar aynı 370 test rallisinde karşılaştırıldı. Beş sentetik HTTP senaryosu geçti. [Kanıt](../reports/comparison.md)
