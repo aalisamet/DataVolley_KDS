@@ -10,7 +10,6 @@ Ayrıntılı kapsam ve kabul koşulları [final ekip isterlerinde](../docs/bitir
 
 | Kimlik | Öncelik | Hedef | Son doğrulanan durum veya engel | Sonraki adım |
 |---|---|---|---|---|
-| OV-01 | P0 | DVW envanteri ve kalite | Beş pilot dosya var | Alan doluluğunu çıkar, aynı ligden daha geniş veri adaylarını belirle |
 | OV-02 | P0 | DVW olay eşlemesi | CLI okuyucusu var | İzleme için kaynak, kadro, skor ve kod eşlemesini doğrula |
 | OV-03 | P0 | DVW yeniden oynatma | Ekran sentetik REST akışıyla çalışıyor | Yerel DVW bağlantı ve tüketim akışını belirle |
 | OV-04 | P0 | Deney protokolü | Kronolojik iki pilot karşılaştırma var | Veri ayrımını ve ortak test ölçütlerini sabitle |

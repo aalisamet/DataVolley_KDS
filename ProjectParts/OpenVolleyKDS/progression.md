@@ -44,3 +44,5 @@ Bu bölüm ilk simülatör kabulünü kaydeder. Analiz ve gerçek DVW pilotları
 3. OV-06, OV-08, OV-10 ile yöntem kıyası, doğrulama ve gerekçeli alarm ekranını bağla.
 4. OV-12, OV-13 ile gerçek/sentetik demo kabulünü ve final teslimini tamamla.
 5. OV-09 ve OV-11 veri kapsamasına bağlı. OV-14 seçmeli.
+
+- [x] OV-01 · Beş dosya, 20 set, 828 puan ve 826 uygun rotasyon doğrulandı. [Kanıt](reports/quality.md)
