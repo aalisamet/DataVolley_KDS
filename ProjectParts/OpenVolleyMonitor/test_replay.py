@@ -40,6 +40,7 @@ class ReplayTest(unittest.TestCase):
 
     def test_complete_matches(self):
         catalog = self.request('dvw-matches')['items']
+        catalog = [row for row in catalog if row['id'] in FILES]
         self.assertEqual([row['id'] for row in catalog], list(FILES))
         for item in catalog:
             self.assertIsNone(item['error'])
@@ -103,3 +104,18 @@ class ReplayTest(unittest.TestCase):
             with self.assertRaises(HTTPError) as error:
                 self.start(date, model=mode)
             self.assertEqual(error.exception.code, 400)
+
+    def test_archive_replay(self):
+        from archive import ARCHIVE
+        items = [x for x in self.request('dvw-matches')['items'] if x['id'] in ARCHIVE]
+        if not items:
+            self.skipTest('Optional archive not installed')
+        key = items[0]['id']
+        with self.assertRaises(HTTPError) as exc:
+            self.start(key,model='learned')
+        self.assertEqual(exc.exception.code,400)
+        session = self.start(key,model='fixed')
+        self.server.matches[session][2].start -= 60000
+        rows = self.request('matches/'+session)['items']
+        self.assertEqual(len(rows),ARCHIVE[key]['rallies'])
+        self.assertEqual(rows[-1]['rally']['matchId'],ARCHIVE[key]['sha256'])

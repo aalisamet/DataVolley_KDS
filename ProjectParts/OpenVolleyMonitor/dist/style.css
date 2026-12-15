@@ -78,6 +78,10 @@ td span.risk,td span.chance{display:block;font-weight:650}#analysis{overflow-wra
 #matchScore{background:#e8ecff;color:#4745bf}#advice p+small{font-size:10px;letter-spacing:0;margin:-6px 0 6px;font-weight:500}
 .duel b[class=""]{color:var(--accent)}.duel b:last-child[class=""]{color:#b97100}
 @media(max-width:650px){#matchScore{flex-basis:100%;text-align:center}}
-CSS
-node --check dist/app.js
-head -8 ../../README.md; grep -n 'v2.16' ../../README.md; cat ../../finish.py | grep v2.17
+#historyMetrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+#historyMetrics div{padding:14px;background:var(--bg);border-radius:10px}
+#historyMetrics strong{display:block;font-size:24px}#historyRows button{margin-right:5px}
+#history .filters{margin-top:16px;align-items:end}#history .filters label:first-child{flex:1}
+#history .filters label{max-width:100%}#history .filters input{font-size:13px;padding:6px}
+#archiveLabel{grid-column:1/-1}
+@media(max-width:850px){#historyMetrics{grid-template-columns:1fr}#history .filters label:first-child{flex-basis:100%}#historyNav:not([hidden]){display:block}nav:has(#historyNav:not([hidden])) .navlinks{display:flex;font-size:11px}nav .navlinks a:not(#historyNav){display:none}}

@@ -14,7 +14,7 @@ Isı haritası sentetik V5, X1 ve V6 kombinasyonlarını 4, 3 ve 2 numaralı hü
 
 ## Gerçek maçı izleme
 
-Python sunucusu beş izinli kaydı yerelden oynatır. Bu modda Java süreci gerekmez. OpenVolleyMonitor klasöründe ilk kurulum ve kontrol için aşağıdaki komutları çalıştırın.
+Python sunucusu beş pilotu ve kurulu araştırma arşivini yerelden oynatır. Bu modda Java süreci gerekmez. OpenVolleyMonitor klasöründe ilk kurulum ve kontrol için aşağıdaki komutları çalıştırın.
 
 ```sh
 python3 prepare_matches.py
@@ -26,7 +26,7 @@ python3 server.py
 
 Tarayıcıda http://127.0.0.1:8090 üzerinden DataVolley kaynağını, maçı ve aralığı seçin. Oynatma zamanları ayarlanabilir. Sentetik bölge grafiği bu modda gizlenir. Eksik servis veya rotasyonda puan korunur. Her başlatma ayrı bir bellek oturumu açar. Sunucu kapanınca geçmiş silinir.
 
-- GET /dvw-matches izinli beş tarih, takım adları ve varsa doğrulama hatasını verir.
+- GET /dvw-matches pilot ve yüklü arşiv kimlikleri, takım adları ve varsa doğrulama hatasını verir.
 - POST /matches örneği `{"source":"DATAVOLLEY","pilotId":"2012-12-28","intervalMs":160}`. Serbest dosya yolu kabul edilmez. Yanıttaki matchId oynatma oturumudur. Rallideki matchId kaynak dosyanın özetidir.
 - GET /matches/{matchId}?after=0 mevcut geçmişi ve yeni olayları döndürür. nextAfter ile devam edilir. Son boş sayfada FINISHED görülür.
 
@@ -68,3 +68,16 @@ DataVolley modunda HOME 02 için 2019 maçının 66. rallisini açın. Yük, rot
 | Yöntem | Aktif model ve pencere bilgisi ile sabit pilot sonuçları ayrıdır. Uzman değerlendirmesi henüz yapılmadı. |
 
 Kabul için proje kökünde `bash ProjectParts/OpenVolleyKDS/acceptance.sh` çalıştırın. Chrome testi takım değişimi, bölge toplamı, skor seçimi, 66. ralli ve simülasyona geçişi denetler.
+
+## v2.18 · Araştırma arşivi
+
+**Takım geçmişi** arşivi maçtan bağımsız inceler. Takım ve beceri seçin. Manşette belirli bir rotasyon seçerseniz karşılaştırma aynı takımın diğer rotasyonlarıyla yapılır. Maç satırındaki numaralar hata rallisini açar. **Maç seç → DataVolley** altında takım filtresi de vardır. Arşiv sabit veya demo modeliyle oynatılır. Yedi maçta rotasyon geçişi şüpheli olduğundan rotasyon analizi devre dışıdır.
+
+[İki arşivin kaynakları](../OpenVolleyKDS/reports/v2-dvw-research.md) yerel olarak elinizdeyse aşağıdaki komutla yükleyin. Kaynak klasörü içinde markov-volleyball ve R_workshop_2022 alt klasörleri beklenir. Dosya adlarını değiştirmeyin.
+
+```sh
+python3 prepare_archive.py --from-dir /yerel/kaynaklar
+python3 server.py
+```
+
+İçe aktarıcı yalnız sabit SHA-256 ile eşleşen 189 kaydı kullanıcı veri dizinine kopyalar. Ham dosyaları Git'e eklemeyin. Yeni arşiv olmadan beş pilot kullanılabilir. [Nebraska incelemesi](../OpenVolleyKDS/reports/v2-team-history.md) örnek hesapları ve sınırlılıkları içerir.

@@ -6,6 +6,7 @@ from pathlib import Path
 
 from check_mapping import mapped_points
 from protocol import PILOT
+from archive import ARCHIVE, checked_bytes, local_path, teams as archive_teams
 
 DEFAULT_DIR = Path.home() / '.local/share/openvolley/dvw'
 FILES = {f['date']: f for f in json.loads(PILOT.read_text())}
@@ -19,6 +20,13 @@ TEAMS = {
 
 
 def verified_file(folder, key):
+    if isinstance(key, str) and key in ARCHIVE:
+        path = local_path(folder, key)
+        try:
+            checked_bytes(path, ARCHIVE[key])
+        except OSError as exc:
+            raise ValueError('Arşiv maçı okunamadı.') from exc
+        return path
     if not isinstance(key, str) or key not in FILES:
         raise ValueError('İzinli bir maç seçin.')
     entry = FILES[key]
@@ -43,6 +51,18 @@ def catalog(folder):
         yield dict(id=key, teams=teams, error=error)
 
 
+    # The pilot remains available when no archive is installed.
+    for key in sorted(ARCHIVE):
+        if not local_path(folder,key).exists():
+            continue
+        try:
+            path = verified_file(folder,key)
+            names = [name for _,name in archive_teams(path.read_bytes())]
+        except (OSError, ValueError, IndexError):
+            continue
+        yield dict(id=key, teams=names, error=None)
+
+
 class Replay:
     def __init__(self, folder, key, interval):
         if type(interval) is not int or not 1 <= interval <= 60000:
@@ -52,7 +72,13 @@ class Replay:
             self.rows = list(mapped_points(path))
         except (OSError, ValueError, IndexError) as exc:
             raise ValueError('Maç olayları doğrulanamadı.') from exc
-        if len(self.rows) != FILES[key]['rallies'] or self.rows[0]['matchId'] != FILES[key]['sha256']:
+        entry = FILES.get(key) or ARCHIVE[key]
+        self.teams = TEAMS[key] if key in FILES else tuple(name for _,name in archive_teams(path.read_bytes()))
+        if entry.get('warnings'):
+            for row in self.rows:
+                row['setterPositionBefore'] = {}
+                row['rotationExclusion'] = 'archive rotation transitions unverified'
+        if len(self.rows) != entry['rallies'] or self.rows[0]['matchId'] != entry['sha256']:
             raise ValueError('Maç yeniden doğrulanamadı.')
         self.interval = interval / 1000
         self.start = time.monotonic()

@@ -4,13 +4,14 @@
 <body>
 <header><nav>
 <a class="brand" href="#top"><svg viewBox="0 0 40 40" width="34" height="34" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="20" cy="20" r="18"/><path id="seam" d="M20 20Q22 8 12 4M27 24Q32 10 22 2"/><use href="#seam" transform="rotate(120 20 20)"/><use href="#seam" transform="rotate(240 20 20)"/></svg>OpenVolley</a>
-<div class="navlinks"><a href="#top">Genel bakış</a><a href="#performance">Performans</a><a href="#trend">Alarmlar</a><a href="#analysis">Ralli analizi</a><a href="#method">Yöntem</a></div>
+<div class="navlinks"><a href="#top">Genel bakış</a><a href="#history" id="historyNav" hidden>Takım geçmişi</a><a href="#performance">Performans</a><a href="#trend">Alarmlar</a><a href="#analysis">Ralli analizi</a><a href="#method">Yöntem</a></div>
 <button id="settings">Maç seç <span>⌄</span></button>
 </nav></header>
 <main id="top">
 <dialog id="config"><div class="bar"><h2>Maç ve analiz ayarları</h2><button id="close" aria-label="Kapat">×</button></div>
  <form id="setup">
   <label>Kaynak<select id="source"><option value="SIMULATOR">Simülatör</option><option value="DATAVOLLEY">DataVolley · Gerçek maç</option></select></label>
+  <label hidden id="archiveLabel">Arşivde takım ara<select id="archiveFilter"><option value="">Tüm maçlar</option></select></label>
   <label hidden id="pilotLabel">Kayıtlı maç<select id="pilot"></select></label>
   <label id="modelLabel" hidden>Analiz yöntemi<select id="model">
     <option value="demo">Demo · 5 ralli</option>
@@ -35,7 +36,7 @@
 <div class="headline"><div><p id="status" role="status">Maç kayıtları kontrol ediliyor…</p><h1>Maç analizi</h1></div>
 <div class="perspective"><small>Takımım</small><div class="switch" id="side"><button data-side="HOME" aria-pressed="true">Ev sahibi</button><button data-side="AWAY" aria-pressed="false">Konuk</button></div></div></div>
 <div class="score" id="scoreBar"><span id="matchScore"></span><b id="homeName">Ev sahibi</b><div><strong id="homeScore">0</strong><span id="set">Set 1</span><strong id="awayScore">0</strong></div><b id="awayName">Konuk</b><div id="sets"></div></div>
-<section class="coach"><div class="bar"><h2><i>✦</i> Antrenör önerileri</h2><span class="caption">KARAR DESTEK SİSTEMİ · V2.17</span></div>
+<section class="coach"><div class="bar"><h2><i>✦</i> Antrenör önerileri</h2><span class="caption">KARAR DESTEK SİSTEMİ · V2.18</span></div>
 <div id="advice">Maçtan gelen alarmlar burada açıklanacak.</div></section>
 <div id="kpis"></div>
 <div class="split">
@@ -45,6 +46,16 @@
 <div class="bar"><select id="mapSide" aria-label="Harita takımı"><option value="">İki takım</option><option value="HOME">Ev sahibi</option><option value="AWAY">Konuk</option></select><small>Maç geneli</small></div>
 <div id="court" aria-label="Bölge dağılımı"></div><div id="cones"></div><p id="zoneNote">Sentetik hücum çıkışları</p></section>
 </div>
+<section id="history" hidden>
+<div class="bar"><h2>Takım geçmişi · Tekrarlayan hatalar</h2><small id="archiveCount"></small></div>
+<p>Maç ekranından bağımsız arşiv incelemesi. ABD kayıtlarında maç yılı ve sezon bilgisi uyuşmuyor. Tarihler maç başlığından alınır.</p>
+<div class="filters"><label>Takım<select id="historyTeam"></select></label>
+<label>Gösterge<select id="historySkill"><option value="reception">Manşet hatası</option><option value="serve">Servis hatası</option><option value="attack">Hücum hatası</option><option value="blocked">Blokta kalan</option></select></label>
+<label id="historyRotationLabel">Manşet rotasyonu<select id="historyRotation"><option value="">Tümü · Rakiple kıyasla</option><option value="1">P1 · Diğer rotasyonlarla kıyasla</option><option value="2">P2 · Diğer rotasyonlarla kıyasla</option><option value="3">P3 · Diğer rotasyonlarla kıyasla</option><option value="4">P4 · Diğer rotasyonlarla kıyasla</option><option value="5">P5 · Diğer rotasyonlarla kıyasla</option><option value="6">P6 · Diğer rotasyonlarla kıyasla</option></select></label>
+<label>Bu tarihten önce<input id="historyBefore" type="date"></label></div>
+<div id="historyMetrics"></div><p id="historyNote"></p>
+<div class="table"><table><thead><tr><th>Tarih</th><th>Rakip</th><th>Takım</th><th id="referenceHeading">Rakip oranı</th><th>Fark</th><th>Maç ve hata rallileri</th></tr></thead><tbody id="historyRows"></tbody></table></div>
+</section>
 <div class="pair" id="performance">
 <section><h2>Takım karşılaştırması</h2><p>Maç geneli · Takımım / Rakip</p><div id="comparison"></div></section>
 <section><h2>Rotasyona göre side-out</h2><p>Karşılarken kazanılan ralli / fırsat · Maç geneli</p><div id="rotationChart"></div></section>
@@ -68,4 +79,4 @@
 <div><h3>Oyuncu · Kayan pencere</h3><p>Verim = (sayı − hata − blok) / hücum. En az beş deneme gerekir. Sabit kural −0,40 sınırını, öğrenilmiş kural beklenenden sapmayı kullanır. Yük değişimi tek başına alarm üretmez.</p></div></div>
 <details><summary>Doğrulama ve sınırlar</summary><p>V2 pilotu · 5 maç, 828 ralli, 826 rotasyon gözlemi, 1.141 hücum. Dokuz yöntem-maç çalıştırmasında 47 alarmın tümü kaynak ve öneri içerdi. Bu sayı saha doğruluğunu ölçmez. Öğrenilmiş modeller 2019 ve 2020 için geçmiş maçlarla ayarlandı. Uzman değerlendirmesi bekleniyor.</p>
 <p>Kırmızı kendi takımınızın hatalarını ve uyarılarını, yeşil rakibin hatalarını ve incelenebilecek performans düşüşlerini gösterir. Hücum ve servis hataları eşittir işaretiyle kodlanan temaslardan sayılır. Rakip alarmı kalıcı zayıflık anlamına gelmez. Sentetik veride ayrıntılı DVW ilişkileri hesaplanmaz.</p></details></section>
-<footer>OpenVolley KDS · v2.17 <a href="#top">Başa dön ↑</a></footer></main><script src="/app.js"></script></body></html>
+<footer>OpenVolley KDS · v2.18 <a href="#top">Başa dön ↑</a></footer></main><script type="application/json" id="archiveData"><!--ARCHIVE--></script><script src="/app.js"></script></body></html>

@@ -16,7 +16,7 @@ class Check(Monitor):
         if self.path != '/check':
             return super().do_GET()
         script = (ROOT / 'browser_check.js').read_text()
-        html = (ROOT / 'dist/index.html').read_text().replace('</html>', '<script>'+script+'</script></html>')
+        html = self.dashboard_html().replace('</html>', '<script>'+script+'</script></html>')
         self.reply(html.encode(), 200, 'text/html')
 
 

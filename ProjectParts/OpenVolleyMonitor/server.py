@@ -13,7 +13,8 @@ ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT.parent / 'OpenVolleyKDS' / 'analysis'))
 from analyze import SimulatorClient
 from detectors import MatchAnalyzer
-from replay import DEFAULT_DIR, Replay, TEAMS, catalog
+from replay import DEFAULT_DIR, Replay, catalog
+from archive import history
 
 from pilot_models import engine_for
 from coaching import describe
@@ -52,7 +53,7 @@ class Monitor(BaseHTTPRequestHandler):
                 replay = Replay(self.server.dvw_dir, key, config['intervalMs'])
                 engine = engine_for(self.server.dvw_dir, key, mode)
                 replay.start = time.monotonic()
-                teams = {side: {'name': name} for side, name in zip(('HOME', 'AWAY'), TEAMS[key])}
+                teams = {side: {'name': name} for side, name in zip(('HOME', 'AWAY'), replay.teams)}
                 match = dict(matchId=uuid.uuid4().hex, source='DATAVOLLEY', teams=teams, pilotId=key)
             elif config.get('source', 'SIMULATOR') == 'SIMULATOR':
                 if mode != 'demo':
@@ -69,10 +70,17 @@ class Monitor(BaseHTTPRequestHandler):
         self.server.matches[match['matchId']] = (engine, [], replay)
         self.reply(match, 201)
 
+    def dashboard_html(self):
+        rows = list(history(self.server.dvw_dir))
+        encoded = json.dumps(rows, separators=(',', ':')).replace('<', r'\u003c')
+        return (ROOT / 'dist/index.html').read_text().replace('<!--ARCHIVE-->', encoded)
+
     def do_GET(self):
         url = urlsplit(self.path)
         if url.path == '/dvw-matches':
             return self.reply({'items': list(catalog(self.server.dvw_dir))})
+        if url.path == '/':
+            return self.reply(self.dashboard_html().encode(), content_type='text/html')
         if url.path in ASSETS:
             filename, kind = ASSETS[url.path]
             return self.reply((ROOT / 'dist' / filename).read_bytes(), content_type=kind)

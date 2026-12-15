@@ -45,7 +45,7 @@ flowchart LR
 |---|---|---|
 | 189 maç ve 29.790 ralli | 44.483 / 46.736 (%95,18) | 7 maçta rotasyon uyarısı ve arşiv izinleri |
 
-Bu adaylar yalnız araştırmada incelendi. İzleyicide beş izinli kayıt açık.
+**v2.18** · [Takım geçmişi](ProjectParts/OpenVolleyKDS/reports/v2-team-history.md) ve [yerel kurulum](ProjectParts/OpenVolleyMonitor/README.md). İzleyicide beş pilot ve 189 doğrulanmış araştırma maçı açılabilir. Öğrenilmiş modeller yalnız iki pilot test maçında kullanılabilir.
 
 ## Gerçek maç ve öğrenilmiş analiz
 

@@ -106,3 +106,5 @@ Bu bölüm ilk simülatör kabulünü kaydeder. Analiz ve gerçek DVW pilotları
 - [x] v2.16 · Açılışa doğrudan 2019 maçını oynatıp 66. ralliyi seçen düğme ve seçili ralli özeti eklendi. Simülasyona geçişte eski kanıtın temizlenmesi doğrulandı.
 
 - [x] v2.17 · Antrenör paneli, takım perspektifi, KDS kartları, set ve eşik grafikleri, ısı haritası, oyuncu ve rotasyon karşılaştırmaları eklendi. Chrome ile taraf renkleri, 193 bölge, ralli seçimi ve simülasyon geçişi sınandı.
+
+- [x] v2.18 · 189 doğrulanmış arşiv maçı yerelde açıldı. Sabit modelle 29.790 ralli işlendi. Nebraska’nın 22 maçı, manşet hataları, P5 ve geçmişten hata rallisine dönüş doğrulandı.

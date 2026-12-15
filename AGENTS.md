@@ -13,7 +13,7 @@ Bu dizin bitirme projesinin final geliştirme kopyasıdır. Uygulamaya başlamad
 
 - Gerçek maç olayları ve model girdileri yalnız DataVolley (.dvw). Sentetik akış kontrollü yazılım kabulü içindir ve kaynak etiketi ayrıdır. Uzman etiketleri değerlendirme için kullanılabilir.
 - Pasör hareketi ve birinci tempo imkânı aktif kapsam dışında. Manşet ve gerçek bölge özellikleri DVW alan doluluğuna bağlı. Maç galibi tahmini çekirdek teslimin parçası değildir.
-- Java simülatörü N katmanlıdır. Analiz ve KDS mantığı simülatörün dışındadır. Gerçek DVW oynatma beş onaylı dosyayla sınırlıdır. İzleyici varsayılan demo ve iki kronolojik test maçında öğrenilmiş modeller sunar.
+- Java simülatörü N katmanlıdır. Analiz ve KDS mantığı simülatörün dışındadır. Gerçek DVW oynatma beş pilot ve SHA-256 doğrulamalı 189 yerel araştırma dosyasıyla sınırlıdır. Arşiv eğitim dışında kalır. İzleyici varsayılan demo ve iki kronolojik test maçında öğrenilmiş modeller sunar.
 - Servis/modül sınırı, API sözleşmesi, veri modeli, saklama, iletişim veya temel teknoloji değişmeden önce Feo'nun açık onayını al. Öneriyi notes.md dosyasına, onaylanan kararı changes.md kaydına yaz. Bağımsız kapsam içi işlere devam et.
 
 ## İş ve kabul

@@ -153,3 +153,9 @@ Python analiz ve izleyici testleri, Java paketleme ve acceptance.sh ile tam HTTP
 Antrenör paneli, takım perspektifi, KDS kartları, set ve eşik grafikleri, ısı haritası, oyuncu ve rotasyon karşılaştırmaları eklendi. Chrome ile taraf renkleri, 193 bölge, ralli seçimi ve simülasyon geçişi sınandı.
 
 Python analiz ve izleyici testleri, Java paketleme ve acceptance.sh ile tam HTTP ve Chrome kabulü geçti. [Plan](../../../docs/V2-PLAN.md)
+
+## v2.18 · 2026-12-15
+
+189 doğrulanmış arşiv maçı yerelde açıldı. Sabit modelle 29.790 ralli işlendi. Nebraska’nın 22 maçı, manşet hataları, P5 ve geçmişten hata rallisine dönüş doğrulandı.
+
+Python analiz ve izleyici testleri, Java paketleme ve acceptance.sh ile tam HTTP ve Chrome kabulü geçti. [Plan](../../../docs/V2-PLAN.md)

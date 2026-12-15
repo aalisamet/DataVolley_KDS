@@ -1,5 +1,5 @@
 const ready = setInterval(() => {
-  if (byId('pilot').options.length !== 5) return;
+  if (byId('pilot').options.length < 5) return;
   clearInterval(ready);
   const check = setInterval(() => {
     if (!byId('status').textContent.includes('tamamlandı')) return;
@@ -7,6 +7,15 @@ const ready = setInterval(() => {
     if (byId('overview').hidden || !byId('focusTitle').textContent.includes('#66 · HOME 02') ||
         !byId('metrics').textContent.includes('5/7') || !byId('metrics').textContent.includes('1/5'))
       throw Error('Example summary');
+    if (archiveRows.length === 189) {
+      if (byId('pilot').options.length !== 194 || byId('historyRows').children.length !== 22 ||
+          !byId('historyMetrics').textContent.includes('16 / 22')) throw Error('Archive summary');
+      byId('historyRotation').value='5';
+      renderHistory();
+      if (!byId('historyMetrics').textContent.includes('22 / 234')) throw Error('P5');
+      byId('historyRotation').value='';
+      renderHistory();
+    }
     const home = document.querySelector('[data-side=HOME]');
     const away = document.querySelector('[data-side=AWAY]');
     const first = document.querySelector('#alerts [data-team=HOME]');

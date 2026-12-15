@@ -641,6 +641,7 @@ dashboard();
 
 function sourceChanged() {
   const real = byId('source').value === 'DATAVOLLEY';
+  byId('archiveLabel').hidden=!real || !archiveRows.length;
   byId('pilotLabel').hidden = byId('modelLabel').hidden = !real;
   const eligible = ['2019-03-01','2020-08-11'].includes(byId('pilot').value);
   for (const option of [...byId('model').options].slice(2)) option.disabled = !eligible;
@@ -650,12 +651,128 @@ function sourceChanged() {
   const issue = byId('pilot').selectedOptions[0]?.dataset.error;
   byId('notice').hidden = !real;
   byId('notice').textContent = issue || (eligible ? 'Sabit ve öğrenilmiş yöntemleri aynı 10 ralliyle karşılaştırabilirsiniz.' : 'Öğrenilmiş seçenekler yalnız 2019 ve 2020 test maçlarında açılır.');
+  const archived=archiveById.get(byId('pilot').value);
+  if (archived) byId('notice').textContent='Arşiv · Sabit veya demo modeli. '+
+    (archived.warnings?'Rotasyon geçişi şüpheli, rotasyon analizi kapalı. ':'')+
+    (archived.group==='US'?'Sezon ve maç yılı çelişkili. Hücum varış bölgesi doğrulanamadı.':'');
   byId('start').disabled = real && (!byId('pilot').value || Boolean(issue));
 }
+// Archive aggregates are retrospective. They never feed a detector.
+const encodedArchive = byId('archiveData').textContent.trim();
+const archiveRows = encodedArchive.startsWith('[') ? JSON.parse(encodedArchive) : [];
+const archiveById = new Map(archiveRows.map(row=>[row.id,row]));
+const teamRecords = new Map();
+const historyLabels = {reception:'Manşet hatası',serve:'Servis hatası',attack:'Hücum hatası',blocked:'Blokta kalan'};
+for (const row of archiveRows) {
+  row.teams.forEach((team,i)=>{
+    if (!teamRecords.has(team.code)) teamRecords.set(team.code,{name:team.name, matches:[]});
+    teamRecords.get(team.code).matches.push({row, team, opponent:row.teams[1-i], side:i?'AWAY':'HOME'});
+  });
+}
+const rankedTeams = [...teamRecords].sort((a,b)=>b[1].matches.length-a[1].matches.length || a[1].name.localeCompare(b[1].name));
+let archiveJump = null;
+function openArchive(entry,n) {
+  byId('source').value='DATAVOLLEY';
+  byId('archiveFilter').value='';
+  filterArchive();
+  byId('pilot').value=entry.row.id;
+  if (byId('pilot').value !== entry.row.id) {
+    byId('historyNote').textContent='Bu maç artık yerelde kullanılamıyor. Sayfayı yenileyin.';
+    return;
+  }
+  byId('model').value='fixed';
+  byId('interval').value=1;
+  state.side=entry.side;
+  sourceChanged();
+  archiveJump={n};
+  try { byId('setup').requestSubmit(); } finally { archiveJump=null; }
+  byId('top').scrollIntoView();
+}
+
+function renderHistory() {
+  const record=teamRecords.get(byId('historyTeam').value);
+  if (!record) return;
+  const metric=byId('historySkill').value;
+  const cutoff=byId('historyBefore').value;
+  const rows=record.matches.filter(m=>!cutoff || m.row.date<cutoff);
+  const box=byId('historyMetrics'), table=byId('historyRows');
+  box.replaceChildren();
+  table.replaceChildren();
+  byId('historyRotationLabel').hidden=metric!=='reception';
+  const rotation=metric==='reception' ? byId('historyRotation').value : '';
+  const reference=rotation ? 'Aynı takımın diğer rotasyonları' : 'Aynı maçlardaki rakipler';
+  byId('referenceHeading').textContent=rotation?'Diğer rotasyonlar':'Rakip oranı';
+  function numbers(m,field) {
+    if (!rotation) return m[field].stats[metric];
+    const groups=m.team.rotations;
+    if (!groups[rotation]) return [0,0,[]];
+    if (field==='team') return groups[rotation];
+    return Object.entries(groups).filter(([id])=>id!==rotation)
+      .reduce(([a,b],[,[c,d]])=>[a+c,b+d], [0,0]);
+  }
+  const valid = rows.filter(m=>numbers(m,'team')[1] && numbers(m,'opponent')[1]);
+  const higher = m=>{
+    const [a,b]=numbers(m,'team'), [c,d]=numbers(m,'opponent');
+    return b && d && a*d>c*b;
+  };
+  for (const field of ['team','opponent']) {
+    const a=valid.reduce((n,m)=>n+numbers(m,field)[0],0);
+    const b=valid.reduce((n,m)=>n+numbers(m,field)[1],0);
+    const card=element(box,'div','');
+    element(card,'small',field==='team' ? record.name+(rotation?' · P'+rotation:'') : reference);
+    element(card,'strong',pct(a,b));
+    element(card,'span',a+' / '+b+' temas');
+  }
+  const repeats=element(box,'div','');
+  element(repeats,'small',rotation?'P'+rotation+' oranı daha yüksek':'Takım oranı daha yüksek');
+  element(repeats,'strong',valid.length ? valid.filter(higher).length+' / '+valid.length+' maç' : '—');
+  element(repeats,'span','Eşitlikler artış sayılmaz');
+  byId('historyNote').textContent=rows.length ?
+    historyLabels[metric]+(rotation?' · P'+rotation+' ve aynı takımın diğer rotasyonları · Şüpheli rotasyonlar hariç':'')+' · '+rows.length+' maç · '+valid.length+' karşılaştırılabilir. '+
+    'Oranlar geçerli temaslarla ağırlıklıdır. Farkın tekrarı inceleme işaretidir. Rakip gücü ve kadro değişimi hesaba katılmadı.' :
+    'Bu tarihten önce kayıt yok. Tarihi temizleyerek tüm maçları açabilirsiniz.';
+  for (const m of rows.slice().reverse()) {
+    const tr=table.insertRow();
+    tr.insertCell().textContent=m.row.date;
+    tr.insertCell().textContent=m.opponent.name;
+    const own=numbers(m,'team'), rival=numbers(m,'opponent');
+    for (const [a,b] of [own,rival]) tr.insertCell().textContent=pct(a,b)+' · '+a+'/'+b;
+    const diff=tr.insertCell();
+    if (own[1] && rival[1]) {
+      const delta=100*(own[0]/own[1]-rival[0]/rival[1]);
+      diff.textContent=(delta>0?'+':'')+delta.toLocaleString('tr-TR',{maximumFractionDigits:2})+' puan';
+      diff.className=higher(m)?'risk':delta<0?'chance':'';
+    } else diff.textContent='—';
+    const actions=tr.insertCell();
+    element(actions,'button','Maçı aç').onclick=()=>openArchive(m,null);
+    for (const n of new Set(own[2])) element(actions,'button','#'+n).onclick=()=>openArchive(m,n);
+  }
+}
+function filterArchive() {
+  const code=byId('archiveFilter').value;
+  const allowed=new Set(teamRecords.get(code)?.matches.map(m=>m.row.id));
+  const select=byId('pilot');
+  for (const opt of select.options) opt.hidden=!!code && !allowed.has(opt.value);
+  if (select.selectedOptions[0]?.hidden) select.value=[...select.options].find(o=>!o.hidden)?.value || '';
+  sourceChanged();
+}
+for (const [id,record] of rankedTeams) {
+  const label=record.name+' · '+record.matches.length+' maç';
+  for (const select of ['historyTeam','archiveFilter']) byId(select).add(new Option(label,id));
+}
+for (const id of ['historyTeam','historySkill','historyBefore','historyRotation']) byId(id).onchange=renderHistory;
+byId('archiveFilter').onchange=filterArchive;
+byId('history').hidden=!archiveRows.length;
+byId('historyNav').hidden=!archiveRows.length;
+byId('archiveCount').textContent=archiveRows.length+' araştırma maçı';
+renderHistory();
+
 byId('source').onchange = byId('pilot').onchange = sourceChanged;
 request('/dvw-matches').then(({items}) => {
   for (const {id,teams,error} of items) {
-    const option = new Option(id + ' · ' + teams.join(' – ') + (error ? ' · Kullanılamıyor' : ''), id);
+    const record=archiveById.get(id);
+    const label=record ? record.date+' · '+record.group+(record.warnings?' · Rotasyon kapalı':'') : id;
+    const option = new Option(label + ' · ' + teams.join(' – ') + (error ? ' · Kullanılamıyor' : ''), id);
     option.dataset.error = error || '';
     byId('pilot').add(option);
   }
@@ -683,6 +800,8 @@ let openingExample = false;
 byId('example').onclick = event => {
   event.preventDefault();
   byId('source').value = 'DATAVOLLEY';
+  byId('archiveFilter').value='';
+  filterArchive();
   byId('pilot').value = '2019-03-01';
   sourceChanged();
   byId('model').value = 'learned';
@@ -694,6 +813,7 @@ byId('setup').onsubmit = async (event) => {
   event.preventDefault();
   const run = ++state.run;
   const example = openingExample;
+  const jumpTo=archiveJump;
   byId('config').close();
   byId('start').disabled = true;
   byId('status').textContent = 'Maç hazırlanıyor…';
@@ -705,7 +825,9 @@ byId('setup').onsubmit = async (event) => {
     const match = await request('/matches', {method:'POST', headers:{'Content-Type':'application/json'},
       body: JSON.stringify(config)});
     if (run !== state.run) return;
-    const source = real ? 'DataVolley · ' + match.pilotId : 'Sentetik veri';
+    const archived=archiveById.get(match.pilotId);
+    const source = archived ? 'Arşiv · '+archived.group+' · '+archived.date+
+      (archived.warnings?' · Rotasyon kapalı':'') : real ? 'DataVolley · ' + match.pilotId : 'Sentetik veri';
     const m = match.model;
     const label = [...byId('model').options].find(o => o.value === m.id).text;
     state.model = m;
@@ -744,6 +866,7 @@ byId('setup').onsubmit = async (event) => {
       after = page.nextAfter;
       byId('status').textContent = (page.status === 'FINISHED' ? 'Maç tamamlandı · ' : 'Maç sürüyor · ') + source;
       if (page.status === 'FINISHED') {
+        if (jumpTo?.n && state.rows[jumpTo.n-1]) inspectRow(state.rows[jumpTo.n-1]);
         if (example && !state.pinned && state.rows[65]?.rally.sequence === 66) {
           inspectRow(state.rows[65], false);
           state.pinned=true;
