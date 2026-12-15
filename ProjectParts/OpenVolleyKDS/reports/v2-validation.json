@@ -1,0 +1,110 @@
+[
+  {
+    "date": "2012-12-28",
+    "mode": "fixed",
+    "rotations": 2,
+    "players": 0,
+    "explained": 2,
+    "unexplained": 0,
+    "duplicates": 0,
+    "links": 0,
+    "invalidLinks": 0,
+    "changed": 0
+  },
+  {
+    "date": "2015-01-25",
+    "mode": "fixed",
+    "rotations": 2,
+    "players": 0,
+    "explained": 2,
+    "unexplained": 0,
+    "duplicates": 0,
+    "links": 0,
+    "invalidLinks": 0,
+    "changed": 0
+  },
+  {
+    "date": "2018-04-21",
+    "mode": "fixed",
+    "rotations": 0,
+    "players": 0,
+    "explained": 0,
+    "unexplained": 0,
+    "duplicates": 0,
+    "links": 0,
+    "invalidLinks": 0,
+    "changed": 0
+  },
+  {
+    "date": "2019-03-01",
+    "mode": "fixed",
+    "rotations": 0,
+    "players": 4,
+    "explained": 4,
+    "unexplained": 0,
+    "duplicates": 0,
+    "links": 0,
+    "invalidLinks": 0,
+    "changed": 0
+  },
+  {
+    "date": "2019-03-01",
+    "mode": "learned",
+    "rotations": 7,
+    "players": 5,
+    "explained": 12,
+    "unexplained": 0,
+    "duplicates": 0,
+    "links": 22,
+    "invalidLinks": 0,
+    "changed": 0
+  },
+  {
+    "date": "2019-03-01",
+    "mode": "likelihood",
+    "rotations": 5,
+    "players": 5,
+    "explained": 10,
+    "unexplained": 0,
+    "duplicates": 0,
+    "links": 18,
+    "invalidLinks": 0,
+    "changed": 0
+  },
+  {
+    "date": "2020-08-11",
+    "mode": "fixed",
+    "rotations": 0,
+    "players": 0,
+    "explained": 0,
+    "unexplained": 0,
+    "duplicates": 0,
+    "links": 0,
+    "invalidLinks": 0,
+    "changed": 0
+  },
+  {
+    "date": "2020-08-11",
+    "mode": "learned",
+    "rotations": 10,
+    "players": 0,
+    "explained": 10,
+    "unexplained": 0,
+    "duplicates": 0,
+    "links": 0,
+    "invalidLinks": 0,
+    "changed": 0
+  },
+  {
+    "date": "2020-08-11",
+    "mode": "likelihood",
+    "rotations": 7,
+    "players": 0,
+    "explained": 7,
+    "unexplained": 0,
+    "duplicates": 0,
+    "links": 0,
+    "invalidLinks": 0,
+    "changed": 0
+  }
+]

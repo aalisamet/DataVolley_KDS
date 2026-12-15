@@ -123,3 +123,9 @@ Python analiz ve izleyici testleri, Java paketleme ve JavaScript sözdizimi geç
 61. rallideki devam eden blok ve beş hücumda sıfır doğrudan blok kaybı ayrıldı. Çelişkili eşleşmeler sınandı.
 
 Python analiz ve izleyici testleri, Java paketleme ve JavaScript sözdizimi geçti. [Plan](../../../docs/V2-PLAN.md)
+
+## v2.13 · 2026-12-15
+
+Dokuz oynatmada 47 alarmın kaynak ve önerileri denetlendi. Kural dışı bağ, tekrar ve eksik açıklama yok. Uzman değerlendirmesi açık.
+
+Python analiz ve izleyici testleri, Java paketleme ve acceptance.sh ile tam HTTP ve Chrome kabulü geçti. [Plan](../../../docs/V2-PLAN.md)

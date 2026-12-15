@@ -147,3 +147,36 @@ class LinkTests(unittest.TestCase):
                               ('conflicting', [attack, dict(block, evaluationCode='+')])]:
             b = block_evidence([dict(rows[-1], touches=touches)], 'HOME')
             self.assertEqual(b[case], [66])
+
+    def test_link_scope_and_recovery(self):
+        from coaching import describe
+        from copy import deepcopy
+        history = through()
+        last = history.pop()
+        assessment = next(a for a in last['analysis']['assessments']
+                          if a['evidence'].get('playerId') == '02')
+        prior = history[-1]['context']
+        def candidate(key, team='HOME', seq=65):
+            return dict(alarmId=key, team=team, playerId=None, rotation=6,
+                        type='rotation', rallies=[seq])
+        prior['subjects'] = [candidate('valid'), candidate('other', 'AWAY'), candidate('disjoint', seq=64)]
+        def evaluate(active):
+            a = deepcopy(assessment)
+            a['conditionMet'] = active
+            result = dict(assessments=[a], alerts=[a] if active else [])
+            return describe(history, last['rally'], result)['subjects'][0]
+        alarm = evaluate(True)
+        self.assertEqual([x['alarmId'] for x in alarm['related']], ['valid'])
+        recovered = evaluate(False)
+        self.assertEqual(alarm['share'], recovered['share'])
+        self.assertFalse(recovered['related'] or recovered['guidance']['review'])
+        self.assertNotIn('alarmId', recovered)
+
+    def test_held_out_counts(self):
+        from validate_context import audit
+        folder = Path(os.environ.get('DVW_DIR', DEFAULT_DIR))
+        for key, expected in [('2019-03-01', (7, 5)), ('2020-08-11', (10, 0))]:
+            r = audit(folder, key, 'learned')
+            self.assertEqual((r['rotations'], r['players']), expected)
+            self.assertEqual(r['explained'], sum(expected))
+            self.assertFalse(r['changed'] or r['duplicates'] or r['invalidLinks'])

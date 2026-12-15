@@ -21,6 +21,9 @@ const ready = setInterval(() => {
     timeline();
     const sample = [...byId('timeline').querySelectorAll('button')].find(b => b.textContent.startsWith('#66 '));
     sample.click();
+    for (const text of ['Önceki 1/3 · Güncel 4/6', '4 zincir', 'Servisçi 05', 'kayıp 0/5', 'Oyun devam etti 1 (#61)']) {
+      if (!byId('evidence').textContent.includes(text)) throw Error(text);
+    }
     if (!byId('evidence').textContent.includes('51,43') || !byId('evidence').textContent.includes('5/7')
         || byId('evidence').querySelectorAll('.rotations > div').length < 6) throw Error('V2');
     attack.click();

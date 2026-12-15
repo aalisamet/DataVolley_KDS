@@ -4,7 +4,6 @@
 
 | Sürüm | Öncelik | İş | Durum |
 |---|---|---|---|
-| v2.13 | P0 | Doğrulama, senaryolar ve uzman incelemesi | Planlandı |
 | v2.14 | P2 | Araştırma, çok değişkenli model | Koşullu |
 | v2.15 | P0 | Teslim, regresyon, rapor ve sunum | Planlandı |
 
