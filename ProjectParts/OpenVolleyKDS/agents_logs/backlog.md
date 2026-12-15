@@ -4,7 +4,6 @@
 
 | Sürüm | Öncelik | İş | Durum |
 |---|---|---|---|
-| v2.04 | P0 | Analiz, hücum payı | Planlandı |
 | v2.05 | P0 | Analiz, oyuncu ve rotasyon | Planlandı |
 | v2.06 | P0 | Analiz, alarmları bulgularla ilişkilendirme | Planlandı |
 | v2.07 | P0 | KDS, kanıt ve inceleme önerileri | Planlandı |

@@ -28,3 +28,16 @@ class QualityTests(unittest.TestCase):
         self.assertEqual(sum(c['rotations'] for c in counts), 826)
         self.assertEqual(sum(c['skills']['ATTACK'] for c in counts), 1141)
         self.assertEqual([c['paired'] for c in counts], [27, 79, 110, 246, 2])
+
+    def test_attack_share(self):
+        from context_stats import workload
+        rows = pilot()
+        w = workload(rows[:66], 'HOME', '02')
+        self.assertEqual(w['current']['rallies'], [58, 61, 63, 65, 66])
+        for key, expected in [('current', 5/7), ('previous', 1/5), ('history', 9/34)]:
+            self.assertEqual(w[key]['rate'], expected)
+        self.assertEqual(round(w['previous']['changePoints'], 2), 51.43)
+        self.assertEqual(round(w['history']['changePoints'], 2), 44.96)
+        self.assertIsNone(workload(rows[:54], 'HOME', '02')['current']['rate'])
+        self.assertIsNone(workload(rows[:55], 'HOME', '02')['previous']['rate'])
+        self.assertIsNone(workload([dict(r, touches=[]) for r in rows[:66]], 'HOME', '02')['current']['rate'])

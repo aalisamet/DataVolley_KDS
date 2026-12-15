@@ -43,3 +43,36 @@ def duplicate_keys(rows, date, teams):
     reverse = tuple((s, not won) for s, won in points)
     return (rows[0]['matchId'], (date, tuple(sorted(t.strip().casefold() for t in teams))),
             min(points, reverse))
+
+
+def windows(rows, width=10):
+    current_set = rows[-1]['setNumber']
+    current = [r for r in rows[-width:] if r['setNumber'] == current_set]
+    previous = [r for r in rows[-2*width:-width] if r['setNumber'] == current_set]
+    return current, previous, rows[:-width]
+
+
+def attempts(rows, team):
+    for r in rows:
+        for i, t in enumerate(r['touches']):
+            if t['team'] == team and t['skill'] == 'ATTACK' and t.get('evaluationCode') in ATTACK_CODES:
+                yield r, i, t
+
+
+def share(rows, team, player, minimum=1):
+    tries = list(attempts(rows, team))
+    ids = [r['sequence'] for r, _, t in tries if t.get('playerId') == player]
+    unknown = sum(not t.get('playerId') for _, _, t in tries)
+    return dict(start=rows[0]['sequence'] if rows else None, end=rows[-1]['sequence'] if rows else None,
+                player=len(ids), team=len(tries), unknown=unknown, rallies=ids,
+                rate=ratio(len(ids), len(tries)) if len(rows) >= minimum and not unknown else None)
+
+
+def workload(rows, team, player):
+    now, prior, past = windows(rows)
+    result = dict(current=share(now, team, player, 10), previous=share(prior, team, player, 10),
+                  history=share(past, team, player))
+    for key in ('previous', 'history'):
+        a, b = result['current']['rate'], result[key]['rate']
+        result[key]['changePoints'] = None if None in (a, b) else 100 * (a - b)
+    return result

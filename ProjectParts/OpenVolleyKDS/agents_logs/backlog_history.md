@@ -69,3 +69,9 @@ Dört sayfalık teknik rapor, dokuz bölümlü sunum ve iki demo teslim edildi. 
 Beş dosyada 828 ralli, 826 rotasyon, 1.141 hücum ve doğrudan pas bağları doğrulandı.
 
 Python analiz ve izleyici testleri, Java paketleme ve iki pilotun tekrarı geçti. [Plan](../../../docs/V2-PLAN.md)
+
+## v2.04 · 2026-12-15
+
+HOME 02 için 1/5, 5/7 ve 9/34 payları doğrulandı. Eksik pencerede değişim hesaplanmıyor.
+
+Python analiz ve izleyici testleri, Java paketleme geçti. [Plan](../../../docs/V2-PLAN.md)
