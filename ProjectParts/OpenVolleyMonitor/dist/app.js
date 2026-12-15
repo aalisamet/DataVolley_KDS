@@ -120,6 +120,13 @@ function evidencePanel(subject, rally) {
         s.previous.n+'/'+s.previous.d+' · Güncel '+s.current.n+'/'+s.current.d);
     }
   }
+  const reception = subject.receptions;
+  element(box,'h3','Manşet sonrası ilk hücum · ' + reception.chains.length + ' zincir');
+  if (!reception.chains.length) element(box,'p','Bu aralıkta eşleşen ilk hücum yok.');
+  for (const c of reception.chains) {
+    element(box,'p','#'+c.sequence+' · Manşet '+(c.receiver ?? '?')+' ('+(c.reception ?? '?')+
+      ') · Pas '+(c.setter ?? 'bilinmiyor')+' · Hücum '+(c.attacker ?? '?')+' ('+(c.outcome ?? '?')+')');
+  }
   for (const text of guidance.findings) element(box,'p',text);
   for (const text of guidance.review) element(box,'p',text,'review');
   for (const text of guidance.limits) element(box,'p',text,'limit');

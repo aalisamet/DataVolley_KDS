@@ -105,3 +105,9 @@ Python analiz ve izleyici testleri, Java paketleme ve acceptance.sh ile tam HTTP
 Eşleşen pas payı 1/3 ve 4/6 olarak doğrulandı. 2020 yetersiz kapsamda kapalı kaldı.
 
 Python analiz ve izleyici testleri, Java paketleme ve JavaScript sözdizimi geçti. [Plan](../../../docs/V2-PLAN.md)
+
+## v2.10 · 2026-12-15
+
+İlk hücum zincirleri 58, 63, 65 ve 66. rallilere bağlandı. Ace, kesinti ve eksik pas durumları sınandı.
+
+Python analiz ve izleyici testleri, Java paketleme ve JavaScript sözdizimi geçti. [Plan](../../../docs/V2-PLAN.md)

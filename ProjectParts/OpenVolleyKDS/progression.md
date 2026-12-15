@@ -90,3 +90,5 @@ Bu bölüm ilk simülatör kabulünü kaydeder. Analiz ve gerçek DVW pilotları
 - [x] v2.08 · Alarm çizelgesi, filtreler, kaynak ralliler ve P1–P6 karşılaştırması eklendi. Chrome 66. ralli ve kaynak değişimini sınadı.
 
 - [x] v2.09 · Eşleşen pas payı 1/3 ve 4/6 olarak doğrulandı. 2020 yetersiz kapsamda kapalı kaldı.
+
+- [x] v2.10 · İlk hücum zincirleri 58, 63, 65 ve 66. rallilere bağlandı. Ace, kesinti ve eksik pas durumları sınandı.

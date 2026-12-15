@@ -108,3 +108,17 @@ class LinkTests(unittest.TestCase):
         low = distribution(pilot('2020-08-11'), 'HOME', '02')
         self.assertFalse(low['setters'])
         self.assertIn('80', low['reason'])
+
+    def test_first_attack_chain(self):
+        from context_stats import reception_chains
+        rows = pilot()[56:66]
+        c = reception_chains(rows, 'HOME', '02')
+        self.assertEqual([x['sequence'] for x in c['chains']], [58, 63, 65, 66])
+        self.assertEqual(c['excluded']['serveError'], 1)
+        ts = rows[-1]['touches']
+        altered = [dict(rows[-1], touches=touches) for touches in
+                   ([dict(ts[0], evaluationCode='#'), *ts[1:]], ts[:2]+ts[3:],
+                    ts[:2]+[ts[0]]+ts[2:], ts[:2]+[dict(ts[2], skill='FREEBALL')]+ts[3:])]
+        c = reception_chains(altered, 'HOME')
+        self.assertEqual(c['excluded'], {'ace':1, 'interrupted':1, 'freeball':1})
+        self.assertEqual(c['missingSet'], 1)

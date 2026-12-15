@@ -130,3 +130,46 @@ def distribution(rows, team, player):
     now, old = tally(current), tally(previous)
     setters = [dict(setter=k, current=now[k], previous=old[k]) for k in sorted(now.keys() & old.keys())]
     return dict(base, setters=setters, reason=None if setters else 'İki pencerede ortak pas veren yok.')
+
+
+def reception_chains(rows, team, player=None):
+    """Follow the first possession only. Preserve raw evaluation symbols."""
+    excluded = Counter()
+    chains = []
+    for row in rows:
+        if row['servingTeam'] == team:
+            continue
+        contacts = row['touches']
+        if not row['servingTeam'] or not contacts or contacts[0]['skill'] != 'SERVE':
+            excluded['unknown'] += 1
+            continue
+        serve = contacts[0]
+        if serve['evaluationCode'] in ('#', '='):
+            excluded['ace' if serve['evaluationCode'] == '#' else 'serveError'] += 1
+            continue
+        if len(contacts) < 2 or contacts[1]['team'] != team or contacts[1]['skill'] != 'RECEPTION':
+            excluded['noReception'] += 1
+            continue
+        reception = contacts[1]
+        if reception['evaluationCode'] == '=':
+            excluded['receptionError'] += 1
+            continue
+        i = 2
+        setter = None
+        if len(contacts) > i and contacts[i]['team'] == team and contacts[i]['skill'] == 'SET':
+            setter = contacts[i]
+            i += 1
+        if len(contacts) <= i or contacts[i]['team'] != team:
+            excluded['interrupted'] += 1
+            continue
+        attack = contacts[i]
+        if attack['skill'] != 'ATTACK':
+            excluded['freeball' if attack['skill'] == 'FREEBALL' else 'interrupted'] += 1
+            continue
+        if player and attack['playerId'] != player:
+            excluded['otherPlayer'] += 1
+            continue
+        chains.append(dict(sequence=row['sequence'], receiver=reception.get('playerId'),
+                           reception=reception.get('evaluationCode'), setter=setter and setter.get('playerId'),
+                           attacker=attack.get('playerId'), outcome=attack.get('evaluationCode')))
+    return dict(chains=chains, missingSet=sum(c['setter'] is None for c in chains), excluded=dict(excluded))
