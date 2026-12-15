@@ -16,6 +16,7 @@ from detectors import MatchAnalyzer
 from replay import DEFAULT_DIR, Replay, TEAMS, catalog
 
 from pilot_models import engine_for
+from coaching import describe
 
 ASSETS = {'/': ('index.html', 'text/html'), '/app.js': ('app.js', 'application/javascript'),
           '/style.css': ('style.css', 'text/css')}
@@ -90,7 +91,10 @@ class Monitor(BaseHTTPRequestHandler):
             for event in page['items']:
                 assessment = engine.process(event)
                 if assessment is not None:
-                    history.append({'rally': event, 'analysis': assessment})
+                    item = {'rally': event, 'analysis': assessment}
+                    if replay:
+                        item['context'] = describe(history, event, assessment)
+                    history.append(item)
         except ValueError as exc:
             return self.reply({'error': str(exc)}, 400)
         except URLError as exc:

@@ -54,3 +54,36 @@ class QualityTests(unittest.TestCase):
         r = dict(rows[-1], setterPositionBefore={})
         self.assertEqual(player_rotations([r], 'HOME', '02')['unknown']['errors'], 1)
         self.assertEqual(player_rotations([r], 'AWAY', '02')['unknown']['errors'], 0)
+
+
+def through(limit=66, date='2019-03-01', mode='learned'):
+    from coaching import describe
+    from pilot_models import engine_for
+    engine = engine_for(Path(os.environ.get('DVW_DIR', DEFAULT_DIR)), date, mode)
+    history = []
+    for row in pilot(date)[:limit]:
+        result = engine.process(row)
+        history.append(dict(rally=row, analysis=result, context=describe(history, row, result)))
+    return history
+
+
+class LinkTests(unittest.TestCase):
+    def test_prefix_and_uniqueness(self):
+        from coaching import describe
+        past = through()
+        full = through(193)
+        self.assertEqual(past, full[:66])
+        ids = [s['alarmId'] for item in full for s in item['context']['subjects'] if 'alarmId' in s]
+        self.assertEqual(len(set(ids)), 12)
+        self.assertEqual(len(ids), 12)
+        item = past[-1]
+        with self.assertRaises(ValueError):
+            describe(past, item['rally'], item['analysis'])
+        with self.assertRaises(ValueError):
+            describe(past[:-2], item['rally'], item['analysis'])
+        with self.assertRaises(ValueError):
+            describe(past[:-1], dict(item['rally'], matchId='other'), item['analysis'])
+        for x in full:
+            for s in x['context']['subjects']:
+                self.assertTrue(all(full[n-1]['rally']['setNumber'] == x['rally']['setNumber']
+                                    for n in s['rallies']))

@@ -81,3 +81,9 @@ Python analiz ve izleyici testleri, Java paketleme geçti. [Plan](../../../docs/
 Oyuncunun P1–P6 verimi ve ilk hücumları ayrıldı. P6 içinde iki hata ve eksik konum sınandı.
 
 Python analiz ve izleyici testleri, Java paketleme geçti. [Plan](../../../docs/V2-PLAN.md)
+
+## v2.06 · 2026-12-15
+
+Aynı takım, set ve ortak rallideki alarmlar bağlandı. 193 rallide 12 benzersiz alarm, sıra ve gelecek bilgisi sınandı.
+
+Python analiz ve izleyici testleri, Java paketleme geçti. [Plan](../../../docs/V2-PLAN.md)
