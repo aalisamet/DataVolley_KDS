@@ -141,3 +141,9 @@ Python analiz ve izleyici testleri, Java paketleme geçti. [Plan](../../../docs/
 Alarm kaynakları tetikleme aralığıyla sınırlandı. 41 Python testi, dokuz karşılaştırma, beş simülasyon ve Chrome geçti. İki oturum, klavye, 390 piksel ekran ve 13 slayt ayrıca denetlendi.
 
 Python analiz ve izleyici testleri, Java paketleme ve acceptance.sh ile tam HTTP ve Chrome kabulü geçti. [Plan](../../../docs/V2-PLAN.md)
+
+## v2.16 · 2026-12-15
+
+Açılışa doğrudan 2019 maçını oynatıp 66. ralliyi seçen düğme ve seçili ralli özeti eklendi. Simülasyona geçişte eski kanıtın temizlenmesi doğrulandı.
+
+Python analiz ve izleyici testleri, Java paketleme ve acceptance.sh ile tam HTTP ve Chrome kabulü geçti. [Plan](../../../docs/V2-PLAN.md)

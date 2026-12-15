@@ -188,7 +188,50 @@ function timeline() {
     q.paired+'/'+(q.skills.ATTACK || 0)+' · '+count+' seçili alarm' : 'Kontrollü simülasyon · '+count+' seçili alarm';
 }
 
+function overview(rally, analysis, context) {
+  const box = byId('metrics');
+  box.replaceChildren();
+  byId('overview').hidden = false;
+  const hit = analysis.alerts.find(a => a.evidence.playerId) || analysis.alerts[0] ||
+    analysis.assessments.find(a => a.conditionMet) || analysis.assessments.find(a => a.evidence.playerId)
+    || analysis.assessments[0];
+  const e = hit?.evidence;
+  const subject = context?.subjects.find(s => s.team === e?.team &&
+    (e.rotation ? s.rotation === e.rotation : s.playerId === e.playerId));
+  const who = e ? ' · '+e.team+' '+(e.rotation ? 'P'+e.rotation : e.playerId) : '';
+  byId('focusTitle').textContent = 'Seçili ralli #'+rally.sequence+who;
+  function metric(name,value) {
+    const cell = element(box,'div','');
+    element(cell,'small',name);
+    element(cell,'strong',value);
+  }
+  const fraction = v => v.rate == null ? 'Yetersiz' : v.player+'/'+v.team;
+  if (e?.playerId) {
+    metric('Hücum verimi',number(e.efficiency));
+    if (subject) {
+      metric('Önceki hücum payı',fraction(subject.share.previous));
+      metric('Güncel hücum payı',fraction(subject.share.current));
+      metric('Blokla kayıp',subject.blocks.confirmed.length+'/'+subject.blocks.attempts);
+    } else {
+      metric('Hücum',e.attempts);
+      metric('Hata',e.errors);
+      metric('Blokla kayıp',e.blocked);
+    }
+  } else if (e) {
+    metric('Beklenen side-out','%'+number(100*e.expectedSideoutProbability));
+    metric('Önceki CUSUM',number(e.previousCusum));
+    metric('Güncel CUSUM',number(e.cusum));
+    metric('Alarm sınırı','> '+number(e.threshold));
+  }
+  const status = !hit ? 'Veri yetersiz' : analysis.alerts.includes(hit) ? 'Yeni alarm' :
+    hit.conditionMet ? 'İhlal sürüyor' : 'Alarm yok';
+  byId('focusNote').textContent = [status,subject?.guidance.review[0],
+    !context && 'Simülasyon · Pas, manşet ve blok ilişkileri için DataVolley kaydını açın.'].filter(Boolean).join(' · ');
+}
+byId('openEvidence').onclick = () => byId('evidence').scrollIntoView({block:'start'});
+
 function inspectRow({rally, analysis, context}, scroll = true) {
+  overview(rally, analysis, context);
   const panel = byId('evidence');
   panel.replaceChildren();
   function line(tag, text, css = '') {
@@ -234,7 +277,7 @@ function inspectRow({rally, analysis, context}, scroll = true) {
   line('p', 'Temaslar · ' + (rally.touches.map(t =>
     t.team + ' ' + (t.playerId ?? '?') + ' ' + t.skill + ' ' + (t.evaluationCode ?? '?')).join(' → ') || 'Kayıt yok'));
   byId('detail').textContent = JSON.stringify({model:state.model, rally, analysis, context}, null, 2);
-  if (scroll) panel.scrollIntoView({block:'nearest'});
+  if (scroll) panel.scrollIntoView({block:'start'});
 }
 
 function renderRows() {
@@ -313,9 +356,15 @@ request('/dvw-matches').then(({items}) => {
     option.dataset.error = error || '';
     byId('pilot').add(option);
   }
+  const available = items.some(x => x.id === '2019-03-01' && !x.error);
+  byId('example').disabled = !available;
+  byId('exampleNote').textContent = available
+    ? '2019 · HOME 02 · Hücum yükünü, pasları ve blokları karşılaştırın. Simülasyon yalnız kontrollü test içindir.'
+    : '2019 örneği eksik. İzleyici klasöründe python3 prepare_matches.py çalıştırın.';
   byId('pilot').value = items.find(x => !x.error)?.id || items[0]?.id || '';
   sourceChanged();
 }).catch(() => {
+  byId('exampleNote').textContent = 'Maç listesi alınamadı. İzleyici bağlantısını kontrol edin.';
   byId('pilot').add(new Option('Maç listesi alınamadı', ''));
   sourceChanged();
 });
@@ -324,9 +373,22 @@ sourceChanged();
 byId('teamFilter').onchange = byId('playerFilter').onchange = timeline;
 byId('skill').onchange = court;
 byId('only').onchange = renderRows;
+let openingExample = false;
+byId('example').onclick = event => {
+  event.preventDefault();
+  byId('source').value = 'DATAVOLLEY';
+  byId('pilot').value = '2019-03-01';
+  sourceChanged();
+  byId('model').value = 'learned';
+  byId('interval').value = 1;
+  openingExample = true;
+  try { byId('setup').requestSubmit(); } finally { openingExample = false; }
+};
 byId('setup').onsubmit = async (event) => {
   event.preventDefault();
   const run = ++state.run;
+  const example = openingExample;
+  byId('overview').hidden = true;
   byId('start').disabled = true;
   byId('status').textContent = 'Maç hazırlanıyor…';
   try {
@@ -369,7 +431,13 @@ byId('setup').onsubmit = async (event) => {
       update(page.items);
       after = page.nextAfter;
       byId('status').textContent = (page.status === 'FINISHED' ? 'Maç tamamlandı · ' : 'Maç sürüyor · ') + source;
-      if (page.status === 'FINISHED') break;
+      if (page.status === 'FINISHED') {
+        if (example && state.rows[65]?.rally.sequence === 66) {
+          inspectRow(state.rows[65], false);
+          byId('overview').scrollIntoView({block:'center'});
+        }
+        break;
+      }
       await new Promise(resolve => setTimeout(resolve, 220));
     }
   } catch (error) {

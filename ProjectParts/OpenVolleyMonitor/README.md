@@ -51,3 +51,7 @@ Alarm geçmişindeki düğme veya ralli numarası aynı kanıt alanını açar. 
 [İki demo ve kurallar](../../Reports/V2-Rapor.md) · [Kabul kanıtı](../../ProjectParts/OpenVolleyKDS/reports/v2-validation.md)
 
 DataVolley modunda HOME 02 için 2019 maçının 66. rallisini açın. Yük, rotasyon, ortak ralliler ve koşullu temaslar Python izleyicisindeki `context.subjects` alanında bulunur. Pas için %80 eşleşme başlangıç varsayımıdır. Yük tek başına alarm üretmez. Java sözleşmesi korunur. Beş dosyalık pilot dışında yeni eğitim yapılmadı. Çok değişkenli model ve uzman değerlendirmesi açıktır.
+
+## v2.16 · Tek tıkla örnek inceleme
+
+Açılışta **66. ralliyi incele** düğmesi 2019 maçını öğrenilmiş fark modeliyle oynatıp HOME 02 değerlendirmesini seçer. Skor maçın sonunu, seçili ralli kartı 66. ralliyi gösterir. Hücum payları ve blok kaybı gerçek yanıttan hesaplanır. **Kanıtlara git** ile ayrıntılara ulaşılır. Simülatörde aynı kart kontrollü eşik ölçümlerini gösterir.

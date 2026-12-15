@@ -49,6 +49,8 @@ Bu adaylar yalnız araştırmada incelendi. İzleyicide beş izinli kayıt açı
 
 ## Gerçek maç ve öğrenilmiş analiz
 
+**v2.16** · Açılıştaki **66. ralliyi incele** düğmesi 2019 maçını oynatır ve HOME 02 için önceki ve güncel hücum payını açar. Simülasyon ayrı bir kontrollü denemedir.
+
 Python 3.10+ ile proje kökünden çalıştırın. İlk komut beş örneği indirir ve özetlerini denetler. Mevcut dosyaları tekrar indirmez.
 
 ```sh

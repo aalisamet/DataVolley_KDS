@@ -102,3 +102,5 @@ Bu bölüm ilk simülatör kabulünü kaydeder. Analiz ve gerçek DVW pilotları
 - [x] v2.14 · Beş pilotta organizasyon başına tek dosya var. Yeni kaynaklarda izin ve sezon teyidi eksik. Çok değişkenli model ertelendi.
 
 - [x] v2.15 · Alarm kaynakları tetikleme aralığıyla sınırlandı. 41 Python testi, dokuz karşılaştırma, beş simülasyon ve Chrome geçti. İki oturum, klavye, 390 piksel ekran ve 13 slayt ayrıca denetlendi.
+
+- [x] v2.16 · Açılışa doğrudan 2019 maçını oynatıp 66. ralliyi seçen düğme ve seçili ralli özeti eklendi. Simülasyona geçişte eski kanıtın temizlenmesi doğrulandı.

@@ -5,7 +5,12 @@
 <title>OpenVolley | Maç izleme</title>
 <link rel="stylesheet" href="/style.css">
 <main>
- <header><span>OPENVOLLEY</span><h1>Maç izleme</h1><p id="status" role="status">Senaryo seçip maçı başlatın.</p></header>
+ <header><span>OPENVOLLEY · v2.16</span><h1>Maç izleme</h1><p id="status" role="status">Senaryo seçip maçı başlatın.</p></header>
+ <section class="intro">
+  <div><h2>DataVolley · Hücum analizi</h2>
+  <p id="exampleNote">2019 maç kaydı kontrol ediliyor…</p></div>
+  <button id="example" type="button" disabled>66. ralliyi incele</button>
+ </section>
  <form id="setup">
   <label>Kaynak<select id="source"><option value="SIMULATOR">Simülatör</option><option value="DATAVOLLEY">DataVolley · Gerçek maç</option></select></label>
   <label hidden id="pilotLabel">Kayıtlı maç<select id="pilot"></select></label>
@@ -29,6 +34,10 @@
  <p id="notice" role="status" hidden></p>
  <p id="activeModel" role="status"></p>
  <section class="score" aria-label="Maç skoru"><div><span id="homeName">Ev sahibi</span><strong id="homeScore">0</strong></div><div><span id="set">Set 1</span><strong id="rally">0</strong><small>Ralli</small></div><div><span id="awayName">Konuk</span><strong id="awayScore">0</strong></div></section>
+ <section id="overview" hidden>
+  <div class="bar"><h2 id="focusTitle"></h2><button type="button" id="openEvidence">Kanıtlara git ↓</button></div>
+  <div id="metrics"></div><p id="focusNote"></p>
+ </section>
  <section id="trend" hidden><div class="filters"><h2>Alarm zaman çizelgesi</h2>
  <label>Takım<select id="teamFilter"><option value="">İki takım</option><option>HOME</option><option>AWAY</option></select></label>
  <label>Hücumcu<select id="playerFilter"></select></label></div><p id="quality"></p>

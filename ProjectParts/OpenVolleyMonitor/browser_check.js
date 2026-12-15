@@ -1,15 +1,13 @@
 const ready = setInterval(() => {
   if (byId('pilot').options.length !== 5) return;
   clearInterval(ready);
-  byId('source').value = 'DATAVOLLEY';
-  byId('pilot').value = '2019-03-01';
-  sourceChanged();
-  byId('model').value = 'learned';
-  byId('interval').value = 1;
-  byId('setup').requestSubmit();
+  byId('example').click();
   const check = setInterval(() => {
     if (!byId('status').textContent.includes('tamamlandı')) return;
     clearInterval(check);
+    if (byId('overview').hidden || !byId('focusTitle').textContent.includes('#66 · HOME 02') ||
+        !byId('metrics').textContent.includes('5/7') || !byId('metrics').textContent.includes('1/5'))
+      throw Error('Example summary');
     const links = [...byId('alerts').querySelectorAll('button')];
     const attack = links.find(b => b.textContent.includes('Hücum'));
     const rotation = links.find(b => b.textContent.includes('CUSUM'));
@@ -45,6 +43,8 @@ const ready = setInterval(() => {
       if (!byId('status').textContent.includes('tamamlandı')) return;
       clearInterval(simulated);
       const hit = state.rows[5].analysis.alerts.find(a => a.evidence.rotation === 4);
+      if (byId('metrics').textContent.includes('5/7') || !byId('focusNote').textContent.includes('Simülasyon'))
+        throw Error('Stale overview');
       if (!hit || hit.evidence.cusum !== 3 || state.model.id !== 'demo' ||
           byId('playerFilter').value || byId('teamFilter').value || state.rows.length !== 181 || byId('court').hidden) throw Error('P4');
       document.title = 'PASS';
