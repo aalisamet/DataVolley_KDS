@@ -129,3 +129,9 @@ Python analiz ve izleyici testleri, Java paketleme ve JavaScript sözdizimi geç
 Dokuz oynatmada 47 alarmın kaynak ve önerileri denetlendi. Kural dışı bağ, tekrar ve eksik açıklama yok. Uzman değerlendirmesi açık.
 
 Python analiz ve izleyici testleri, Java paketleme ve acceptance.sh ile tam HTTP ve Chrome kabulü geçti. [Plan](../../../docs/V2-PLAN.md)
+
+## v2.14 · 2026-12-15
+
+Beş pilotta organizasyon başına tek dosya var. Yeni kaynaklarda izin ve sezon teyidi eksik. Çok değişkenli model ertelendi.
+
+Python analiz ve izleyici testleri, Java paketleme geçti. [Plan](../../../docs/V2-PLAN.md)

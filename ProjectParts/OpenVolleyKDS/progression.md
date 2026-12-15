@@ -98,3 +98,5 @@ Bu bölüm ilk simülatör kabulünü kaydeder. Analiz ve gerçek DVW pilotları
 - [x] v2.12 · 61. rallideki devam eden blok ve beş hücumda sıfır doğrudan blok kaybı ayrıldı. Çelişkili eşleşmeler sınandı.
 
 - [x] v2.13 · Dokuz oynatmada 47 alarmın kaynak ve önerileri denetlendi. Kural dışı bağ, tekrar ve eksik açıklama yok. Uzman değerlendirmesi açık.
+
+- [x] v2.14 · Beş pilotta organizasyon başına tek dosya var. Yeni kaynaklarda izin ve sezon teyidi eksik. Çok değişkenli model ertelendi.
