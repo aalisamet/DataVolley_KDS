@@ -88,3 +88,5 @@ Bu bölüm ilk simülatör kabulünü kaydeder. Analiz ve gerçek DVW pilotları
 - [x] v2.07 · Alarm varsa yük, doğrudan blok kaybı ve rotasyon hataları açıklanır. Sabit kural sessizken öneri üretilmez.
 
 - [x] v2.08 · Alarm çizelgesi, filtreler, kaynak ralliler ve P1–P6 karşılaştırması eklendi. Chrome 66. ralli ve kaynak değişimini sınadı.
+
+- [x] v2.09 · Eşleşen pas payı 1/3 ve 4/6 olarak doğrulandı. 2020 yetersiz kapsamda kapalı kaldı.

@@ -111,6 +111,15 @@ function evidencePanel(subject, rally) {
     }
     if (rotations.unknown.attempts) element(box,'p','Konumu bilinmeyen hücum ' + rotations.unknown.attempts);
   }
+  if (subject.distribution) {
+    const d = subject.distribution;
+    element(box,'h3','Pas dağılımı · Takım eşleşmesi ' + d.paired + '/' + d.attempts);
+    if (d.reason) element(box,'p',d.reason);
+    for (const s of d.setters) {
+      element(box,'p','Forma ' + s.setter + ' tarafından bu oyuncuya verilen eşleşmiş paslar · Önceki ' +
+        s.previous.n+'/'+s.previous.d+' · Güncel '+s.current.n+'/'+s.current.d);
+    }
+  }
   for (const text of guidance.findings) element(box,'p',text);
   for (const text of guidance.review) element(box,'p',text,'review');
   for (const text of guidance.limits) element(box,'p',text,'limit');

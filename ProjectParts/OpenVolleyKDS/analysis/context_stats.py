@@ -98,3 +98,35 @@ def player_rotations(rows, team, player):
                       firstAfterReception=c['firstAfterReception'], other=c['other'],
                       efficiency=ratio(c['kills'] - c['errors'] - c['blocked'], c['attempts']))
             for key, c in groups.items()}
+
+
+def distribution(rows, team, player):
+    """Share of each identified setter's paired attacks sent to this player."""
+    current, previous, _ = windows(rows)
+    team_attacks = sum(1 for _ in attempts(rows, team))
+    paired = sum(s['team'] == team for r in rows for s, _ in set_pairs(r))
+    rate = ratio(paired, team_attacks)
+    base = dict(paired=paired, attempts=team_attacks, rate=rate,
+                sensitivity={str(t): rate is not None and 100*rate >= t for t in (70, 80, 90)})
+    if not base['sensitivity']['80']:
+        return dict(base, reason='Eşleşen pas oranı %80 sınırının altında veya hücum yok.', setters=[])
+    if len(previous) != 10:
+        return dict(base, reason='Aynı sette iki tam pencere gerekiyor.', setters=[])
+
+    def tally(window):
+        hits, totals = Counter(), Counter()
+        refs = {}
+        for row in window:
+            for setter, attack in set_pairs(row):
+                if setter['team'] != team:
+                    continue
+                key = setter['playerId']
+                totals[key] += 1
+                if attack['playerId'] == player:
+                    hits[key] += 1
+                    refs.setdefault(key, []).append(row['sequence'])
+        return {k: dict(n=hits[k], d=d, rallies=refs.get(k, [])) for k, d in totals.items()}
+
+    now, old = tally(current), tally(previous)
+    setters = [dict(setter=k, current=now[k], previous=old[k]) for k in sorted(now.keys() & old.keys())]
+    return dict(base, setters=setters, reason=None if setters else 'İki pencerede ortak pas veren yok.')

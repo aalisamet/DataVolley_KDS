@@ -1,5 +1,5 @@
 """Describe existing detector results using only the observed DVW prefix."""
-from context_stats import coverage, player_rotations, windows, workload
+from context_stats import distribution, coverage, player_rotations, windows, workload
 
 
 def rotation_run(history, event, evidence):
@@ -37,7 +37,7 @@ def describe(history, event, result):
             entry['alarmId'] = '/'.join(map(str, [event['matchId'], event['setNumber'], team,
                                                    kind, player or e['rotation'], event['sequence']]))
         if player:
-            entry.update(share=workload(rows, team, player),
+            entry.update(distribution=distribution(rows, team, player), share=workload(rows, team, player),
                          rotations=player_rotations(now, team, player),
                          priorRotations=player_rotations(past, team, player))
             entry['rallies'] = sorted(set(entry['share']['current']['rallies']))

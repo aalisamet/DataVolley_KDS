@@ -97,3 +97,14 @@ class LinkTests(unittest.TestCase):
         self.assertTrue(advice['limits'])
         fixed = through(mode='fixed')[-1]['context']['subjects']
         self.assertFalse(next(s for s in fixed if s['playerId']=='02')['guidance']['review'])
+
+    def test_set_distribution(self):
+        from context_stats import distribution
+        d = distribution(pilot()[:66], 'HOME', '02')
+        s = next(a for a in d['setters'] if a['setter']=='04')
+        self.assertEqual(s['current'], dict(n=4, d=6, rallies=[58, 63, 65, 66]))
+        self.assertEqual((s['previous']['n'], s['previous']['d']), (1, 3))
+        self.assertTrue(all(d['sensitivity'].values()))
+        low = distribution(pilot('2020-08-11'), 'HOME', '02')
+        self.assertFalse(low['setters'])
+        self.assertIn('80', low['reason'])

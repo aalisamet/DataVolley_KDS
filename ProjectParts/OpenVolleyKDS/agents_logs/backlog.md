@@ -4,7 +4,6 @@
 
 | Sürüm | Öncelik | İş | Durum |
 |---|---|---|---|
-| v2.09 | P1 | Pas dağılımı | Koşullu |
 | v2.10 | P1 | Manşetten ilk hücuma geçiş | Koşullu |
 | v2.11 | P1 | Rakip servis dağılımı | Koşullu |
 | v2.12 | P1 | Blok ve hücum ilişkisi | Koşullu |

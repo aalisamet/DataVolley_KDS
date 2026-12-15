@@ -99,3 +99,9 @@ Python analiz ve izleyici testleri, Java paketleme geçti. [Plan](../../../docs/
 Alarm çizelgesi, filtreler, kaynak ralliler ve P1–P6 karşılaştırması eklendi. Chrome 66. ralli ve kaynak değişimini sınadı.
 
 Python analiz ve izleyici testleri, Java paketleme ve acceptance.sh ile tam HTTP ve Chrome kabulü geçti. [Plan](../../../docs/V2-PLAN.md)
+
+## v2.09 · 2026-12-15
+
+Eşleşen pas payı 1/3 ve 4/6 olarak doğrulandı. 2020 yetersiz kapsamda kapalı kaldı.
+
+Python analiz ve izleyici testleri, Java paketleme ve JavaScript sözdizimi geçti. [Plan](../../../docs/V2-PLAN.md)
