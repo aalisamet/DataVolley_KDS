@@ -58,3 +58,5 @@ Bu bölüm ilk simülatör kabulünü kaydeder. Analiz ve gerçek DVW pilotları
 - [x] OV-03 · Beş izinli maç ve 828 ralli HTTP ile doğrulandı. Chrome gerçek maçı, izleyici P4 toparlanma senaryosunu tamamladı. [Kanıt](../OpenVolleyMonitor/README.md)
 
 - [x] OV-09 · 287 ortak rallide manşet bağlamı iki maçta da Brier değerini artırdı. Çevrimdışı pilot olarak kaldı. [Kanıt](reports/reception.md)
+
+- [x] OV-08 · Kontrollü gecikme, tekrar, toparlanma ve set geçişi sınandı. Uzman etiketi yok. [Kanıt](reports/validation.md)

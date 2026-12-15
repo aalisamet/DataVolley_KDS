@@ -31,3 +31,7 @@ Beş izinli maç ve 828 ralli HTTP ile doğrulandı. Chrome gerçek maçı, izle
 ## OV-09 · 2026-12-15
 
 287 ortak rallide manşet bağlamı iki maçta da Brier değerini artırdı. Çevrimdışı pilot olarak kaldı. [Kanıt](../reports/reception.md)
+
+## OV-08 · 2026-12-15
+
+Kontrollü gecikme, tekrar, toparlanma ve set geçişi sınandı. Uzman etiketi yok. [Kanıt](../reports/validation.md)

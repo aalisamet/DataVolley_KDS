@@ -22,3 +22,18 @@ Sayılar tüm maçın alarmlarıdır. Kontrollü başlangıçtan sonra oyun rast
 4. Yakalama = eşleşen aralık / tüm kesin aralıklar. Gecikme = giriş sırası − başlangıç sırası, eşleşenlerde medyan ve örnek sayısı verilir. Eşleşmeyen girişler yalnız tam incelenmiş maçlarda maç başına raporlanır. Belirsiz bölümler ve eksik incelemeler ayrıca sayılır. Payda sıfırsa ölçüm yoktur.
 
 Uzman etiketleri henüz yok. OV-07 sonrasında gerçek oynatma ve öğrenilmiş yöntemlerin kontrollü doğrulaması açık kalır.
+
+## OV-08 · Öğrenilmiş modelin kontrollü sınaması
+
+`python3 -m unittest discover -s analysis -p test_controlled.py` son pilotun 2020 öncesi eğitim ve kalibrasyonunu kullanır. Bunlar dedektör girdisi düzeyinde bağımsız stres testleridir. Servis sırasını izleyen tam maç kontrolü yukarıdaki Java senaryolarıdır.
+
+| Altı ardışık kayıp | İlk fark alarmı | İlk olabilirlik alarmı | Başlangıca göre gecikme |
+|---|---:|---:|---|
+| P2 | 3 | 4 | 2 ve 3 gözlem |
+| P4 | 2 | 2 | 1 ve 1 gözlem |
+
+Her seri ilk gözlemde başlar. Aynı rotasyonda 12 kazanım sonrasında iki yöntemde de skor sıfıra indi. Seri başına yalnız bir alarm açıldı. Aynı ralli yeniden gönderildiğinde durum değişmedi. Tek kayıp ardından kazanımda ihlal yoktu.
+
+Hücumda ilk beş rallide birer blok ve sonraki beş rallide deneme yokken ilk alarm 10. rallide geldi. Başlangıçtan gecikme 9 ralli, ilk uygun pencereden gecikme 0. Dört denemede değerlendirme oluşmadı. Set değişiminde pencere ve rotasyon skoru temizlendi.
+
+[Gerçek maç alarm yükü](comparison.md) ve [hücum sonuçları](protocol.md) ayrıdır. Uzman anotasyonu alınmadı. Bu yüzden gerçek maç yakalama oranı, gereksiz alarm ve gecikme hesaplanmadı.
