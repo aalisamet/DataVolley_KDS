@@ -206,3 +206,30 @@ def serve_distribution(rows, team):
         else:
             item['unknown'] += 1
     return dict(servers=servers, missing=missing)
+
+
+def block_evidence(rows, team, player=None):
+    count = 0
+    links = dict(confirmed=[], continued=[], conflicting=[], unpaired=[], otherBlock=[])
+    for r, i, attack in attempts(rows, team):
+        if player and attack.get('playerId') != player:
+            continue
+        count += 1
+        seq = r['sequence']
+        ts = r['touches']
+        following = ts[i+1] if i+1 < len(ts) else None
+        has_block = following and following['skill'] == 'BLOCK' and following['team'] != team
+        if not has_block:
+            if attack['evaluationCode'] == '/':
+                links['unpaired'].append(seq)
+            continue
+        blocked = attack['evaluationCode'] == '/'
+        if blocked and following.get('evaluationCode') == '#' and r['winnerTeam'] != team and i+2 == len(ts):
+            links['confirmed'].append(seq)
+        elif blocked or following.get('evaluationCode') == '#':
+            links['conflicting'].append(seq)
+        elif i+2 < len(ts) and attack['evaluationCode'] in ('!', '+', '-'):
+            links['continued'].append(seq)
+        else:
+            links['otherBlock'].append(seq)
+    return dict(links, attempts=count, rate=ratio(len(links['confirmed']), count))

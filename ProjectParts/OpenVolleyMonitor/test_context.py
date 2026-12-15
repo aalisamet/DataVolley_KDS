@@ -135,3 +135,15 @@ class LinkTests(unittest.TestCase):
         ace = dict(rows[65], touches=[dict(rows[65]['touches'][0], evaluationCode='#', endZone=None)])
         item = serve_distribution([ace], 'HOME')['servers']['05']
         self.assertEqual((item['unknown'],item['noZone'],item['aces']), (1,1,1))
+
+    def test_block_contact(self):
+        from context_stats import block_evidence
+        rows = pilot()[56:66]
+        b = block_evidence(rows, 'HOME', '02')
+        self.assertEqual((b['attempts'], b['confirmed'], b['continued']), (5, [], [61]))
+        attack = dict(rows[-1]['touches'][-1], evaluationCode='/')
+        block = dict(skill='BLOCK', team='AWAY', evaluationCode='#')
+        for case, touches in [('unpaired', [attack]), ('confirmed', [attack, block]),
+                              ('conflicting', [attack, dict(block, evaluationCode='+')])]:
+            b = block_evidence([dict(rows[-1], touches=touches)], 'HOME')
+            self.assertEqual(b[case], [66])

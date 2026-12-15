@@ -94,3 +94,5 @@ Bu bölüm ilk simülatör kabulünü kaydeder. Analiz ve gerçek DVW pilotları
 - [x] v2.10 · İlk hücum zincirleri 58, 63, 65 ve 66. rallilere bağlandı. Ace, kesinti ve eksik pas durumları sınandı.
 
 - [x] v2.11 · Servisçi, karşılayan ve bölge dağılımları ayrı sayıldı. 2019 maçında 193 servis bölgesi doğrulandı.
+
+- [x] v2.12 · 61. rallideki devam eden blok ve beş hücumda sıfır doğrudan blok kaybı ayrıldı. Çelişkili eşleşmeler sınandı.

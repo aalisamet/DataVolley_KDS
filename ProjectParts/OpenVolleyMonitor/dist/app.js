@@ -140,6 +140,14 @@ function evidencePanel(subject, rally) {
       ' · Eksik karşılayan '+s.unknown+' · Eksik bölge '+s.noZone);
   }
   if (service.missing) element(box,'small','Belirsiz servis kaydı '+service.missing);
+  const blocks = subject.blocks;
+  element(box,'h3','Rakip blokları');
+  if (blocks.attempts) {
+    element(box,'p','Doğrulanan doğrudan kayıp '+blocks.confirmed.length+'/'+blocks.attempts+
+      ' · Oyun devam etti '+blocks.continued.length+
+      (blocks.continued.length ? ' (#'+blocks.continued.join(', #')+')' : '')+
+      ' · Eşleşmeyen '+blocks.unpaired.length+' · Çelişkili '+blocks.conflicting.length);
+  } else element(box,'p','Geçerli hücum yok.');
   for (const text of guidance.findings) element(box,'p',text);
   for (const text of guidance.review) element(box,'p',text,'review');
   for (const text of guidance.limits) element(box,'p',text,'limit');

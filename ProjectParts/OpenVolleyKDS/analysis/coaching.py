@@ -1,5 +1,5 @@
 """Describe existing detector results using only the observed DVW prefix."""
-from context_stats import serve_distribution
+from context_stats import block_evidence, serve_distribution
 from context_stats import reception_chains, distribution, coverage, player_rotations, windows, workload
 
 
@@ -48,6 +48,7 @@ def describe(history, event, result):
         scope = now if player else [rows[n-1] for n in entry["rallies"]]
         entry["receptions"] = reception_chains(scope, team, player)
         entry["serves"] = serve_distribution(scope, team)
+        entry["blocks"] = block_evidence(scope, team, player)
         entry["guidance"] = guidance(entry, e)
         entries.append(entry)
     previous = [s for item in history[-9:] if item['rally']['setNumber'] == event['setNumber']
@@ -80,7 +81,9 @@ def guidance(entry, e):
         review.append('Hücumların bu oyuncuda yoğunlaştığı rallilerde alternatif pas seçeneklerini inceleyin.')
     else:
         findings.append('Önceki pencereye göre hücum payı artmadı.')
-    if e['blocked'] == 0:
+    if entry['blocks']['conflicting'] or entry['blocks']['unpaired']:
+        limits.append('Blok eşleşmesi eksik veya çelişkili. Doğrudan kayıp yorumu sınırlı.')
+    elif e['blocked'] == 0:
         findings.append('Alarm penceresinde blokla doğrudan kayıp kaydedilmedi.')
     for rotation, values in entry['rotations'].items():
         if rotation != 'unknown' and values['errors'] >= 2:

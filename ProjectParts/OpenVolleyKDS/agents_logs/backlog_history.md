@@ -117,3 +117,9 @@ Python analiz ve izleyici testleri, Java paketleme ve JavaScript sözdizimi geç
 Servisçi, karşılayan ve bölge dağılımları ayrı sayıldı. 2019 maçında 193 servis bölgesi doğrulandı.
 
 Python analiz ve izleyici testleri, Java paketleme ve JavaScript sözdizimi geçti. [Plan](../../../docs/V2-PLAN.md)
+
+## v2.12 · 2026-12-15
+
+61. rallideki devam eden blok ve beş hücumda sıfır doğrudan blok kaybı ayrıldı. Çelişkili eşleşmeler sınandı.
+
+Python analiz ve izleyici testleri, Java paketleme ve JavaScript sözdizimi geçti. [Plan](../../../docs/V2-PLAN.md)
