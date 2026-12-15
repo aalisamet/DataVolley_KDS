@@ -26,6 +26,17 @@ const ready = setInterval(() => {
     byId('skill').value = 'ATTACK';
     court();
     if (!byId('court').hidden || !byId('zoneNote').textContent.includes('konisi 242')) throw Error('Koni');
-    document.title = 'PASS';
+    byId('source').value = 'SIMULATOR';
+    sourceChanged();
+    byId('scenario').value = 'ROTATION_SIDEOUT_SLUMP';
+    byId('setup').requestSubmit();
+    const simulated = setInterval(() => {
+      if (!byId('status').textContent.includes('tamamlandı')) return;
+      clearInterval(simulated);
+      const hit = state.rows[5].analysis.alerts.find(a => a.evidence.rotation === 4);
+      if (!hit || hit.evidence.cusum !== 3 || state.model.id !== 'demo' ||
+          state.rows.length !== 181 || byId('court').hidden) throw Error('P4');
+      document.title = 'PASS';
+    }, 150);
   }, 150);
 }, 100);

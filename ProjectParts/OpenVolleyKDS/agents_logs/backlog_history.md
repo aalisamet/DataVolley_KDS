@@ -47,3 +47,7 @@ Aynı on rallilik pencerede sabit ve öğrenilmiş seçenekler, kronolojik iki t
 ## OV-11 · 2026-12-15
 
 Beş dosya sınandı. 191 hücum bölgesi, 242 koni ve 320 servis bölgesi ayrı sayıldı. [Kanıt](../../OpenVolleyMonitor/README.md)
+
+## OV-12 · 2026-12-15
+
+Java paketleme, Python testleri, deney tekrarları ve Chrome içinde iki kaynak doğrulandı. [Kanıt](../../../README.md)

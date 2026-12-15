@@ -27,7 +27,7 @@ def main():
     with HTTPServer(('127.0.0.1', 0), Check) as server, tempfile.TemporaryDirectory() as profile:
         server.matches = {}
         server.dvw_dir = Path(os.environ.get('DVW_DIR', DEFAULT_DIR))
-        server.client = SimulatorClient('http://127.0.0.1:18763')
+        server.client = SimulatorClient(os.environ.get('OV_SIMULATOR', 'http://127.0.0.1:8080'))
         threading.Thread(target=server.serve_forever, daemon=True).start()
         result = subprocess.run([chrome, '--headless', '--disable-gpu', '--no-first-run',
                                  '--disable-background-networking', '--user-data-dir='+profile,
