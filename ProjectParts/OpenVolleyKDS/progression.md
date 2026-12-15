@@ -50,3 +50,5 @@ Bu bölüm ilk simülatör kabulünü kaydeder. Analiz ve gerçek DVW pilotları
 - [x] OV-02 · 828 puan ve 4088 temas eşlendi. Hücum modeli ve sonuçları birebir korundu. [Kanıt](reports/mapping.md)
 
 - [x] OV-04 · İki kronolojik tur sabitlendi. Her iki deney ikişer çalıştırmada referanslarla aynı sonucu verdi. [Kanıt](reports/protocol.md)
+
+- [x] OV-05 · Bernoulli CUSUM ayrı kalibrasyonla sınandı. Önceki pilot değişmedi. [Kanıt](reports/likelihood.md)

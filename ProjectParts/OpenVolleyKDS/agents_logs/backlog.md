@@ -11,7 +11,6 @@ Ayrıntılı kapsam ve kabul koşulları [final ekip isterlerinde](../docs/bitir
 | Kimlik | Öncelik | Hedef | Son doğrulanan durum veya engel | Sonraki adım |
 |---|---|---|---|---|
 | OV-03 | P0 | DVW yeniden oynatma | Ekran sentetik REST akışıyla çalışıyor | Yerel DVW bağlantı ve tüketim akışını belirle |
-| OV-05 | P0 | Olabilirlik oranlı CUSUM | Mevcut CUSUM toplamsal sapma kullanıyor | Sınanacak düşüşü ve kalibrasyon kuralını tanımla |
 | OV-06 | P0 | Yöntem ve eşik kıyası | Birlikte değişen p ve h pilotu var | Ortak olasılık ve bütçeyle deney matrisi kur |
 | OV-07 | P0 | Öğrenilmiş hücum alarmı entegrasyonu | Model CLI’da çalışıyor | DVW akışında kanıt ve pencereyi ekrana taşı |
 | OV-08 | P0 | Uzman ve sentetik doğrulama | Sentetik kabul var, uzman etiketi yok | DVW olayları için değerlendirme ölçütünü hazırla |

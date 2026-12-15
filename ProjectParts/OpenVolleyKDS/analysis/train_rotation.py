@@ -14,8 +14,8 @@ from train_attack import BASE, MATCHES
 
 
 
-def replay(match, model=None):
-    detector = MatchAnalyzer(rotation_model=model)
+def replay(match, model=None, *, likelihood=False):
+    detector = MatchAnalyzer(rotation_model=model, likelihood=likelihood)
     assessments, alarms = {}, set()
     for rally in match:
         result = detector.process(rally)
@@ -27,8 +27,8 @@ def replay(match, model=None):
     return assessments, alarms
 
 
-def calibrate(model, match):
-    scores, _ = replay(match, dict(model, threshold=float('inf')))
+def calibrate(model, match, *, likelihood=False):
+    scores, _ = replay(match, dict(model, threshold=float('inf')), likelihood=likelihood)
     if len(scores) < 10:
         raise ValueError('At least ten eligible calibration rallies required')
     values = sorted(a['evidence']['cusum'] for a in scores.values())

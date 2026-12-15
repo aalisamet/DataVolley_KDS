@@ -15,3 +15,7 @@ Beş dosya, 20 set, 828 puan ve 826 uygun rotasyon doğrulandı. [Kanıt](../rep
 ## OV-04 · 2026-12-15
 
 İki kronolojik tur sabitlendi. Her iki deney ikişer çalıştırmada referanslarla aynı sonucu verdi. [Kanıt](../reports/protocol.md)
+
+## OV-05 · 2026-12-15
+
+Bernoulli CUSUM ayrı kalibrasyonla sınandı. Önceki pilot değişmedi. [Kanıt](../reports/likelihood.md)

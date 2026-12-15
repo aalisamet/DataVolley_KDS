@@ -1,4 +1,5 @@
 """Deterministic demo detectors for the OpenVolleyKDS v1 rally stream."""
+import math
 from collections import Counter, defaultdict, deque
 
 from attack_model import expected_efficiency, outcome
@@ -7,8 +8,21 @@ from rotation_model import sideout
 ATTACK_CODES = frozenset('#=/+-!')
 
 
+def likelihood_step(p0, won):
+    """OV-05 tests a prespecified 25% relative drop in side-out probability."""
+    if not 0 < p0 < 1 or won not in (0, 1):
+        raise ValueError('Expected a probability in (0, 1) and a binary outcome')
+    p1 = .75 * p0
+    if not 0 < p1 < p0:
+        raise ValueError('Alternative probability outside numerical range')
+    return math.log(.75) if won else math.log1p(-p1) - math.log1p(-p0)
+
+
 class MatchAnalyzer:
-    def __init__(self, attack_model=None, *, window_rallies=None, rotation_model=None):
+    def __init__(self, attack_model=None, *, window_rallies=None, rotation_model=None, likelihood=False):
+        if likelihood and rotation_model is None:
+            raise ValueError('Likelihood CUSUM requires separate calibration')
+        self.likelihood = likelihood
         self.rotation_model = rotation_model
         self.attack_model = attack_model
         self.attack_history = defaultdict(Counter)
@@ -56,13 +70,23 @@ class MatchAnalyzer:
                 model = self.rotation_model
                 probability, threshold, tolerance = (
                     model['probabilities'][str(rotation)], model['threshold'], model['tolerance'])
-                current = max(0, previous + probability - won - tolerance)
+                if self.likelihood:
+                    step = likelihood_step(probability, won)
+                    current = max(0, previous + step)
+                else:
+                    current = max(0, previous + probability - won - tolerance)
                 score, prior_score = current, previous
             self.cusum[subject] = current
+            evidence = dict(team=receiving, rotation=rotation, sideoutWon=bool(won),
+                            cusum=score, previousCusum=prior_score, threshold=threshold,
+                            expectedSideoutProbability=probability)
+            if self.likelihood:
+                evidence.update(method='bernoulli-llr', alternativeProbability=.75 * probability,
+                                logLikelihoodIncrement=step)
+            else:
+                evidence['tolerance'] = tolerance
             self._assess(alerts, assessments, 'ROTATIONAL_BOTTLENECK', subject, score > threshold,
-                         dict(team=receiving, rotation=rotation, sideoutWon=bool(won),
-                              cusum=score, previousCusum=prior_score, threshold=threshold,
-                              expectedSideoutProbability=probability, tolerance=tolerance))
+                         evidence)
 
         if self.attack_model is not None and len(self.window) == self.window.maxlen:
             self._record_attack_history(self.window[0])
