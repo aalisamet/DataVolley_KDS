@@ -51,3 +51,7 @@ Beş dosya sınandı. 191 hücum bölgesi, 242 koni ve 320 servis bölgesi ayrı
 ## OV-12 · 2026-12-15
 
 Java paketleme, Python testleri, deney tekrarları ve Chrome içinde iki kaynak doğrulandı. [Kanıt](../../../README.md)
+
+## OV-13 · 2026-12-15
+
+Dört sayfalık teknik rapor, dokuz bölümlü sunum ve iki demo teslim edildi. 66. ralli iki yöntemle doğrulandı. [Kanıt](../../../Reports/README.md)

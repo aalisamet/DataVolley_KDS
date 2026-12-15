@@ -6,3 +6,8 @@
 - [Sentetik tam maç kabulü](../ProjectParts/OpenVolleyKDS/reports/anomali-kabul.md)
 - [Öğrenilen hücum modeli](../ProjectParts/OpenVolleyKDS/reports/ogrenilen-hucum-modeli.md)
 - [Öğrenilen rotasyon CUSUM](../ProjectParts/OpenVolleyKDS/reports/ogrenilen-rotasyon-cusum.md)
+
+## Final teslimi
+
+- [Teknik rapor, Word](OpenVolley-Final.docx) ve [PDF](OpenVolley-Final.pdf)
+- [Tarayıcı sunumu](Sunum.html) ve [demo akışı](Demo.md)

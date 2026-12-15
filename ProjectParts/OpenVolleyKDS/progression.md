@@ -68,3 +68,5 @@ Bu bölüm ilk simülatör kabulünü kaydeder. Analiz ve gerçek DVW pilotları
 - [x] OV-11 · Beş dosya sınandı. 191 hücum bölgesi, 242 koni ve 320 servis bölgesi ayrı sayıldı. [Kanıt](../OpenVolleyMonitor/README.md)
 
 - [x] OV-12 · Java paketleme, Python testleri, deney tekrarları ve Chrome içinde iki kaynak doğrulandı. [Kanıt](../../README.md)
+
+- [x] OV-13 · Dört sayfalık teknik rapor, dokuz bölümlü sunum ve iki demo teslim edildi. 66. ralli iki yöntemle doğrulandı. [Kanıt](../../Reports/README.md)

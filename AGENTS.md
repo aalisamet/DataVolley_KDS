@@ -13,12 +13,12 @@ Bu dizin bitirme projesinin final geliştirme kopyasıdır. Uygulamaya başlamad
 
 - Gerçek maç olayları ve model girdileri yalnız DataVolley (.dvw). Sentetik akış kontrollü yazılım kabulü içindir ve kaynak etiketi ayrıdır. Uzman etiketleri değerlendirme için kullanılabilir.
 - Pasör hareketi ve birinci tempo imkânı aktif kapsam dışında. Manşet ve gerçek bölge özellikleri DVW alan doluluğuna bağlı. Maç galibi tahmini çekirdek teslimin parçası değildir.
-- Java simülatörü N katmanlıdır. Analiz ve KDS mantığı simülatörün dışındadır. Gerçek DVW oynatma beş onaylı dosyayla sınırlıdır. Mevcut ekran varsayılan demo dedektörleriyle çalışır.
+- Java simülatörü N katmanlıdır. Analiz ve KDS mantığı simülatörün dışındadır. Gerçek DVW oynatma beş onaylı dosyayla sınırlıdır. İzleyici varsayılan demo ve iki kronolojik test maçında öğrenilmiş modeller sunar.
 - Servis/modül sınırı, API sözleşmesi, veri modeli, saklama, iletişim veya temel teknoloji değişmeden önce Feo'nun açık onayını al. Öneriyi notes.md dosyasına, onaylanan kararı changes.md kaydına yaz. Bağımsız kapsam içi işlere devam et.
 
 ## İş ve kabul
 
-OV-01–OV-14 kimliklerini ve kabul koşullarını iş planından kullan. İlk sıra OV-01, OV-02 ve OV-04. İş kimliğini devir ve test kanıtlarına ekle. Aynı kayda tek yazar ata. Açık işi backlog, doğrulanmış tamamlanmayı backlog_history, önemli kararı changes, tekrarlanmaması gereken denemeyi errors içinde tut. Çalıştırma ve test komutları [README](README.md) dosyasında.
+OV-01–OV-14 kimliklerini ve kabul koşullarını iş planından kullan. OV-01–13 tamamlandı. OV-14 ayrı kapsam kararı gerektirir. İş kimliğini devir ve test kanıtlarına ekle. Aynı kayda tek yazar ata. Açık işi backlog, doğrulanmış tamamlanmayı backlog_history, önemli kararı changes, tekrarlanmaması gereken denemeyi errors içinde tut. Çalıştırma ve test komutları [README](README.md) dosyasında.
 
 Gerçek ortam değerlerini kopyalama veya paylaşma. Depoda yalnız güvenli .env.example örneğini kullan.
 

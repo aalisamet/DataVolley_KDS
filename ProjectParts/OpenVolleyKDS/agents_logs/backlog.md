@@ -10,5 +10,4 @@ Ayrıntılı kapsam ve kabul koşulları [final ekip isterlerinde](../docs/bitir
 
 | Kimlik | Öncelik | Hedef | Son doğrulanan durum veya engel | Sonraki adım |
 |---|---|---|---|---|
-| OV-13 | P0 | Final raporu, sunum ve demo | Ara rapor 3 ve literatür notu var | Deney sonuçlarını ve demo vakasını bağla |
 | OV-14 | P2 | Maç galibi tahmini | Seçmeli, aktif yürütme yok | Çekirdek teslimden sonra kapsamı değerlendir |

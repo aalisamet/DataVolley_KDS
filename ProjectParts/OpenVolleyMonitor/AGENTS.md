@@ -1,3 +1,3 @@
 # OpenVolleyMonitor ajan rehberi
 
-[Ortak rehber](../../AGENTS.md) ve [final iş planı](../../PROJECT_PLAN.md) geçerlidir. Yeniden oynatma, model seçimi ve kanıt gösterimi OV-03, OV-07 ve OV-10 kapsamında. Ekran beş izinli DVW kaydını ve sentetik akışı demo dedektörleriyle gösterir. Gerçek olay ve model girdisi yalnız DVW.
+[Ortak rehber](../../AGENTS.md) ve [final iş planı](../../PROJECT_PLAN.md) geçerlidir. Beş izinli DVW kaydını ve simülasyonu koru. 2019 ve 2020 testlerinde öğrenilmiş seçenekler var. Bölge ve koniyi ayır. Gerçek olay ve model girdisi yalnız DVW.
