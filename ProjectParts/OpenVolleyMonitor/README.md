@@ -39,3 +39,9 @@ POST /matches isteğinde isteğe bağlı model alanı demo (5 ralli), fixed (10 
 ## OV-10 · Karar desteği
 
 Alarm geçmişindeki düğme veya ralli numarası aynı kanıt alanını açar. Rotasyon kayıp listesi aynı set, takım ve rotasyonda CUSUM son kez sıfırdan başladığından beri kaybedilen gözlemleri gösterir. Hücum bölümü pencereyi, sayımları, verimi ve öğrenilmiş seçenekte beklenen verim ile sapmayı gösterir. Devam eden ihlal yeni alarm sayılmaz. Verisi yetersiz pencereler ayrıca belirtilir. Öneriler antrenörün inceleyeceği rallileri gösterir. Nedensel oyuncu kusuru ve otomatik değişiklik kararı üretilmez.
+
+## OV-11 · Bölge ve yön konileri
+
+[OpenVolley alan açıklaması](https://raw.githubusercontent.com/openvolley/datavolley/master/R/read_dv.R) ile uyumlu olarak 3MATCH profilinde Z hücum bölgelerini, C yön konilerini belirtir. 3SCOUT kodunda on birinci karakter doluysa servis için endZone, hücum için profile göre endZone veya endCone üretilir. Ekran iki takımın o ana dek işlenen temaslarını beceri bazında sayar. Gerçek varış bölgesi kodu fiziksel iniş ölçümü sayılmaz.
+
+2015 maçında 127/128 servis ve 191/210 hücum bölgesi var. 2019 maçında 193/193 servis bölgesi ve 242/254 hücum konisi var. Diğer üç kayıtta harita gizlenir. [Envanterdeki](../OpenVolleyKDS/reports/quality.md) 433 dolu hücum bitiş alanının yalnızca 191’i bölgedir. Sentetik harita altı çıkış bölgesini korur.

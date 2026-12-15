@@ -31,7 +31,8 @@
  <section class="score" aria-label="Maç skoru"><div><span id="homeName">Ev sahibi</span><strong id="homeScore">0</strong></div><div><span id="set">Set 1</span><strong id="rally">0</strong><small>Ralli</small></div><div><span id="awayName">Konuk</span><strong id="awayScore">0</strong></div></section>
  <div class="panels">
   <section><h2>Alarm geçmişi <span id="alarmCount">0</span></h2><ol id="alerts"><li>Henüz alarm yok.</li></ol></section>
-  <section><h2>Hücum çıkış bölgeleri</h2><p id="zoneNote">Sentetik kombinasyon kodlarına göre hücum adedi. Topun düşüş konumu ölçülmüyor.</p>
+  <section><h2 id="zoneTitle">Hücum çıkış bölgeleri</h2>
+   <label id="zoneSelector" hidden>Beceri <select id="skill"><option value="SERVE">Servis</option><option value="ATTACK">Hücum</option></select></label><p id="zoneNote">Sentetik kombinasyon kodlarına göre hücum adedi. Topun düşüş konumu ölçülmüyor.</p>
    <div id="court" aria-label="Hücum bölgesi dağılımı"></div>
   </section>
  </div>

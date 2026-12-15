@@ -10,11 +10,35 @@ async function request(url, options) {
 }
 
 function court() {
-  const max = Math.max(1, ...Object.values(state.counts));
-  byId('court').replaceChildren(...[4, 3, 2, 5, 6, 1].map(zone => {
+  let counts = state.counts;
+  const real = state.real;
+  byId('zoneSelector').hidden = !real;
+  byId('zoneTitle').textContent = real ? 'Kodlanmış varış bölgeleri' : 'Hücum çıkış bölgeleri';
+  if (real) {
+    const touches = state.rows.flatMap(x => x.rally.touches).filter(t => t.skill === byId('skill').value);
+    counts = {};
+    const cones = {};
+    let valid = 0, directions = 0;
+    for (const t of touches) {
+      if (t.endZone) {
+        counts[t.endZone] = (counts[t.endZone] || 0) + 1;
+        valid++;
+      } else if (t.endCone) {
+        cones[t.endCone] = (cones[t.endCone] || 0) + 1;
+        directions++;
+      }
+    }
+    byId('court').hidden = valid === 0;
+    byId('zoneNote').textContent = 'Bölge ' + valid + '/' + touches.length +
+      ' · Eksik ' + (touches.length-valid-directions) + ' · Yön konisi ' + directions +
+      (directions ? ' (' + Object.entries(cones).map(([k,v]) => 'K'+k+' × '+v).join(', ') + ')' : '') +
+      '. Kodlar fiziksel iniş ölçümü değildir.';
+  }
+  const max = Math.max(1, ...Object.values(counts));
+  byId('court').replaceChildren(...(real ? [4,3,2,7,8,9,5,6,1] : [4,3,2,5,6,1]).map(zone => {
     const tile = document.createElement('div');
     tile.className = 'zone';
-    const count = state.counts[zone] || 0;
+    const count = counts[zone] || 0;
     tile.style.setProperty('--fill', (0.75 * count / max).toFixed(2));
     tile.textContent = `Bölge ${zone} · ${count}`;
     return tile;
@@ -173,6 +197,7 @@ request('/dvw-matches').then(({items}) => {
 });
 sourceChanged();
 
+byId('skill').onchange = court;
 byId('only').onchange = renderRows;
 byId('setup').onsubmit = async (event) => {
   event.preventDefault();
@@ -196,7 +221,7 @@ byId('setup').onsubmit = async (event) => {
       (m.calibration ? ' · Kalibrasyon ' + m.calibration : ' · Verim ≤ −0,40');
     byId('court').hidden = real;
     byId('zoneNote').textContent = real ? 'Bu görünümde DVW bölge verisi gösterilmiyor.' : syntheticNote;
-    Object.assign(state, {rows:[],counts:{},alarms:0});
+    Object.assign(state, {real,rows:[],counts:{},alarms:0});
     for (const id of ['homeScore','awayScore','rally','alarmCount']) byId(id).textContent = 0;
     byId('set').textContent = 'Set 1';
     byId('alerts').innerHTML = '<li>Henüz alarm yok.</li>';

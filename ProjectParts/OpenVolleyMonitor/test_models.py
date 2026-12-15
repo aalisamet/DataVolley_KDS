@@ -36,3 +36,14 @@ class PilotTests(unittest.TestCase):
             pilot_models(self.folder, TEST_DATES[0])
             self.assertEqual([c.args[1] for c in check.call_args_list],
                              ['2012-12-28', '2015-01-25', '2018-04-21'])
+
+    def test_zones_and_cones(self):
+        for date, serve, attack, cones in [
+                ('2012-12-28', 0, 0, 0), ('2015-01-25', 127, 191, 0),
+                ('2018-04-21', 0, 0, 0), ('2019-03-01', 193, 0, 242),
+                ('2020-08-11', 0, 0, 0)]:
+            touches = [t for row in Replay(self.folder, date, 1).rows for t in row['touches']]
+            for skill, expected in [('SERVE', serve), ('ATTACK', attack)]:
+                self.assertEqual(sum('endZone' in t for t in touches if t['skill'] == skill), expected)
+            self.assertEqual(sum('endCone' in t for t in touches), cones)
+            self.assertFalse(any('endZone' in t and 'endCone' in t for t in touches))

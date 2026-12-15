@@ -19,6 +19,7 @@ def mapped_points(path):
     text = raw.decode('latin1')
     rallies = read_dvw(path)
     verify_scores(text, rallies)
+    profile = section(text, 'MATCH')[0][10] if '[3MATCH]' in text else None
     roster = {team: {row[1].zfill(2) for row in section(text, key)}
               for team, key in [('HOME', 'PLAYERS-H'), ('AWAY', 'PLAYERS-V')]}
     score = dict(HOME=0, AWAY=0)
@@ -37,6 +38,11 @@ def mapped_points(path):
             jersey = code[1:3]
             contacts.append(dict(team=team, playerId=jersey if jersey in roster[team] else None,
                                  skill=SKILLS[code[3]], evaluationCode=code[5:6] or None))
+            if code[3] in ('S', 'A') and code[10:11] in set('123456789'):
+                if code[3] == 'S' or profile == 'Z':
+                    contacts[-1]['endZone'] = int(code[10])
+                elif profile == 'C':
+                    contacts[-1]['endCone'] = int(code[10])
         elif point := POINT.fullmatch(code):
             r = rallies[index]
             index += 1
@@ -44,7 +50,9 @@ def mapped_points(path):
             score[r['winnerTeam']] += 1
             if list(score.values()) != list(map(int, point.groups()[1:])):
                 raise ValueError(f'{path.name}: point {index} disagrees with score')
-            if [c for c in contacts if c['skill'] == 'ATTACK'] != r['touches']:
+            attacks = [{k: c[k] for k in ('team', 'playerId', 'skill', 'evaluationCode')}
+                       for c in contacts if c['skill'] == 'ATTACK']
+            if attacks != r['touches']:
                 raise ValueError(f'{path.name}: attack profile or roster mismatch at point {index}')
             reason = None
             if not r['servingTeam']:

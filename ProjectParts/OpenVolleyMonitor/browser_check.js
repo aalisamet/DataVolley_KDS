@@ -22,6 +22,10 @@ const ready = setInterval(() => {
     if (!byId('evidence').textContent.includes('kayıp rallileri')) throw Error('Rotasyon');
     byId('rows').querySelector('tr:last-child button').click();
     if (!byId('evidence').textContent.includes('Hücum için veri yetersiz')) throw Error('Pencere');
+    if (!byId('zoneNote').textContent.includes('193/193')) throw Error('Servis');
+    byId('skill').value = 'ATTACK';
+    court();
+    if (!byId('court').hidden || !byId('zoneNote').textContent.includes('konisi 242')) throw Error('Koni');
     document.title = 'PASS';
   }, 150);
 }, 100);
