@@ -9,6 +9,7 @@ from urllib.request import urlopen
 
 from attack_model import OUTCOMES, VALUES, fit_prior, outcome
 from detectors import MatchAnalyzer
+from protocol import BUDGET as ALERT_BUDGET, WINDOW as WINDOW_RALLIES, verify_pilot
 from dvw_attacks import read_dvw
 
 BASE = 'https://raw.githubusercontent.com/openvolley/ovdata/4b9cb9794d5520f24bb828763233e9bd3c8614cb/inst/extdata/scout/'
@@ -19,8 +20,6 @@ MATCHES = (
     ('2019-03-01', '%26190301_kats_beds.dvw'),
     ('2020-08-11', '%26DCup-7.dvw'),
 )
-ALERT_BUDGET = .10
-WINDOW_RALLIES = 10
 
 
 def replay(match, model=None, *, window_rallies=None):
@@ -94,12 +93,13 @@ def main():
         matches.append(match)
 
     folds = []
-    for index in (3, 4):
+    for index in verify_pilot(files):
         model, calibration_windows, flagged = calibrate(matches[:index-1], matches[index-1])
         original_scores, original_alarms = replay(matches[index])
         fixed_scores, fixed_alarms = replay(matches[index], window_rallies=WINDOW_RALLIES)
         learned_scores, learned_alarms = replay(matches[index], model)
-        assert fixed_scores.keys() == learned_scores.keys()
+        if not fixed_scores or fixed_scores.keys() != learned_scores.keys():
+            raise ValueError("Expected identical, non-empty attack windows")
         fixed_flags = {k for k,e in fixed_scores.items() if e['efficiency'] <= -.4}
         learned_flags = {k for k,e in learned_scores.items() if e['residual'] <= model['residual_threshold']}
         folds.append(dict(

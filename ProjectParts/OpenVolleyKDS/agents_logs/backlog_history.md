@@ -11,3 +11,7 @@ Beş dosya, 20 set, 828 puan ve 826 uygun rotasyon doğrulandı. [Kanıt](../rep
 ## OV-02 · 2026-12-15
 
 828 puan ve 4088 temas eşlendi. Hücum modeli ve sonuçları birebir korundu. [Kanıt](../reports/mapping.md)
+
+## OV-04 · 2026-12-15
+
+İki kronolojik tur sabitlendi. Her iki deney ikişer çalıştırmada referanslarla aynı sonucu verdi. [Kanıt](../reports/protocol.md)

@@ -7,11 +7,11 @@ from statistics import mean
 from urllib.request import urlopen
 
 from detectors import MatchAnalyzer
+from protocol import BUDGET as FLAG_BUDGET, verify_pilot
 from dvw_attacks import read_dvw
 from rotation_model import fit
 from train_attack import BASE, MATCHES
 
-FLAG_BUDGET = .10
 
 
 def replay(match, model=None):
@@ -64,7 +64,7 @@ def main():
                           eligible=len(replay(match)[0]), sha256=hashlib.sha256(path.read_bytes()).hexdigest()))
 
     folds = []
-    for index in (3, 4):
+    for index in verify_pilot(files):
         model = fit(matches[:index-1])
         threshold, cal_count, cal_flags = calibrate(model, matches[index-1])
         model.update(threshold=threshold, training_dates=[f['date'] for f in files[:index-1]],

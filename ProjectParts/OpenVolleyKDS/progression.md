@@ -48,3 +48,5 @@ Bu bölüm ilk simülatör kabulünü kaydeder. Analiz ve gerçek DVW pilotları
 - [x] OV-01 · Beş dosya, 20 set, 828 puan ve 826 uygun rotasyon doğrulandı. [Kanıt](reports/quality.md)
 
 - [x] OV-02 · 828 puan ve 4088 temas eşlendi. Hücum modeli ve sonuçları birebir korundu. [Kanıt](reports/mapping.md)
+
+- [x] OV-04 · İki kronolojik tur sabitlendi. Her iki deney ikişer çalıştırmada referanslarla aynı sonucu verdi. [Kanıt](reports/protocol.md)
