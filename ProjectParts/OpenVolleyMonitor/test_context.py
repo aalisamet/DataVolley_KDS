@@ -180,3 +180,14 @@ class LinkTests(unittest.TestCase):
             self.assertEqual((r['rotations'], r['players']), expected)
             self.assertEqual(r['explained'], sum(expected))
             self.assertFalse(r['changed'] or r['duplicates'] or r['invalidLinks'])
+
+    def test_short_window_does_not_attach_earlier_attacks(self):
+        from coaching import describe
+        history = through()
+        last = history.pop()
+        a = next(a for a in last['analysis']['assessments'] if a['evidence'].get('playerId') == '02')
+        a['evidence']['firstSequence'] = 62
+        s = describe(history, last['rally'], dict(assessments=[a], alerts=[a]))['subjects'][0]
+        self.assertEqual(s['rallies'], [63, 65, 66])
+        self.assertEqual(s['share']['current']['player'], 5)
+        self.assertEqual(s['blocks']['attempts'], 3)

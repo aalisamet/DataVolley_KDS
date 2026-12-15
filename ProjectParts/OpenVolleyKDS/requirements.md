@@ -53,3 +53,9 @@ Bu bölüm simülatör sözleşmesinin üstüne eklenecek ürün davranışını
 ## V2 gereksinimleri
 
 [İş bazında girdiler, kapsam ve kabul testleri](../../docs/V2-PLAN.md) V2 için geçerlidir. P0 yük, rotasyon, alarm ilişkisi ve kanıtlı inceleme önerisini kapsar. P1 yalnız desteklenen maçlarda pas, manşet, servis ve blok bağlamını ekler. P2 yeterli bağımsız veri koşuluna bağlıdır. V1 dedektörleri ve beş maçın regresyonu korunur.
+
+## v2.15 · Gerçek maç bağlamı
+
+[İki demo ve kurallar](../../Reports/V2-Rapor.md) · [Kabul kanıtı](../../ProjectParts/OpenVolleyKDS/reports/v2-validation.md)
+
+DataVolley modunda HOME 02 için 2019 maçının 66. rallisini açın. Yük, rotasyon, ortak ralliler ve koşullu temaslar Python izleyicisindeki `context.subjects` alanında bulunur. Pas için %80 eşleşme başlangıç varsayımıdır. Yük tek başına alarm üretmez. Java sözleşmesi korunur. Beş dosyalık pilot dışında yeni eğitim yapılmadı. Çok değişkenli model ve uzman değerlendirmesi açıktır.

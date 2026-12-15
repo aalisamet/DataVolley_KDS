@@ -1,6 +1,6 @@
 # OpenVolley geliştirme planı
 
-**Aktif kapsam** [V2 adımları ve kabul koşulları](docs/V2-PLAN.md) · [İş listesi](ProjectParts/OpenVolleyKDS/agents_logs/backlog.md)
+**v2.15 teslimi** [Kabul, demo ve açık araştırmalar](Reports/V2-Rapor.md) · [V2 adımları ve kabul koşulları](docs/V2-PLAN.md) · [İş listesi](ProjectParts/OpenVolleyKDS/agents_logs/backlog.md)
 
 | Aşama | Teslim | Sürümler |
 |---|---|---|

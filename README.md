@@ -2,7 +2,7 @@
 
 Voleybolda rotasyon kayıplarını ve oyuncunun hücum verimindeki düşüşü izler. Her alarmdan kaynak rallilere dönebilirsiniz.
 
-**Çalışan sürüm** V1 · **Geliştirme** v2.02 veri araştırması tamamlandı
+**v2.15** · [Vaka raporu ve iki demo](Reports/V2-Rapor.md) · [Yerel sunum](Reports/V2-Sunum.html) · [Doğrulama sonuçları](ProjectParts/OpenVolleyKDS/reports/v2-validation.md)
 
 [Adım adım V2 planı](docs/V2-PLAN.md) · [İş listesi](ProjectParts/OpenVolleyKDS/agents_logs/backlog.md) · [V1 sunumu ve rapor](Reports/README.md) · [Ekip rehberi](AGENTS.md)
 
@@ -14,17 +14,28 @@ flowchart LR
   C --> E[Oyuncu hücum penceresi]
   D --> F[Alarm ve kaynak ralli]
   E --> F
-  F -. V2 hedefi .-> G[Yük ve taktik bağlam]
+  F -->|DVW| G[Yük ve rotasyon]
+  G --> H[Pas, manşet, servis ve blok]
+  H --> I[İnceleme önerisi ve kaynak ralliler]
 ```
 
 | Ne yapmak istiyorsun? | Nereden başlamalı? | Beklenen sonuç |
 |---|---|---|
 | Gerçek maç izle | Aşağıdaki Python komutları | 2019 maçında 193 ralli |
-| Yöntemleri karşılaştır | [66. ralli demosu](Reports/Demo.md) | Sabit ve öğrenilmiş kuralın farkı |
+| Yöntemleri karşılaştır | [66. ralli demosu](Reports/V2-Rapor.md) | Sabit ve öğrenilmiş kuralın farkı |
 | Kontrollü kayıp üret | İkinci terminalde Java | P4 altıncı rallide alarm |
 | Tüm sistemi doğrula | Kabul betiği | Birim, HTTP ve tarayıcı testleri |
 
-> **V2 hedefi** 66. rallide oyuncunun hücum payı önceki 10 rallide 1/5 iken son 10 rallide 5/7 oldu. V2 bu değişimi alarmın yanında gösterecek. Beş denemeden neden veya yorgunluk çıkarılamaz.
+### 66. rallide ne değişti?
+
+| HOME 02 | 47–56 | 57–66 |
+|---|---:|---:|
+| Takım hücumlarından aldığı pay | 1/5 · %20 | 5/7 · %71,43 |
+| 04'ün bu oyuncuya verdiği eşleşmiş paslar | 1/3 | 4/6 |
+
+**Önce 65 ve 66'yı açın.** İki hata da P6'da. 61'de ise bloktan sonra oyun sürdü. Beş hücumda doğrudan blok kaybı yok. Bu gözlemler antrenöre inceleyeceği rallileri gösterir. Düşüşün nedeni belirsizdir.
+
+[Çok değişkenli model](ProjectParts/OpenVolleyKDS/reports/v2-ml-decision.md) veri yeterliliği nedeniyle ertelendi. Uzman değerlendirmesi açık.
 
 ## V2 veri araştırması
 
@@ -60,7 +71,7 @@ java -jar target/openvolley-kds-0.1.0.jar --server.address=127.0.0.1 --server.po
 
 Simülatör kaynağını, P4 düşüşünü ve seed 42 değerini seçin. Altıncı rallide skor 3,00 olur ve 2,50 eşiğini geçer.
 
-## OV-12 · Tek komutla kabul
+## v2.15 · Tek komutla kabul
 
 Beş kayıt hazırken proje kökünde Chrome veya Chromium kurulu bir Linux ortamında çalıştırın.
 
@@ -68,4 +79,4 @@ Beş kayıt hazırken proje kökünde Chrome veya Chromium kurulu bir Linux orta
 bash ProjectParts/OpenVolleyKDS/acceptance.sh
 ```
 
-Betik ayrı yerel portlar kullanır ve açtığı Java sürecini kapatır. Python testlerini, iki deneyin tekrarını, rotasyon ve manşet raporlarını, beş sentetik maçı ve Chrome içinde gerçek maçtan simülasyona geçişi kontrol eder. [Deney protokolü](ProjectParts/OpenVolleyKDS/reports/protocol.md) ve [uzman değerlendirmesi](ProjectParts/OpenVolleyKDS/reports/validation.md) sonuçların sınırlarını açıklar.
+Betik ayrı yerel portlar kullanır ve açtığı Java sürecini kapatır. Python testlerini, iki deneyin tekrarını, rotasyon ve manşet raporlarını, dokuz bağlam denetimini, model uygunluk kararını, beş sentetik maçı ve Chrome içinde gerçek maçtan simülasyona geçişi kontrol eder. [Deney protokolü](ProjectParts/OpenVolleyKDS/reports/protocol.md) ve [uzman değerlendirmesi](ProjectParts/OpenVolleyKDS/reports/validation.md) sonuçların sınırlarını açıklar.

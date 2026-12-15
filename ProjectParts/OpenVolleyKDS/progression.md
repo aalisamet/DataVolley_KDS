@@ -100,3 +100,5 @@ Bu bölüm ilk simülatör kabulünü kaydeder. Analiz ve gerçek DVW pilotları
 - [x] v2.13 · Dokuz oynatmada 47 alarmın kaynak ve önerileri denetlendi. Kural dışı bağ, tekrar ve eksik açıklama yok. Uzman değerlendirmesi açık.
 
 - [x] v2.14 · Beş pilotta organizasyon başına tek dosya var. Yeni kaynaklarda izin ve sezon teyidi eksik. Çok değişkenli model ertelendi.
+
+- [x] v2.15 · Alarm kaynakları tetikleme aralığıyla sınırlandı. 41 Python testi, dokuz karşılaştırma, beş simülasyon ve Chrome geçti. İki oturum, klavye, 390 piksel ekran ve 13 slayt ayrıca denetlendi.

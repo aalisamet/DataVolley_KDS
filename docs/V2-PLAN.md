@@ -2,9 +2,9 @@
 
 **Ürün sorusu** Bir performans alarmı açıldığında, antrenör aynı dönemde değişen hangi oyun göstergelerini hangi ralliler üzerinden doğrulayabilir?
 
-[Çalışan V1](../README.md) · [İş sırası](../ProjectParts/OpenVolleyKDS/agents_logs/backlog.md) · [Karar kaydı](../ProjectParts/OpenVolleyKDS/agents_logs/changes.md)
+[Çalışan sürüm](../README.md) · [İş sırası](../ProjectParts/OpenVolleyKDS/agents_logs/backlog.md) · [Karar kaydı](../ProjectParts/OpenVolleyKDS/agents_logs/changes.md)
 
-V1 tabanı `84fd2ae`. V2.01 bu planı, V2.02 veri araştırmasını teslim eder. Sonraki satırlar geliştirme hedefidir. Yeni özelliklerin çalıştığı ancak kabul kanıtıyla gösterilir.
+V1 tabanı `84fd2ae`. V2.01 bu planı, V2.02 veri araştırmasını teslim eder. Aşağıdaki hedeflerin sonuçları [v2.15 raporunda](../Reports/V2-Rapor.md) yer alır.
 
 ## Hedef akış
 
@@ -151,4 +151,4 @@ Her teslim için çalışma alanı, bağımlılıklar, örnek girdi, beklenen he
 
 ## Gerçekleşen teslimler
 
-v2.01 kapsamı ve [v2.02 veri araştırması](../ProjectParts/OpenVolleyKDS/reports/v2-dvw-research.md) tamamlandı. Sıradaki v2.03 için izinli V1 pilotu temel alınacak.
+v2.01 kapsamı ve [v2.02 veri araştırması](../ProjectParts/OpenVolleyKDS/reports/v2-dvw-research.md) tamamlandı. v2.03–12 beş dosyaya uygulandı. [v2.13 doğrulaması](../ProjectParts/OpenVolleyKDS/reports/v2-validation.md) ve [v2.14 erteleme kararı](../ProjectParts/OpenVolleyKDS/reports/v2-ml-decision.md) kaydedildi. v2.15 ile kabul ve sunum hazır. Uzman değerlendirmesi açık.

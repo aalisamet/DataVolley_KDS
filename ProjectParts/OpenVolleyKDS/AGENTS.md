@@ -28,3 +28,9 @@
 ## Final çalışma kökü
 
 [Ortak rehber](../../AGENTS.md) ve [final iş planı](../../PROJECT_PLAN.md) bu kopyada geçerlidir. Gerçek maç girdisi yalnız DataVolley DVW. Pasör hareketi ile birinci tempo imkânı aktif kapsam dışındadır.
+
+## v2.15 · Gerçek maç bağlamı
+
+[İki demo ve kurallar](../../Reports/V2-Rapor.md) · [Kabul kanıtı](../../ProjectParts/OpenVolleyKDS/reports/v2-validation.md)
+
+DataVolley modunda HOME 02 için 2019 maçının 66. rallisini açın. Yük, rotasyon, ortak ralliler ve koşullu temaslar Python izleyicisindeki `context.subjects` alanında bulunur. Pas için %80 eşleşme başlangıç varsayımıdır. Yük tek başına alarm üretmez. Java sözleşmesi korunur. Beş dosyalık pilot dışında yeni eğitim yapılmadı. Çok değişkenli model ve uzman değerlendirmesi açıktır.

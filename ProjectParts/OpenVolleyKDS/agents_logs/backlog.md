@@ -2,9 +2,7 @@
 
 [Uygulama ve kabul ayrıntıları](../../../docs/V2-PLAN.md)
 
-| Sürüm | Öncelik | İş | Durum |
-|---|---|---|---|
-| v2.15 | P0 | Teslim, regresyon, rapor ve sunum | Planlandı |
+v2.01–15 teslim edildi. [Uzman incelemesi](../reports/validation.md) ve [çok değişkenli model için veri koşulları](../reports/v2-ml-decision.md) açık.
 
 ## V1 seçmeli iş
 

@@ -31,3 +31,9 @@ Her bağımsız işte neyin neden değiştiğini, nasıl uygulandığını, test
 ## V2 çalışma düzeni
 
 Aktif işlerde [V2 planını](docs/V2-PLAN.md) ve asıl açık iş listesini kullan. Commit mesajları İngilizce ve küçük v ile iki basamaklı sürüm önekli olmalı. Örnek `v2.03 Verify rally contact coverage`. Planlanan özelliği çalışıyor gibi anlatma. Her yeni ölçüm için payda, eksik kayıt, zaman aralığı, kaynak ralliler ve test kanıtını yaz. Kişisel bilgileri ve ham DVW dosyalarını commit etme.
+
+## v2.15 · Gerçek maç bağlamı
+
+[İki demo ve kurallar](Reports/V2-Rapor.md) · [Kabul kanıtı](ProjectParts/OpenVolleyKDS/reports/v2-validation.md)
+
+DataVolley modunda HOME 02 için 2019 maçının 66. rallisini açın. Yük, rotasyon, ortak ralliler ve koşullu temaslar Python izleyicisindeki `context.subjects` alanında bulunur. Pas için %80 eşleşme başlangıç varsayımıdır. Yük tek başına alarm üretmez. Java sözleşmesi korunur. Beş dosyalık pilot dışında yeni eğitim yapılmadı. Çok değişkenli model ve uzman değerlendirmesi açıktır.

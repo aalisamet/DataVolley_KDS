@@ -45,3 +45,9 @@ Alarm geçmişindeki düğme veya ralli numarası aynı kanıt alanını açar. 
 [OpenVolley alan açıklaması](https://raw.githubusercontent.com/openvolley/datavolley/master/R/read_dv.R) ile uyumlu olarak 3MATCH profilinde Z hücum bölgelerini, C yön konilerini belirtir. 3SCOUT kodunda on birinci karakter doluysa servis için endZone, hücum için profile göre endZone veya endCone üretilir. Ekran iki takımın o ana dek işlenen temaslarını beceri bazında sayar. Gerçek varış bölgesi kodu fiziksel iniş ölçümü sayılmaz.
 
 2015 maçında 127/128 servis ve 191/210 hücum bölgesi var. 2019 maçında 193/193 servis bölgesi ve 242/254 hücum konisi var. Diğer üç kayıtta harita gizlenir. [Envanterdeki](../OpenVolleyKDS/reports/quality.md) 433 dolu hücum bitiş alanının yalnızca 191’i bölgedir. Sentetik harita altı çıkış bölgesini korur.
+
+## v2.15 · Gerçek maç bağlamı
+
+[İki demo ve kurallar](../../Reports/V2-Rapor.md) · [Kabul kanıtı](../../ProjectParts/OpenVolleyKDS/reports/v2-validation.md)
+
+DataVolley modunda HOME 02 için 2019 maçının 66. rallisini açın. Yük, rotasyon, ortak ralliler ve koşullu temaslar Python izleyicisindeki `context.subjects` alanında bulunur. Pas için %80 eşleşme başlangıç varsayımıdır. Yük tek başına alarm üretmez. Java sözleşmesi korunur. Beş dosyalık pilot dışında yeni eğitim yapılmadı. Çok değişkenli model ve uzman değerlendirmesi açıktır.

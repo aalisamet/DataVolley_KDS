@@ -41,11 +41,11 @@ def describe(history, event, result):
             entry.update(distribution=distribution(rows, team, player), share=workload(rows, team, player),
                          rotations=player_rotations(now, team, player),
                          priorRotations=player_rotations(past, team, player))
-            entry['rallies'] = sorted(set(entry['share']['current']['rallies']))
+            entry['rallies'] = sorted({n for n in entry['share']['current']['rallies'] if n >= e['firstSequence']})
             entry['triggerRange'] = [e['firstSequence'], event['sequence']]
         else:
             entry['rallies'] = rotation_run(history, event, e)
-        scope = now if player else [rows[n-1] for n in entry["rallies"]]
+        scope = rows[e["firstSequence"]-1:] if player else [rows[n-1] for n in entry["rallies"]]
         entry["receptions"] = reception_chains(scope, team, player)
         entry["serves"] = serve_distribution(scope, team)
         entry["blocks"] = block_evidence(scope, team, player)
@@ -87,7 +87,7 @@ def guidance(entry, e):
         findings.append('Alarm penceresinde blokla doğrudan kayıp kaydedilmedi.')
     for rotation, values in entry['rotations'].items():
         if rotation != 'unknown' and values['errors'] >= 2:
-            findings.append(f"P{rotation} içinde {values['attempts']} hücumda {values['errors']} hata.")
+            findings.append(f"Son 10 ralli içinde P{rotation} konumunda {values['attempts']} hücumda {values['errors']} hata.")
             review.append(f'P{rotation} rallilerindeki pas ve hücum koşullarını karşılaştırın.')
     if not review:
         review.append('İşaretli hücumların öncesindeki kayıtlı temasları karşılaştırın.')

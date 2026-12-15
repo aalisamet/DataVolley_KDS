@@ -107,19 +107,22 @@ function evidencePanel(subject, rally) {
       const cell = element(grid,'div','');
       element(cell,'small','P' + i + ' · ' + r.attempts + ' deneme');
       element(cell,'b',r.efficiency == null ? '—' : number(r.efficiency));
-      element(cell,'small','Önce ' + (prior.efficiency == null ? '—' : number(prior.efficiency)));
+      element(cell,'small','Önce ' + (prior.efficiency == null ? '—' : number(prior.efficiency)) + ' · ' + prior.attempts + ' deneme');
     }
     if (rotations.unknown.attempts) element(box,'p','Konumu bilinmeyen hücum ' + rotations.unknown.attempts);
   }
   if (subject.distribution) {
     const d = subject.distribution;
     element(box,'h3','Pas dağılımı · Takım eşleşmesi ' + d.paired + '/' + d.attempts);
+    element(box,'small','Eşleşme koşulu · '+Object.entries(d.sensitivity)
+      .map(([t,ok]) => '%'+t+' '+(ok ? 'geçti' : 'yetersiz')).join(' · '));
     if (d.reason) element(box,'p',d.reason);
     for (const s of d.setters) {
       element(box,'p','Forma ' + s.setter + ' tarafından bu oyuncuya verilen eşleşmiş paslar · Önceki ' +
         s.previous.n+'/'+s.previous.d+' · Güncel '+s.current.n+'/'+s.current.d);
     }
   }
+  if (subject.triggerRange) element(box,'small','Temas aralığı · #'+subject.triggerRange.join('–'));
   const reception = subject.receptions;
   element(box,'h3','Manşet sonrası ilk hücum · ' + reception.chains.length + ' zincir');
   if (!reception.chains.length) element(box,'p','Bu aralıkta eşleşen ilk hücum yok.');
