@@ -87,3 +87,9 @@ Python analiz ve izleyici testleri, Java paketleme geçti. [Plan](../../../docs/
 Aynı takım, set ve ortak rallideki alarmlar bağlandı. 193 rallide 12 benzersiz alarm, sıra ve gelecek bilgisi sınandı.
 
 Python analiz ve izleyici testleri, Java paketleme geçti. [Plan](../../../docs/V2-PLAN.md)
+
+## v2.07 · 2026-12-15
+
+Alarm varsa yük, doğrudan blok kaybı ve rotasyon hataları açıklanır. Sabit kural sessizken öneri üretilmez.
+
+Python analiz ve izleyici testleri, Java paketleme geçti. [Plan](../../../docs/V2-PLAN.md)

@@ -87,3 +87,13 @@ class LinkTests(unittest.TestCase):
             for s in x['context']['subjects']:
                 self.assertTrue(all(full[n-1]['rally']['setNumber'] == x['rally']['setNumber']
                                     for n in s['rallies']))
+
+    def test_guidance(self):
+        player = next(s for s in through()[-1]['context']['subjects'] if s['playerId'] == '02')
+        advice = player['guidance']
+        self.assertIn('51,43', advice['findings'][0])
+        self.assertIn('P6', advice['review'][-1])
+        self.assertTrue(any('blokla' in x for x in advice['findings']))
+        self.assertTrue(advice['limits'])
+        fixed = through(mode='fixed')[-1]['context']['subjects']
+        self.assertFalse(next(s for s in fixed if s['playerId']=='02')['guidance']['review'])

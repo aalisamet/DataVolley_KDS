@@ -4,7 +4,6 @@
 
 | Sürüm | Öncelik | İş | Durum |
 |---|---|---|---|
-| v2.07 | P0 | KDS, kanıt ve inceleme önerileri | Planlandı |
 | v2.08 | P0 | İzleyici, alarm ayrıntısı ve grafikler | Planlandı |
 | v2.09 | P1 | Pas dağılımı | Koşullu |
 | v2.10 | P1 | Manşetten ilk hücuma geçiş | Koşullu |

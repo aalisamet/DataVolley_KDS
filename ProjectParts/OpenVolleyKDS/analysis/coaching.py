@@ -44,6 +44,7 @@ def describe(history, event, result):
             entry['triggerRange'] = [e['firstSequence'], event['sequence']]
         else:
             entry['rallies'] = rotation_run(history, event, e)
+        entry["guidance"] = guidance(entry, e)
         entries.append(entry)
     previous = [s for item in history[-9:] if item['rally']['setNumber'] == event['setNumber']
                 for s in item['context']['subjects'] if 'alarmId' in s]
@@ -54,3 +55,34 @@ def describe(history, event, result):
                             and entry['team'] == other['team'] and entry['type'] != other['type']
                             and (overlap := sorted(set(entry['rallies']).intersection(other['rallies'])))]
     return dict(quality=coverage(rows), subjects=entries)
+
+
+def guidance(entry, e):
+    """No recommendation for an untriggered assessment. No causal diagnosis."""
+    advice = dict(version='v2.07', findings=[], limits=[], review=[])
+    if not entry['active']:
+        return advice
+    findings, limits, review = advice['findings'], advice['limits'], advice['review']
+    if entry['rotation']:
+        findings.append(f"P{entry['rotation']} için birikimde {len(entry['rallies'])} karşılama fırsatı var.")
+        review.append('İşaretli rotasyonda servis karşılamasını ve ilk hücuma geçişi inceleyin.')
+        return advice
+    load = entry['share']
+    delta = load['previous']['changePoints']
+    if delta is None:
+        limits.append('İki tam pencere, oyuncu kimliği veya takım hücumu eksik. Yük değişimi hesaplanamadı.')
+    elif delta > 0:
+        findings.append(f'Hücum payı önceki pencereye göre {delta:.2f} yüzde puan yükseldi.'.replace('.', ',', 1))
+        review.append('Hücumların bu oyuncuda yoğunlaştığı rallilerde alternatif pas seçeneklerini inceleyin.')
+    else:
+        findings.append('Önceki pencereye göre hücum payı artmadı.')
+    if e['blocked'] == 0:
+        findings.append('Alarm penceresinde blokla doğrudan kayıp kaydedilmedi.')
+    for rotation, values in entry['rotations'].items():
+        if rotation != 'unknown' and values['errors'] >= 2:
+            findings.append(f"P{rotation} içinde {values['attempts']} hücumda {values['errors']} hata.")
+            review.append(f'P{rotation} rallilerindeki pas ve hücum koşullarını karşılaştırın.')
+    if not review:
+        review.append('İşaretli hücumların öncesindeki kayıtlı temasları karşılaştırın.')
+    limits.append(f"{e['attempts']} denemelik gözlem. Tek başına performans düşüşünün nedenini göstermez.")
+    return advice
