@@ -1,16 +1,14 @@
 <!doctype html>
-<html lang="tr">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>OpenVolley | Maç izleme</title>
-<link rel="stylesheet" href="/style.css">
-<main>
- <header><span>OPENVOLLEY · v2.16</span><h1>Maç izleme</h1><p id="status" role="status">Senaryo seçip maçı başlatın.</p></header>
- <section class="intro">
-  <div><h2>DataVolley · Hücum analizi</h2>
-  <p id="exampleNote">2019 maç kaydı kontrol ediliyor…</p></div>
-  <button id="example" type="button" disabled>66. ralliyi incele</button>
- </section>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OpenVolley · Maç analizi</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header><nav>
+<a class="brand" href="#top"><svg viewBox="0 0 40 40" width="34" height="34" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="20" cy="20" r="18"/><path id="seam" d="M20 20Q22 8 12 4M27 24Q32 10 22 2"/><use href="#seam" transform="rotate(120 20 20)"/><use href="#seam" transform="rotate(240 20 20)"/></svg>OpenVolley</a>
+<div class="navlinks"><a href="#top">Genel bakış</a><a href="#performance">Performans</a><a href="#trend">Alarmlar</a><a href="#analysis">Ralli analizi</a><a href="#method">Yöntem</a></div>
+<button id="settings">Maç seç <span>⌄</span></button>
+</nav></header>
+<main id="top">
+<dialog id="config"><div class="bar"><h2>Maç ve analiz ayarları</h2><button id="close" aria-label="Kapat">×</button></div>
  <form id="setup">
   <label>Kaynak<select id="source"><option value="SIMULATOR">Simülatör</option><option value="DATAVOLLEY">DataVolley · Gerçek maç</option></select></label>
   <label hidden id="pilotLabel">Kayıtlı maç<select id="pilot"></select></label>
@@ -32,28 +30,42 @@
   <button id="start">Maçı başlat</button>
  </form>
  <p id="notice" role="status" hidden></p>
- <p id="activeModel" role="status"></p>
- <section class="score" aria-label="Maç skoru"><div><span id="homeName">Ev sahibi</span><strong id="homeScore">0</strong></div><div><span id="set">Set 1</span><strong id="rally">0</strong><small>Ralli</small></div><div><span id="awayName">Konuk</span><strong id="awayScore">0</strong></div></section>
- <section id="overview" hidden>
-  <div class="bar"><h2 id="focusTitle"></h2><button type="button" id="openEvidence">Kanıtlara git ↓</button></div>
-  <div id="metrics"></div><p id="focusNote"></p>
- </section>
- <section id="trend" hidden><div class="filters"><h2>Alarm zaman çizelgesi</h2>
- <label>Takım<select id="teamFilter"><option value="">İki takım</option><option>HOME</option><option>AWAY</option></select></label>
- <label>Hücumcu<select id="playerFilter"></select></label></div><p id="quality"></p>
- <div id="timeline" class="links"></div></section>
- <div class="panels">
-  <section><h2>Alarm geçmişi <span id="alarmCount">0</span></h2><ol id="alerts"><li>Henüz alarm yok.</li></ol></section>
-  <section><h2 id="zoneTitle">Hücum çıkış bölgeleri</h2>
-   <label id="zoneSelector" hidden>Beceri <select id="skill"><option value="SERVE">Servis</option><option value="ATTACK">Hücum</option></select></label><p id="zoneNote">Sentetik kombinasyon kodlarına göre hücum adedi. Topun düşüş konumu ölçülmüyor.</p>
-   <div id="court" aria-label="Hücum bölgesi dağılımı"></div>
-  </section>
- </div>
- <section aria-label="Karar desteği"><div id="evidence">Kanıtı görmek için alarm veya ralli seçin.</div>
+
+<div class="intro"><p id="exampleNote">Maçlar yükleniyor…</p><button id="example" disabled>66. ralliyi incele</button></div></dialog>
+<div class="headline"><div><p id="status" role="status">Maç kayıtları kontrol ediliyor…</p><h1>Maç analizi</h1></div>
+<div class="perspective"><small>Takımım</small><div class="switch" id="side"><button data-side="HOME" aria-pressed="true">Ev sahibi</button><button data-side="AWAY" aria-pressed="false">Konuk</button></div></div></div>
+<div class="score" id="scoreBar"><span id="matchScore"></span><b id="homeName">Ev sahibi</b><div><strong id="homeScore">0</strong><span id="set">Set 1</span><strong id="awayScore">0</strong></div><b id="awayName">Konuk</b><div id="sets"></div></div>
+<section class="coach"><div class="bar"><h2><i>✦</i> Antrenör önerileri</h2><span class="caption">KARAR DESTEK SİSTEMİ · V2.17</span></div>
+<div id="advice">Maçtan gelen alarmlar burada açıklanacak.</div></section>
+<div id="kpis"></div>
+<div class="split">
+<section><div class="bar"><h2>Set içi skor</h2><select aria-label="Grafik seti" id="plotSet"></select></div>
+<div id="legend"></div><div id="plot"></div><div id="seek"><input id="cursor" type="range" min="1" max="1" aria-label="Grafikte ralli seç"><button id="reveal">Ralli seç</button></div></section>
+<section><div class="bar"><h2 id="zoneTitle">Bölge yoğunluğu</h2><label id="zoneSelector" hidden><select aria-label="Beceri" id="skill"><option value="SERVE">Servis</option><option value="ATTACK">Hücum</option></select></label></div>
+<div class="bar"><select id="mapSide" aria-label="Harita takımı"><option value="">İki takım</option><option value="HOME">Ev sahibi</option><option value="AWAY">Konuk</option></select><small>Maç geneli</small></div>
+<div id="court" aria-label="Bölge dağılımı"></div><div id="cones"></div><p id="zoneNote">Sentetik hücum çıkışları</p></section>
+</div>
+<div class="pair" id="performance">
+<section><h2>Takım karşılaştırması</h2><p>Maç geneli · Takımım / Rakip</p><div id="comparison"></div></section>
+<section><h2>Rotasyona göre side-out</h2><p>Karşılarken kazanılan ralli / fırsat · Maç geneli</p><div id="rotationChart"></div></section>
+</div>
+<section><div class="bar"><h2>Hücum dağılımı</h2><small id="roster"></small></div>
+<div class="table"><table><thead><tr><th>Forma</th><th>Hücum payı</th><th>Deneme</th><th>Sayı</th><th>Hata</th><th>Blok</th><th>Verim</th><th>Alarm</th></tr></thead><tbody id="players"></tbody></table></div></section>
+<div class="split"><section id="trend" hidden><div class="filters"><h2>Alarm zaman çizelgesi</h2>
+<label>Takım<select id="teamFilter"><option value="">İki takım</option><option>HOME</option><option>AWAY</option></select></label>
+<label>Hücumcu<select id="playerFilter"></select></label></div><p id="quality"></p>
+<div id="timeline" class="links"></div></section>
+<section><h2>Alarm geçmişi <span id="alarmCount">0</span></h2><ol id="alerts"><li>Henüz alarm yok.</li></ol></section></div>
+<section id="overview" hidden><div class="bar"><h2 id="focusTitle"></h2><button id="openEvidence">Kanıtlara git ↓</button></div><div id="metrics"></div><p id="focusNote"></p></section>
+ <section id="analysis" aria-label="Karar desteği"><div id="evidence">Kanıtı görmek için alarm veya ralli seçin.</div>
  <details><summary>Kaynak olayı ve hesap ayrıntıları</summary><pre id="detail"></pre></details></section>
  <section><div class="bar"><h2>Ralli akışı</h2><label><input type="checkbox" id="only"> Yalnız işaretli ralliler</label></div>
  <div class="table"><table><thead><tr><th>Ralli</th><th>Set</th><th>Skor</th><th>Servis</th><th>Galip</th><th>Hücum</th><th>Durum</th></tr></thead><tbody id="rows"></tbody></table></div>
  </section>
-</main>
-<script src="/app.js"></script>
-</html>
+
+<section id="method"><h2>Model ve veri kapsamı</h2><p id="activeModel"></p>
+<div class="pair"><div><h3>Rotasyon · CUSUM</h3><p>Servis karşılayan takımın konumu izlenir. Fark yönteminde birikim = maks(0, önceki + beklenen kazanım − sonuç − 0,15). Olabilirlik yönteminde logaritmik olasılık oranı eklenir. Eşik aşılınca alarm başlar.</p></div>
+<div><h3>Oyuncu · Kayan pencere</h3><p>Verim = (sayı − hata − blok) / hücum. En az beş deneme gerekir. Sabit kural −0,40 sınırını, öğrenilmiş kural beklenenden sapmayı kullanır. Yük değişimi tek başına alarm üretmez.</p></div></div>
+<details><summary>Doğrulama ve sınırlar</summary><p>V2 pilotu · 5 maç, 828 ralli, 826 rotasyon gözlemi, 1.141 hücum. Dokuz yöntem-maç çalıştırmasında 47 alarmın tümü kaynak ve öneri içerdi. Bu sayı saha doğruluğunu ölçmez. Öğrenilmiş modeller 2019 ve 2020 için geçmiş maçlarla ayarlandı. Uzman değerlendirmesi bekleniyor.</p>
+<p>Kırmızı kendi takımınızın hatalarını ve uyarılarını, yeşil rakibin hatalarını ve incelenebilecek performans düşüşlerini gösterir. Hücum ve servis hataları eşittir işaretiyle kodlanan temaslardan sayılır. Rakip alarmı kalıcı zayıflık anlamına gelmez. Sentetik veride ayrıntılı DVW ilişkileri hesaplanmaz.</p></details></section>
+<footer>OpenVolley KDS · v2.17 <a href="#top">Başa dön ↑</a></footer></main><script src="/app.js"></script></body></html>

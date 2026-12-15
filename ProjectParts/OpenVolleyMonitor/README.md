@@ -52,6 +52,19 @@ Alarm geçmişindeki düğme veya ralli numarası aynı kanıt alanını açar. 
 
 DataVolley modunda HOME 02 için 2019 maçının 66. rallisini açın. Yük, rotasyon, ortak ralliler ve koşullu temaslar Python izleyicisindeki `context.subjects` alanında bulunur. Pas için %80 eşleşme başlangıç varsayımıdır. Yük tek başına alarm üretmez. Java sözleşmesi korunur. Beş dosyalık pilot dışında yeni eğitim yapılmadı. Çok değişkenli model ve uzman değerlendirmesi açıktır.
 
-## v2.16 · Tek tıkla örnek inceleme
+## v2.17 · Antrenör paneli
 
-Açılışta **66. ralliyi incele** düğmesi 2019 maçını öğrenilmiş fark modeliyle oynatıp HOME 02 değerlendirmesini seçer. Skor maçın sonunu, seçili ralli kartı 66. ralliyi gösterir. Hücum payları ve blok kaybı gerçek yanıttan hesaplanır. **Kanıtlara git** ile ayrıntılara ulaşılır. Simülatörde aynı kart kontrollü eşik ölçümlerini gösterir.
+2019 kaydı hazırsa açılışta öğrenilmiş fark modeliyle maç oynatılır ve 66. ralli seçilir. Üstte maçın son skoru, grafikte seçili set ve ralli görünür. **Maç seç** menüsünde kaynak, maç, yöntem ve hız değiştirilebilir. Java yalnız simülasyon için gerekir.
+
+| Kontrol | Kapsam |
+|---|---|
+| Takımım | Ev sahibi veya konuk. Kırmızı kendi hatalarını ve risklerini, yeşil rakibin hatalarını ve olası fırsatları gösterir. |
+| Antrenör önerileri | Her tarafta seçilen alarm, yoksa o takımın son alarmı yer alır. İki kart farklı rallilere ait olabilir. Rakip önerisi alarm türünü yorumlayan bir inceleme kuralıdır. |
+| Maç metrikleri | Ralli sayısı iki takımı kapsar. Side-out ve net hücum verimi seçili takımın maç toplamıdır. Tekrar eden ihlal yeni alarm sayılmaz. |
+| Set içi skor | Seti ve kaydırıcıyı seçip skor düğmesiyle ralli kanıtını açın. Mor çizgi takımınızı, turuncu çizgi rakibi gösterir. Skor sırası ev sahibi ve konuktur. |
+| Isı haritası | Maç boyunca seçilen tarafın yaptığı servis veya hücumun kodlanmış varış bölgesi. Ton koyulaştıkça sayı artar. En koyu ton seçimin en yüksek frekansıdır. 2019'da 193 servis bölgesi ve 242 hücum yön konisi bulunur. Koni ayrı gösterilir. Simülasyonda yalnız tahmini hücum çıkışı kullanılır. |
+| Performans | Takım karşılaştırması, altı rotasyonda kazanılan karşılama fırsatları ve forma bazında hücum dağılımı. Blokta kalan hücum kodu ile ralli detayındaki doğrulanmış blok eşleşmesi ayrı ölçülür. |
+| Ralli analizi | Aynı sette ilgili oyuncu veya rotasyonun o ana kadarki son 16 uygun ölçümü gösterilir. Kesikli çizgi alarm sınırıdır. Çubuklar kaynak rallilere gider. Pas, manşet, servis ve blok kanıtı veri kapsamına bağlıdır. |
+| Yöntem | Aktif model ve pencere bilgisi ile sabit pilot sonuçları ayrıdır. Uzman değerlendirmesi henüz yapılmadı. |
+
+Kabul için proje kökünde `bash ProjectParts/OpenVolleyKDS/acceptance.sh` çalıştırın. Chrome testi takım değişimi, bölge toplamı, skor seçimi, 66. ralli ve simülasyona geçişi denetler.

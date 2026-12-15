@@ -147,3 +147,9 @@ Python analiz ve izleyici testleri, Java paketleme ve acceptance.sh ile tam HTTP
 Açılışa doğrudan 2019 maçını oynatıp 66. ralliyi seçen düğme ve seçili ralli özeti eklendi. Simülasyona geçişte eski kanıtın temizlenmesi doğrulandı.
 
 Python analiz ve izleyici testleri, Java paketleme ve acceptance.sh ile tam HTTP ve Chrome kabulü geçti. [Plan](../../../docs/V2-PLAN.md)
+
+## v2.17 · 2026-12-15
+
+Antrenör paneli, takım perspektifi, KDS kartları, set ve eşik grafikleri, ısı haritası, oyuncu ve rotasyon karşılaştırmaları eklendi. Chrome ile taraf renkleri, 193 bölge, ralli seçimi ve simülasyon geçişi sınandı.
+
+Python analiz ve izleyici testleri, Java paketleme ve acceptance.sh ile tam HTTP ve Chrome kabulü geçti. [Plan](../../../docs/V2-PLAN.md)

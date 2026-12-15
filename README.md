@@ -49,7 +49,7 @@ Bu adaylar yalnız araştırmada incelendi. İzleyicide beş izinli kayıt açı
 
 ## Gerçek maç ve öğrenilmiş analiz
 
-**v2.16** · Açılıştaki **66. ralliyi incele** düğmesi 2019 maçını oynatır ve HOME 02 için önceki ve güncel hücum payını açar. Simülasyon ayrı bir kontrollü denemedir.
+**v2.17** · [Antrenör paneli](ProjectParts/OpenVolleyMonitor/README.md) 2019 kaydı hazırsa 66. ralliyi açar. Sağ üstteki **Maç seç** ile başka bir kayıt veya simülasyon başlatabilirsiniz.
 
 Python 3.10+ ile proje kökünden çalıştırın. İlk komut beş örneği indirir ve özetlerini denetler. Mevcut dosyaları tekrar indirmez.
 

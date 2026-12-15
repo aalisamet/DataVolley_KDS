@@ -1,13 +1,40 @@
 const ready = setInterval(() => {
   if (byId('pilot').options.length !== 5) return;
   clearInterval(ready);
-  byId('example').click();
   const check = setInterval(() => {
     if (!byId('status').textContent.includes('tamamlandı')) return;
     clearInterval(check);
     if (byId('overview').hidden || !byId('focusTitle').textContent.includes('#66 · HOME 02') ||
         !byId('metrics').textContent.includes('5/7') || !byId('metrics').textContent.includes('1/5'))
       throw Error('Example summary');
+    const home = document.querySelector('[data-side=HOME]');
+    const away = document.querySelector('[data-side=AWAY]');
+    const first = document.querySelector('#alerts [data-team=HOME]');
+    const second = document.querySelector('#alerts [data-team=AWAY]');
+    if (first.className !== 'risk' || second.className !== 'chance' ||
+        byId('court').children.length !== 9 || !byId('plot').querySelector('svg') ||
+        byId('rotationChart').querySelectorAll('.rot').length !== 6 ||
+        !byId('advice').textContent.includes('alternatif pas') ||
+        !byId('evidence').querySelector('.bars button')) throw Error('Dashboard');
+    away.click();
+    if (first.className !== 'chance' || second.className !== 'risk' ||
+        !byId('roster').textContent.includes(teamName('AWAY')) ||
+        !byId('advice').querySelector('.chance').textContent.includes('#66')) throw Error('Perspective');
+    home.click();
+    const totalZones = () => [...byId('court').querySelectorAll('strong')].reduce((a,b)=>a+Number(b.textContent),0);
+    byId('mapSide').value='HOME';
+    court();
+    const ownServes = totalZones();
+    byId('mapSide').value='AWAY';
+    court();
+    if (!ownServes || !totalZones() || totalZones()+ownServes!==193) throw Error('Zones');
+    byId('mapSide').value='';
+    court();
+    byId('plotSet').value='1';
+    drawPlot();
+    byId('cursor').value='6';
+    byId('reveal').click();
+    if (!byId('focusTitle').textContent.includes('#6 ')) throw Error('Chart selection');
     const links = [...byId('alerts').querySelectorAll('button')];
     const attack = links.find(b => b.textContent.includes('Hücum'));
     const rotation = links.find(b => b.textContent.includes('CUSUM'));
@@ -35,6 +62,9 @@ const ready = setInterval(() => {
     byId('skill').value = 'ATTACK';
     court();
     if (!byId('court').hidden || !byId('zoneNote').textContent.includes('konisi 242')) throw Error('Koni');
+    if (!byId('cones').querySelector('progress')) throw Error('Cone breakdown');
+    byId('settings').click();
+    if (!byId('config').open) throw Error('Setup');
     byId('source').value = 'SIMULATOR';
     sourceChanged();
     byId('scenario').value = 'ROTATION_SIDEOUT_SLUMP';
