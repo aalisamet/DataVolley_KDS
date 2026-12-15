@@ -27,3 +27,7 @@ Beş ayar aynı 370 test rallisinde karşılaştırıldı. Beş sentetik HTTP se
 ## OV-03 · 2026-12-15
 
 Beş izinli maç ve 828 ralli HTTP ile doğrulandı. Chrome gerçek maçı, izleyici P4 toparlanma senaryosunu tamamladı. [Kanıt](../../OpenVolleyMonitor/README.md)
+
+## OV-09 · 2026-12-15
+
+287 ortak rallide manşet bağlamı iki maçta da Brier değerini artırdı. Çevrimdışı pilot olarak kaldı. [Kanıt](../reports/reception.md)

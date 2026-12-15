@@ -1,0 +1,42 @@
+[
+  {
+    "date": "2019-03-01",
+    "fallback": 46,
+    "unseen": 1,
+    "overallBrierWithFallback": 0.25376057381369216,
+    "rotation": {
+      "n": 147,
+      "threshold": 0.7210173621687479,
+      "brier": 0.2514317933912598,
+      "alarms": 7,
+      "flags": 15
+    },
+    "reception": {
+      "n": 147,
+      "threshold": 0.7261072207288795,
+      "brier": 0.2558593626044552,
+      "alarms": 9,
+      "flags": 17
+    }
+  },
+  {
+    "date": "2020-08-11",
+    "fallback": 37,
+    "unseen": 0,
+    "overallBrierWithFallback": 0.24909810695966328,
+    "rotation": {
+      "n": 140,
+      "threshold": 0.9492087855073715,
+      "brier": 0.24509415284752517,
+      "alarms": 7,
+      "flags": 8
+    },
+    "reception": {
+      "n": 140,
+      "threshold": 0.9417859605345239,
+      "brier": 0.2482821067867892,
+      "alarms": 6,
+      "flags": 8
+    }
+  }
+]
