@@ -122,3 +122,16 @@ class LinkTests(unittest.TestCase):
         c = reception_chains(altered, 'HOME')
         self.assertEqual(c['excluded'], {'ace':1, 'interrupted':1, 'freeball':1})
         self.assertEqual(c['missingSet'], 1)
+
+    def test_serve_distributions(self):
+        from context_stats import serve_distribution
+        rows = pilot()
+        service = serve_distribution(rows[64:66], 'HOME')['servers']['05']
+        self.assertEqual(service['rallies'], [65, 66])
+        self.assertEqual(service['receivers'], {'07':1, '14':1})
+        self.assertEqual(service['zones'], {'9':1, '6':1})
+        self.assertEqual(sum(sum(s['zones'].values()) for team in ['HOME','AWAY']
+                             for s in serve_distribution(rows, team)['servers'].values()), 193)
+        ace = dict(rows[65], touches=[dict(rows[65]['touches'][0], evaluationCode='#', endZone=None)])
+        item = serve_distribution([ace], 'HOME')['servers']['05']
+        self.assertEqual((item['unknown'],item['noZone'],item['aces']), (1,1,1))

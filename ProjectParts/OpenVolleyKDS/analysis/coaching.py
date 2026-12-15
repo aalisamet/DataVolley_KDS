@@ -1,4 +1,5 @@
 """Describe existing detector results using only the observed DVW prefix."""
+from context_stats import serve_distribution
 from context_stats import reception_chains, distribution, coverage, player_rotations, windows, workload
 
 
@@ -46,6 +47,7 @@ def describe(history, event, result):
             entry['rallies'] = rotation_run(history, event, e)
         scope = now if player else [rows[n-1] for n in entry["rallies"]]
         entry["receptions"] = reception_chains(scope, team, player)
+        entry["serves"] = serve_distribution(scope, team)
         entry["guidance"] = guidance(entry, e)
         entries.append(entry)
     previous = [s for item in history[-9:] if item['rally']['setNumber'] == event['setNumber']

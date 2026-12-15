@@ -4,7 +4,6 @@
 
 | Sürüm | Öncelik | İş | Durum |
 |---|---|---|---|
-| v2.11 | P1 | Rakip servis dağılımı | Koşullu |
 | v2.12 | P1 | Blok ve hücum ilişkisi | Koşullu |
 | v2.13 | P0 | Doğrulama, senaryolar ve uzman incelemesi | Planlandı |
 | v2.14 | P2 | Araştırma, çok değişkenli model | Koşullu |

@@ -92,3 +92,5 @@ Bu bölüm ilk simülatör kabulünü kaydeder. Analiz ve gerçek DVW pilotları
 - [x] v2.09 · Eşleşen pas payı 1/3 ve 4/6 olarak doğrulandı. 2020 yetersiz kapsamda kapalı kaldı.
 
 - [x] v2.10 · İlk hücum zincirleri 58, 63, 65 ve 66. rallilere bağlandı. Ace, kesinti ve eksik pas durumları sınandı.
+
+- [x] v2.11 · Servisçi, karşılayan ve bölge dağılımları ayrı sayıldı. 2019 maçında 193 servis bölgesi doğrulandı.

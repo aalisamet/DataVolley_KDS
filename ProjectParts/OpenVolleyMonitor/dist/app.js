@@ -127,6 +127,19 @@ function evidencePanel(subject, rally) {
     element(box,'p','#'+c.sequence+' · Manşet '+(c.receiver ?? '?')+' ('+(c.reception ?? '?')+
       ') · Pas '+(c.setter ?? 'bilinmiyor')+' · Hücum '+(c.attacker ?? '?')+' ('+(c.outcome ?? '?')+')');
   }
+  const service = subject.serves;
+  element(box,'h3','Rakip servis dağılımı');
+  const breakdown = counts => {
+    const total = Object.values(counts).reduce((a,b) => a+b,0);
+    return Object.entries(counts).map(([id,n]) => id+' ('+n+'/'+total+')').join(', ') || 'bilinmiyor';
+  };
+  if (!Object.keys(service.servers).length) element(box,'p','Eşleşen servis yok.');
+  for (const [server,s] of Object.entries(service.servers)) {
+    element(box,'p','Servisçi '+server+' · #'+s.rallies.join(', #')+' · Karşılayan '+
+      breakdown(s.receivers)+' · Bölge '+breakdown(s.zones)+' · Hata '+s.errors+' · Ace '+s.aces+
+      ' · Eksik karşılayan '+s.unknown+' · Eksik bölge '+s.noZone);
+  }
+  if (service.missing) element(box,'small','Belirsiz servis kaydı '+service.missing);
   for (const text of guidance.findings) element(box,'p',text);
   for (const text of guidance.review) element(box,'p',text,'review');
   for (const text of guidance.limits) element(box,'p',text,'limit');

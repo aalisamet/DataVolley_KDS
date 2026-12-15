@@ -111,3 +111,9 @@ Python analiz ve izleyici testleri, Java paketleme ve JavaScript sözdizimi geç
 İlk hücum zincirleri 58, 63, 65 ve 66. rallilere bağlandı. Ace, kesinti ve eksik pas durumları sınandı.
 
 Python analiz ve izleyici testleri, Java paketleme ve JavaScript sözdizimi geçti. [Plan](../../../docs/V2-PLAN.md)
+
+## v2.11 · 2026-12-15
+
+Servisçi, karşılayan ve bölge dağılımları ayrı sayıldı. 2019 maçında 193 servis bölgesi doğrulandı.
+
+Python analiz ve izleyici testleri, Java paketleme ve JavaScript sözdizimi geçti. [Plan](../../../docs/V2-PLAN.md)

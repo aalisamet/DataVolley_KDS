@@ -173,3 +173,36 @@ def reception_chains(rows, team, player=None):
                            reception=reception.get('evaluationCode'), setter=setter and setter.get('playerId'),
                            attacker=attack.get('playerId'), outcome=attack.get('evaluationCode')))
     return dict(chains=chains, missingSet=sum(c['setter'] is None for c in chains), excluded=dict(excluded))
+
+
+def serve_distribution(rows, team):
+    servers = {}
+    missing = 0
+    for r in rows:
+        if not r['servingTeam']:
+            missing += 1
+            continue
+        if r['servingTeam'] == team:
+            continue
+        ts = r['touches']
+        if (not ts or ts[0]['skill'] != 'SERVE' or ts[0]['team'] != r['servingTeam']
+                or not ts[0].get('playerId') or sum(t['skill']=='SERVE' for t in ts) != 1):
+            missing += 1
+            continue
+        serve = ts[0]
+        item = servers.setdefault(serve['playerId'], dict(rallies=[], errors=0, aces=0, unknown=0,
+                                                         receivers=Counter(), zones=Counter(), noZone=0))
+        item['rallies'].append(r['sequence'])
+        if serve.get('endZone') in range(1, 10):
+            item['zones'][str(serve['endZone'])] += 1
+        else:
+            item['noZone'] += 1
+        if serve['evaluationCode'] == '=':
+            item['errors'] += 1
+            continue
+        item['aces'] += serve['evaluationCode'] == '#'
+        if len(ts)>1 and ts[1]['skill']=='RECEPTION' and ts[1]['team']==team and ts[1].get('playerId'):
+            item['receivers'][ts[1]['playerId']] += 1
+        else:
+            item['unknown'] += 1
+    return dict(servers=servers, missing=missing)
