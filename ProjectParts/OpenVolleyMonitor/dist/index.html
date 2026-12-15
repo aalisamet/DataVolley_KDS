@@ -7,25 +7,28 @@
 <main>
  <header><span>OPENVOLLEY</span><h1>Maç izleme</h1><p id="status" role="status">Senaryo seçip maçı başlatın.</p></header>
  <form id="setup">
-  <label>Senaryo<select id="scenario">
+  <label>Kaynak<select id="source"><option value="SIMULATOR">Simülatör</option><option value="DATAVOLLEY">DataVolley · Gerçek maç</option></select></label>
+  <label hidden id="pilotLabel">Kayıtlı maç<select id="pilot"></select></label>
+  <label id="scenarioLabel">Senaryo<select id="scenario">
     <option value="ROTATION_SIDEOUT_SLUMP">P4 · Side-out düşüşü</option>
     <option value="P2_SIDEOUT_SLUMP">P2 · Side-out düşüşü</option>
     <option value="P4_RECOVERY">P4 · Eşikte toparlanma</option>
     <option value="ATTACK_EFFICIENCY_SLUMP">Oyuncu · Hücum verimi düşüşü</option>
     <option value="NORMAL">Normal maç</option>
   </select></label>
-  <label>Seed<input id="seed" type="number" value="42" required></label>
+  <label id="seedLabel">Seed<input id="seed" type="number" value="42" required></label>
   <label>Ralli aralığı (ms)<input id="interval" type="number" min="1" max="60000" value="160" required></label>
   <button id="start">Maçı başlat</button>
  </form>
+ <p id="notice" role="status" hidden></p>
  <section class="score" aria-label="Maç skoru"><div><span id="homeName">Ev sahibi</span><strong id="homeScore">0</strong></div><div><span id="set">Set 1</span><strong id="rally">0</strong><small>Ralli</small></div><div><span id="awayName">Konuk</span><strong id="awayScore">0</strong></div></section>
  <div class="panels">
   <section><h2>Alarm geçmişi <span id="alarmCount">0</span></h2><ol id="alerts"><li>Henüz alarm yok.</li></ol></section>
-  <section><h2>Hücum çıkış bölgeleri</h2><p>Sentetik kombinasyon kodlarına göre hücum adedi. Topun düşüş konumu ölçülmüyor.</p>
+  <section><h2>Hücum çıkış bölgeleri</h2><p id="zoneNote">Sentetik kombinasyon kodlarına göre hücum adedi. Topun düşüş konumu ölçülmüyor.</p>
    <div id="court" aria-label="Hücum bölgesi dağılımı"></div>
   </section>
  </div>
- <section><div class="bar"><h2>Ralli akışı</h2><label><input type="checkbox" id="only"> Yalnız eşik üstü</label></div>
+ <section><div class="bar"><h2>Ralli akışı</h2><label><input type="checkbox" id="only"> Yalnız işaretli ralliler</label></div>
  <div class="table"><table><thead><tr><th>Ralli</th><th>Set</th><th>Skor</th><th>Servis</th><th>Galip</th><th>Durum</th></tr></thead><tbody id="rows"></tbody></table></div>
  <h3>Seçili ralli</h3><pre id="detail">Ralli satırını seçerek temasları ve hesapları görün.</pre></section>
 </main>

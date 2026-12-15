@@ -15,3 +15,7 @@ Feo'nun onayıyla Python analizine gerçek maçtan eğitilen kategorik hücum mo
 ## Gerçek maçtan öğrenilen rotasyon CUSUM
 
 Feo'nun isteğiyle Python analizine rotasyon bazında öğrenilen olasılık ve ayrı maçtan kalibre edilen eşik eklendi. Analiz CLI'ı modeli isteğe bağlı kabul eder. [Deney ve literatür](../reports/ogrenilen-rotasyon-cusum.md)
+
+## OV-03 · 2026-12-15
+
+Feo mevcut Python sunucusunda beş izinli DVW dosyasını listelemeyi ve seçilen maçı mevcut akıştan oynatmayı onayladı. Java API değişmedi. [Sözleşme ve test](../../OpenVolleyMonitor/README.md). Beş maçın 828 rallisi HTTP üzerinden doğrulandı. Chrome ile 2012 maçı 118. rallide 25–14 bitti.

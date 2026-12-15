@@ -54,3 +54,5 @@ Bu bölüm ilk simülatör kabulünü kaydeder. Analiz ve gerçek DVW pilotları
 - [x] OV-05 · Bernoulli CUSUM ayrı kalibrasyonla sınandı. Önceki pilot değişmedi. [Kanıt](reports/likelihood.md)
 
 - [x] OV-06 · Beş ayar aynı 370 test rallisinde karşılaştırıldı. Beş sentetik HTTP senaryosu geçti. [Kanıt](reports/comparison.md)
+
+- [x] OV-03 · Beş izinli maç ve 828 ralli HTTP ile doğrulandı. Chrome gerçek maçı, izleyici P4 toparlanma senaryosunu tamamladı. [Kanıt](../OpenVolleyMonitor/README.md)

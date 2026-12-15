@@ -1,0 +1,86 @@
+"""Run from OpenVolleyMonitor with the five verified local matches."""
+import json
+import os
+import tempfile
+import threading
+import unittest
+from pathlib import Path
+from urllib.error import HTTPError
+from urllib.request import Request, urlopen
+
+from server import HTTPServer, Monitor, MatchAnalyzer
+from replay import DEFAULT_DIR, FILES, verified_file
+from check_mapping import mapped_points
+
+
+class QuietMonitor(Monitor):
+    def log_message(self, *args):
+        pass
+
+
+class ReplayTest(unittest.TestCase):
+    def setUp(self):
+        self.server = HTTPServer(('127.0.0.1', 0), QuietMonitor)
+        self.server.dvw_dir = Path(os.environ.get('DVW_DIR', DEFAULT_DIR))
+        self.server.matches = {}
+        thread = threading.Thread(target=self.server.serve_forever, args=(.01,), daemon=True)
+        thread.start()
+        self.addCleanup(self.server.server_close)
+        self.addCleanup(self.server.shutdown)
+
+    def request(self, route, body=None):
+        url = f'http://127.0.0.1:{self.server.server_port}/' + route
+        data = json.dumps(body).encode() if body is not None else None
+        with urlopen(Request(url, data=data), timeout=5) as response:
+            return json.load(response)
+
+    def start(self, key, **options):
+        return self.request('matches', dict(source='DATAVOLLEY', pilotId=key,
+                                            intervalMs=60000, **options))['matchId']
+
+    def test_complete_matches(self):
+        catalog = self.request('dvw-matches')['items']
+        self.assertEqual([row['id'] for row in catalog], list(FILES))
+        for item in catalog:
+            self.assertIsNone(item['error'])
+            key = item['id']
+            session = self.start(key)
+            url = 'matches/' + session
+            first = self.request(url)
+            self.assertEqual(first['nextAfter'], 1)
+            self.assertEqual(self.request(url), first)
+            self.assertEqual(self.request(url+'?after=1')['items'], [])
+            self.server.matches[session][2].start -= 60000
+            rest = self.request(url+'?after=1')
+            rows = first['items'] + rest['items']
+            self.assertEqual(len(rows), FILES[key]['rallies'])
+            self.assertEqual(self.request(url+'?after='+str(len(rows)))['status'], 'FINISHED')
+            self.assertEqual(self.request(url)['items'], rows)
+            detector = MatchAnalyzer()
+            for record, event in zip(rows, mapped_points(verified_file(self.server.dvw_dir, key)), strict=True):
+                self.assertEqual(record['rally'], event)
+                self.assertEqual(record['analysis'], detector.process(event))
+
+    def test_isolated_sessions(self):
+        a, b = [self.start(next(iter(FILES))) for _ in range(2)]
+        self.assertNotEqual(a, b)
+        self.server.matches[a][2].start -= 60000
+        self.assertEqual(self.request('matches/'+a)['nextAfter'], 118)
+        self.assertEqual(self.request('matches/'+b)['nextAfter'], 1)
+
+    def test_rejected_input(self):
+        key = next(iter(FILES))
+        for name, options in [('../file', {}), (key, {'path': '/tmp/other'})]:
+            with self.assertRaises(HTTPError) as error:
+                self.start(name, **options)
+            self.assertEqual(error.exception.code, 400)
+        with tempfile.TemporaryDirectory() as folder:
+            self.server.dvw_dir = Path(folder)
+            path = Path(folder) / FILES[key]['source'].split('/')[-1]
+            for data in (None, b'changed'):
+                if data:
+                    path.write_bytes(data)
+                self.assertTrue(self.request('dvw-matches')['items'][0]['error'])
+                with self.assertRaises(HTTPError) as error:
+                    self.start(key)
+                self.assertEqual(error.exception.code, 400)

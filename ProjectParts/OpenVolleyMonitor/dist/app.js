@@ -32,8 +32,8 @@ function renderRows() {
     button.onclick = () => {byId('detail').textContent = JSON.stringify({rally, analysis}, null, 2);};
     tr.insertCell().append(button);
     for (const val of [rally.setNumber, `${rally.scoreAfter.HOME}–${rally.scoreAfter.AWAY}`,
-      rally.servingTeam, rally.winnerTeam,
-      analysis.alerts.length ? 'Yeni alarm' : analysis.anomalous ? 'Eşik üstü' : 'Alarm yok']) {
+      rally.servingTeam ?? 'Bilinmiyor', rally.winnerTeam,
+      analysis.alerts.length ? 'Yeni alarm' : analysis.anomalous ? 'İhlal sürüyor' : rally.rotationExclusion ? 'Rotasyon atlandı' : 'Alarm yok']) {
       tr.insertCell().textContent = val;
     }
     return tr;
@@ -69,6 +69,32 @@ function update(items) {
   renderRows();
 }
 
+const syntheticNote = byId('zoneNote').textContent;
+function sourceChanged() {
+  const real = byId('source').value === 'DATAVOLLEY';
+  byId('pilotLabel').hidden = !real;
+  byId('scenarioLabel').hidden = byId('seedLabel').hidden = real;
+  byId('seed').disabled = real;
+  const issue = byId('pilot').selectedOptions[0]?.dataset.error;
+  byId('notice').hidden = !real;
+  byId('notice').textContent = issue || 'Gerçek maç · Sabit demo eşikleri · Ralli aralığı oynatma hızını belirler.';
+  byId('start').disabled = real && (!byId('pilot').value || Boolean(issue));
+}
+byId('source').onchange = byId('pilot').onchange = sourceChanged;
+request('/dvw-matches').then(({items}) => {
+  for (const {id,teams,error} of items) {
+    const option = new Option(id + ' · ' + teams.join(' – ') + (error ? ' · Kullanılamıyor' : ''), id);
+    option.dataset.error = error || '';
+    byId('pilot').add(option);
+  }
+  byId('pilot').value = items.find(x => !x.error)?.id || items[0]?.id || '';
+  sourceChanged();
+}).catch(() => {
+  byId('pilot').add(new Option('Maç listesi alınamadı', ''));
+  sourceChanged();
+});
+sourceChanged();
+
 byId('only').onchange = renderRows;
 byId('setup').onsubmit = async (event) => {
   event.preventDefault();
@@ -76,9 +102,16 @@ byId('setup').onsubmit = async (event) => {
   byId('start').disabled = true;
   byId('status').textContent = 'Maç hazırlanıyor…';
   try {
+    const real = byId('source').value === 'DATAVOLLEY';
+    const intervalMs = Number(byId('interval').value);
+    const config = real ? {source:'DATAVOLLEY',pilotId:byId('pilot').value,intervalMs}
+      : {scenario:byId('scenario').value,seed:Number(byId('seed').value),intervalMs};
     const match = await request('/matches', {method:'POST', headers:{'Content-Type':'application/json'},
-      body: JSON.stringify({scenario:byId('scenario').value,seed:Number(byId('seed').value),
-        intervalMs:Number(byId('interval').value)})});
+      body: JSON.stringify(config)});
+    if (run !== state.run) return;
+    const source = real ? 'DataVolley · ' + match.pilotId : 'Sentetik veri';
+    byId('court').hidden = real;
+    byId('zoneNote').textContent = real ? 'Bu görünümde DVW bölge verisi gösterilmiyor.' : syntheticNote;
     Object.assign(state, {rows:[],counts:{},alarms:0});
     for (const id of ['homeScore','awayScore','rally','alarmCount']) byId(id).textContent = 0;
     byId('set').textContent = 'Set 1';
@@ -88,20 +121,20 @@ byId('setup').onsubmit = async (event) => {
     byId('awayName').textContent = match.teams.AWAY.name;
     renderRows(); court();
     let after = 0;
-    byId('start').disabled = false;
+    sourceChanged();
     while (run === state.run) {
       const page = await request(`/matches/${encodeURIComponent(match.matchId)}?after=${after}`);
       if (run !== state.run) break;
       update(page.items);
       after = page.nextAfter;
-      byId('status').textContent = page.status === 'FINISHED' ? 'Maç tamamlandı · Sentetik veri' : 'Maç sürüyor · Sentetik veri';
+      byId('status').textContent = (page.status === 'FINISHED' ? 'Maç tamamlandı · ' : 'Maç sürüyor · ') + source;
       if (page.status === 'FINISHED') break;
       await new Promise(resolve => setTimeout(resolve, 220));
     }
   } catch (error) {
     if (run === state.run) byId('status').textContent = error.message;
   } finally {
-    if (run === state.run) byId('start').disabled = false;
+    if (run === state.run) sourceChanged();
   }
 };
 court();

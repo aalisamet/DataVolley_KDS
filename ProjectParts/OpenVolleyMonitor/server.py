@@ -2,6 +2,7 @@
 import argparse
 import json
 import sys
+import uuid
 from http.server import BaseHTTPRequestHandler, HTTPServer
 from pathlib import Path
 from urllib.error import URLError
@@ -11,6 +12,7 @@ ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT.parent / 'OpenVolleyKDS' / 'analysis'))
 from analyze import SimulatorClient
 from detectors import MatchAnalyzer
+from replay import DEFAULT_DIR, Replay, TEAMS, catalog
 
 ASSETS = {'/': ('index.html', 'text/html'), '/app.js': ('app.js', 'application/javascript'),
           '/style.css': ('style.css', 'text/css')}
@@ -34,16 +36,31 @@ class Monitor(BaseHTTPRequestHandler):
             if not 0 < size <= 4096:
                 raise ValueError('Geçersiz istek boyutu')
             config = json.loads(self.rfile.read(size))
-            match = self.server.client.start(config['scenario'], int(config['seed']), int(config['intervalMs']))
+            if not isinstance(config, dict):
+                raise ValueError('Geçersiz maç isteği.')
+            replay = None
+            if config.get('source') == 'DATAVOLLEY':
+                if set(config) != {'source', 'pilotId', 'intervalMs'}:
+                    raise ValueError('Yalnız maç kimliği ve ralli aralığı kabul edilir.')
+                key = config['pilotId']
+                replay = Replay(self.server.dvw_dir, key, config['intervalMs'])
+                teams = {side: {'name': name} for side, name in zip(('HOME', 'AWAY'), TEAMS[key])}
+                match = dict(matchId=uuid.uuid4().hex, source='DATAVOLLEY', teams=teams, pilotId=key)
+            elif config.get('source', 'SIMULATOR') == 'SIMULATOR':
+                match = self.server.client.start(config['scenario'], int(config['seed']), int(config['intervalMs']))
+            else:
+                raise ValueError('Bilinmeyen veri kaynağı.')
         except (ValueError, TypeError, KeyError) as exc:
             return self.reply({'error': str(exc)}, 400)
         except URLError as exc:
             return self.reply({'error': f'Simülatör isteği başarısız: {exc.reason}'}, 502)
-        self.server.matches[match['matchId']] = (MatchAnalyzer(), [])
+        self.server.matches[match['matchId']] = (MatchAnalyzer(), [], replay)
         self.reply(match, 201)
 
     def do_GET(self):
         url = urlsplit(self.path)
+        if url.path == '/dvw-matches':
+            return self.reply({'items': list(catalog(self.server.dvw_dir))})
         if url.path in ASSETS:
             filename, kind = ASSETS[url.path]
             return self.reply((ROOT / 'dist' / filename).read_bytes(), content_type=kind)
@@ -55,10 +72,10 @@ class Monitor(BaseHTTPRequestHandler):
             return self.reply({'error': 'Bu maçı izleme ekranından başlatın'}, 404)
         try:
             after = int(parse_qs(url.query).get('after', ['0'])[0])
-            engine, history = session
+            engine, history, replay = session
             if not 0 <= after <= engine.cursor:
                 raise ValueError('Geçersiz cursor')
-            page = self.server.client.page(match_id, engine.cursor)
+            page = replay.page(engine.cursor) if replay else self.server.client.page(match_id, engine.cursor)
             for event in page['items']:
                 assessment = engine.process(event)
                 if assessment is not None:
@@ -75,10 +92,12 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--port', type=int, default=8090)
     parser.add_argument('--simulator', default='http://127.0.0.1:8080')
+    parser.add_argument('--dvw-dir', type=Path, default=DEFAULT_DIR)
     args = parser.parse_args()
     with HTTPServer(('127.0.0.1', args.port), Monitor) as server:
         server.client = SimulatorClient(args.simulator)
         server.matches = {}
+        server.dvw_dir = args.dvw_dir
         print(f'İzleme ekranı http://127.0.0.1:{server.server_port}', flush=True)
         server.serve_forever()
 

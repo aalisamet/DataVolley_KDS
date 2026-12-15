@@ -23,3 +23,7 @@ Bernoulli CUSUM ayrı kalibrasyonla sınandı. Önceki pilot değişmedi. [Kanı
 ## OV-06 · 2026-12-15
 
 Beş ayar aynı 370 test rallisinde karşılaştırıldı. Beş sentetik HTTP senaryosu geçti. [Kanıt](../reports/comparison.md)
+
+## OV-03 · 2026-12-15
+
+Beş izinli maç ve 828 ralli HTTP ile doğrulandı. Chrome gerçek maçı, izleyici P4 toparlanma senaryosunu tamamladı. [Kanıt](../../OpenVolleyMonitor/README.md)
