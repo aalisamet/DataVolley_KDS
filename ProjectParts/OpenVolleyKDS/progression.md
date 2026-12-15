@@ -62,3 +62,5 @@ Bu bölüm ilk simülatör kabulünü kaydeder. Analiz ve gerçek DVW pilotları
 - [x] OV-08 · Kontrollü gecikme, tekrar, toparlanma ve set geçişi sınandı. Uzman etiketi yok. [Kanıt](reports/validation.md)
 
 - [x] OV-07 · Aynı on rallilik pencerede sabit ve öğrenilmiş seçenekler, kronolojik iki turla eşleşti. [Kanıt](../OpenVolleyMonitor/README.md)
+
+- [x] OV-10 · 2019 maçının 193 rallisi Chrome ile tamamlandı. 12 alarm, kanıt, kalibrasyon ve yetersiz veri kontrol edildi. [Kanıt](../OpenVolleyMonitor/README.md)

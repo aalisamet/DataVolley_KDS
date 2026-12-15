@@ -10,7 +10,6 @@ Ayrıntılı kapsam ve kabul koşulları [final ekip isterlerinde](../docs/bitir
 
 | Kimlik | Öncelik | Hedef | Son doğrulanan durum veya engel | Sonraki adım |
 |---|---|---|---|---|
-| OV-10 | P0 | İzleme ve gerekçeli KDS | Simülatör alarm ekranı var | Gerçek olay, model seçimi ve alarm açıklamasını bağla |
 | OV-11 | P1 | DVW bölge görünümü | Sentetik hücum çıkış grafiği var | İki maçta bulunan kodların anlamını doğrula |
 | OV-12 | P0 | Uçtan uca kabul | Bileşen testleri mevcut | Tam gerçek maç ve sentetik regresyonla final testini çalıştır |
 | OV-13 | P0 | Final raporu, sunum ve demo | Ara rapor 3 ve literatür notu var | Deney sonuçlarını ve demo vakasını bağla |

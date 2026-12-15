@@ -27,6 +27,69 @@ function attackStatus(analysis) {
   return attacks.some(a => a.conditionMet) ? 'Eşik aşıldı' : 'Alarm yok';
 }
 
+const number = n => n.toLocaleString('tr-TR', {minimumFractionDigits: 3, maximumFractionDigits: 4});
+const teamName = side => byId(side === 'HOME' ? 'homeName' : 'awayName').textContent;
+
+function rotationEvidence(rows, rally, evidence) {
+  const losses = [];
+  for (let i = rally.sequence - 1; i >= 0; i--) {
+    const row = rows[i];
+    if (row.rally.setNumber !== rally.setNumber) break;
+    const item = row.analysis.assessments.find(({evidence: e}) =>
+      e.rotation === evidence.rotation && e.team === evidence.team);
+    if (!item) continue;
+    if (!item.evidence.sideoutWon) losses.unshift(row.rally.sequence);
+    if (item.evidence.previousCusum === 0) break;
+  }
+  return losses;
+}
+
+function inspectRow({rally, analysis}, scroll = true) {
+  const panel = byId('evidence');
+  panel.replaceChildren();
+  function line(tag, text, css = '') {
+    const el = document.createElement(tag);
+    el.textContent = text;
+    el.className = css;
+    panel.append(el);
+  }
+  line('h2', 'Ralli #' + rally.sequence + ' · Set ' + rally.setNumber + ' · ' +
+    rally.scoreAfter.HOME + '–' + rally.scoreAfter.AWAY);
+  line('small', byId('activeModel').textContent);
+  if (!analysis.assessments.some(a => a.evidence.rotation)) {
+    line('p', 'Rotasyon için veri yetersiz. Servis veya alıcı rotasyonu belirsiz.');
+  }
+  if (attackStatus(analysis) === 'Veri yetersiz') {
+    line('p', 'Hücum için veri yetersiz. Aynı sette ' + state.model.window +
+      ' ralli ve oyuncu başına en az 5 geçerli hücum gerekiyor.');
+  }
+  for (const {conditionMet, evidence: e} of analysis.assessments) {
+    const who = teamName(e.team) + (e.rotation ? ' · P' + e.rotation : ' · Forma ' + e.playerId);
+    line('h3', who + (conditionMet ? ' · Eşik aşıldı' : ' · Alarm yok'), conditionMet ? 'anomaly' : '');
+    if (e.rotation) {
+      const losses = rotationEvidence(state.rows, rally, e);
+      line('p', 'Beklenen side-out %' + number(100 * e.expectedSideoutProbability) +
+        ' · CUSUM ' + number(e.previousCusum) + ' → ' + number(e.cusum) +
+        ' · Alarm sınırı > ' + number(e.threshold));
+      line('p', 'Birikimdeki kayıp rallileri ' + (losses.length ? '#' + losses.join(', #') : 'yok'));
+      if (conditionMet) line('strong', 'Bu rotasyondaki servis karşılama düzenini ve ilk hücuma geçişi inceleyin.');
+    } else {
+      line('p', '#' + e.firstSequence + '–' + rally.sequence + ' · ' + e.attempts +
+        ' hücum · ' + e.kills + ' sayı · ' + e.errors + ' hata · ' + e.blocked +
+        ' blok · Verim ' + number(e.efficiency));
+      line('p', e.expectedEfficiency == null ? 'Verim sınırı ≤ ' + number(e.threshold) :
+        'Beklenen ' + number(e.expectedEfficiency) + ' · Sapma ' + number(e.residual) +
+        ' · Sapma sınırı ≤ ' + number(e.threshold) + ' · Önceki hücum ' + e.referenceAttacks +
+        ' · Sabit kural ' + (e.fixedThresholdMet ? 'işaretledi' : 'işaretlemedi'));
+      if (conditionMet) line('strong', 'Bu aralıktaki manşet, pas ve hücum zincirini birlikte inceleyin.');
+    }
+  }
+  line('p', 'Temaslar · ' + (rally.touches.map(t =>
+    t.team + ' ' + (t.playerId ?? '?') + ' ' + t.skill + ' ' + (t.evaluationCode ?? '?')).join(' → ') || 'Kayıt yok'));
+  byId('detail').textContent = JSON.stringify({model:state.model, rally, analysis}, null, 2);
+  if (scroll) panel.scrollIntoView({block:'nearest'});
+}
+
 function renderRows() {
   const selected = byId('only').checked ? state.rows.filter(row => row.analysis.anomalous) : state.rows;
   byId('rows').replaceChildren(...selected.slice().reverse().map(({rally, analysis}) => {
@@ -35,7 +98,7 @@ function renderRows() {
     const button = document.createElement('button');
     button.type = 'button';
     button.textContent = '#' + rally.sequence;
-    button.onclick = () => {byId('detail').textContent = JSON.stringify({model:state.model, rally, analysis}, null, 2);};
+    button.onclick = () => inspectRow({rally, analysis});
     tr.insertCell().append(button);
     for (const val of [rally.setNumber, `${rally.scoreAfter.HOME}–${rally.scoreAfter.AWAY}`,
       rally.servingTeam ?? 'Bilinmiyor', rally.winnerTeam,
@@ -60,9 +123,14 @@ function update(items) {
       if (!state.alarms) byId('alerts').replaceChildren();
       const {team, rotation, playerId, cusum, efficiency} = alert.evidence;
       const li = document.createElement('li');
-      li.textContent = rotation ? `#${rally.sequence} · ${team} P${rotation} · CUSUM ${cusum.toFixed(2)}`
-        : `#${rally.sequence} · ${playerId} · Hücum verimi ${efficiency.toFixed(2)}`;
+      const link = document.createElement('button');
+      link.type = 'button';
+      link.onclick = () => inspectRow(item);
+      li.append(link);
+      link.textContent = rotation ? `#${rally.sequence} · ${team} P${rotation} · CUSUM ${cusum.toFixed(2)}`
+        : `#${rally.sequence} · ${team} ${playerId} · Hücum verimi ${efficiency.toFixed(2)}`;
       byId('alerts').prepend(li);
+      if (!state.alarms) inspectRow(item, false);
       state.alarms++;
     }
   }
@@ -132,6 +200,7 @@ byId('setup').onsubmit = async (event) => {
     for (const id of ['homeScore','awayScore','rally','alarmCount']) byId(id).textContent = 0;
     byId('set').textContent = 'Set 1';
     byId('alerts').innerHTML = '<li>Henüz alarm yok.</li>';
+    byId('evidence').textContent = 'Kanıtı görmek için alarm veya ralli seçin.';
     byId('detail').textContent = 'Temasları ve hesapları görmek için bir ralli seçin.';
     byId('homeName').textContent = match.teams.HOME.name;
     byId('awayName').textContent = match.teams.AWAY.name;

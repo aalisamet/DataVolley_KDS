@@ -35,3 +35,7 @@ Tarayıcıda http://127.0.0.1:8090 üzerinden DataVolley kaynağını, maçı ve
 POST /matches isteğinde isteğe bağlı model alanı demo (5 ralli), fixed (10 ralli), learned (10 ralli ve fark CUSUM) veya likelihood (10 ralli ve olabilirlik CUSUM) değerini alır. Varsayılan demo korunur. Gerçek maçlarda sabit yöntemler −0,40 kullanır. İki öğrenilmiş seçenekte oyuncunun pencere öncesi hücum geçmişi ve kalibre edilmiş sapma eşiği kullanılır. Minimum beş hücum gerekir.
 
 2019 testinde 2012 ve 2015 eğitime, 2018 kalibrasyona girer. 2020 testinde 2018 eğitime eklenir ve 2019 kalibrasyon olur. Önceki kayıtların tamamı doğrulanmalıdır. Yanıttaki model alanı v1 yöntemini, pencereyi, deneme sınırını ve varsa kalibrasyon tarihini taşır. Java değişmedi.
+
+## OV-10 · Karar desteği
+
+Alarm geçmişindeki düğme veya ralli numarası aynı kanıt alanını açar. Rotasyon kayıp listesi aynı set, takım ve rotasyonda CUSUM son kez sıfırdan başladığından beri kaybedilen gözlemleri gösterir. Hücum bölümü pencereyi, sayımları, verimi ve öğrenilmiş seçenekte beklenen verim ile sapmayı gösterir. Devam eden ihlal yeni alarm sayılmaz. Verisi yetersiz pencereler ayrıca belirtilir. Öneriler antrenörün inceleyeceği rallileri gösterir. Nedensel oyuncu kusuru ve otomatik değişiklik kararı üretilmez.

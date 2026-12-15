@@ -39,3 +39,7 @@ Kontrollü gecikme, tekrar, toparlanma ve set geçişi sınandı. Uzman etiketi 
 ## OV-07 · 2026-12-15
 
 Aynı on rallilik pencerede sabit ve öğrenilmiş seçenekler, kronolojik iki turla eşleşti. [Kanıt](../../OpenVolleyMonitor/README.md)
+
+## OV-10 · 2026-12-15
+
+2019 maçının 193 rallisi Chrome ile tamamlandı. 12 alarm, kanıt, kalibrasyon ve yetersiz veri kontrol edildi. [Kanıt](../../OpenVolleyMonitor/README.md)
