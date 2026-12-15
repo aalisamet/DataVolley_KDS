@@ -13,6 +13,8 @@ SIDE = {'*': 'HOME', 'a': 'AWAY'}
 def read_dvw(path):
     path = Path(path)
     raw = path.read_bytes().decode('latin-1')
+    if raw.count('[3SCOUT]') != 1:
+        raise ValueError(f'{path.name}: expected one [3SCOUT] section')
     rows = raw.split('[3SCOUT]', 1)[1].splitlines()
     rallies, touches = [], []
     set_number, scores = 1, (0, 0)
@@ -28,6 +30,8 @@ def read_dvw(path):
         service = SERVE.match(code)
         point = POINT.fullmatch(code)
         end = END_SET.fullmatch(code)
+        if re.match(r'^[*a]\d{2}A', code) and not attack:
+            raise ValueError(f'{path.name}: unsupported attack evaluation before point {len(rallies)+1}')
         if attack:
             side, player = attack.groups()
             touches.append(dict(team=SIDE[side], playerId=player, skill='ATTACK', evaluationCode=code[5]))
@@ -40,6 +44,8 @@ def read_dvw(path):
             score = (int(home), int(away))
             winner = SIDE[side]
             expected = (scores[0] + (winner == 'HOME'), scores[1] + (winner == 'AWAY'))
+            if max(sets_won.values(), default=0) >= 3:
+                raise ValueError(f'{path.name}: point after completed match')
             if score != expected:
                 raise ValueError(f'{path.name}: invalid score sequence in set {set_number}: {scores} → {score}')
             serving, positions = next(iter(serve_context)) if len(serve_context) == 1 else (None, (None, None))

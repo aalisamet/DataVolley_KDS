@@ -7,3 +7,7 @@ Açık işin kabul ölçütü doğrulandıktan sonra buraya aynı kimlikle ekle.
 ## OV-01 · 2026-12-15
 
 Beş dosya, 20 set, 828 puan ve 826 uygun rotasyon doğrulandı. [Kanıt](../reports/quality.md)
+
+## OV-02 · 2026-12-15
+
+828 puan ve 4088 temas eşlendi. Hücum modeli ve sonuçları birebir korundu. [Kanıt](../reports/mapping.md)

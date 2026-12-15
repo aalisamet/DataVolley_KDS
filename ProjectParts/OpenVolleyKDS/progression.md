@@ -46,3 +46,5 @@ Bu bölüm ilk simülatör kabulünü kaydeder. Analiz ve gerçek DVW pilotları
 5. OV-09 ve OV-11 veri kapsamasına bağlı. OV-14 seçmeli.
 
 - [x] OV-01 · Beş dosya, 20 set, 828 puan ve 826 uygun rotasyon doğrulandı. [Kanıt](reports/quality.md)
+
+- [x] OV-02 · 828 puan ve 4088 temas eşlendi. Hücum modeli ve sonuçları birebir korundu. [Kanıt](reports/mapping.md)
