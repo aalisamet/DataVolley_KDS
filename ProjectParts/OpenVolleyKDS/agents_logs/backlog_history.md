@@ -93,3 +93,9 @@ Python analiz ve izleyici testleri, Java paketleme geçti. [Plan](../../../docs/
 Alarm varsa yük, doğrudan blok kaybı ve rotasyon hataları açıklanır. Sabit kural sessizken öneri üretilmez.
 
 Python analiz ve izleyici testleri, Java paketleme geçti. [Plan](../../../docs/V2-PLAN.md)
+
+## v2.08 · 2026-12-15
+
+Alarm çizelgesi, filtreler, kaynak ralliler ve P1–P6 karşılaştırması eklendi. Chrome 66. ralli ve kaynak değişimini sınadı.
+
+Python analiz ve izleyici testleri, Java paketleme ve acceptance.sh ile tam HTTP ve Chrome kabulü geçti. [Plan](../../../docs/V2-PLAN.md)

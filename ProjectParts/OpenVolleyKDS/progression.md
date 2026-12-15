@@ -86,3 +86,5 @@ Bu bölüm ilk simülatör kabulünü kaydeder. Analiz ve gerçek DVW pilotları
 - [x] v2.06 · Aynı takım, set ve ortak rallideki alarmlar bağlandı. 193 rallide 12 benzersiz alarm, sıra ve gelecek bilgisi sınandı.
 
 - [x] v2.07 · Alarm varsa yük, doğrudan blok kaybı ve rotasyon hataları açıklanır. Sabit kural sessizken öneri üretilmez.
+
+- [x] v2.08 · Alarm çizelgesi, filtreler, kaynak ralliler ve P1–P6 karşılaştırması eklendi. Chrome 66. ralli ve kaynak değişimini sınadı.

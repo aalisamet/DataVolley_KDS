@@ -15,6 +15,14 @@ const ready = setInterval(() => {
     const rotation = links.find(b => b.textContent.includes('CUSUM'));
     if (links.length !== 12 || !attack || !rotation || state.rows.length !== 193 ||
         !byId('activeModel').textContent.includes('2018-04-21')) throw Error('Model');
+    byId('teamFilter').value = 'HOME';
+    timeline();
+    byId('playerFilter').value = 'HOME 02';
+    timeline();
+    const sample = [...byId('timeline').querySelectorAll('button')].find(b => b.textContent.startsWith('#66 '));
+    sample.click();
+    if (!byId('evidence').textContent.includes('51,43') || !byId('evidence').textContent.includes('5/7')
+        || byId('evidence').querySelectorAll('.rotations > div').length < 6) throw Error('V2');
     attack.click();
     if (!byId('evidence').textContent.includes('Sapma sınırı') ||
         JSON.parse(byId('detail').textContent).model.id !== 'learned') throw Error('Hücum');
@@ -35,7 +43,7 @@ const ready = setInterval(() => {
       clearInterval(simulated);
       const hit = state.rows[5].analysis.alerts.find(a => a.evidence.rotation === 4);
       if (!hit || hit.evidence.cusum !== 3 || state.model.id !== 'demo' ||
-          state.rows.length !== 181 || byId('court').hidden) throw Error('P4');
+          byId('playerFilter').value || byId('teamFilter').value || state.rows.length !== 181 || byId('court').hidden) throw Error('P4');
       document.title = 'PASS';
     }, 150);
   }, 150);
