@@ -21,3 +21,9 @@ Bu dizin bitirme projesinin final geliştirme kopyasıdır. Uygulamaya başlamad
 OV-01–OV-14 kimliklerini ve kabul koşullarını iş planından kullan. İlk sıra OV-01, OV-02 ve OV-04. İş kimliğini devir ve test kanıtlarına ekle. Aynı kayda tek yazar ata. Açık işi backlog, doğrulanmış tamamlanmayı backlog_history, önemli kararı changes, tekrarlanmaması gereken denemeyi errors içinde tut. Çalıştırma ve test komutları [README](README.md) dosyasında.
 
 Gerçek ortam değerlerini kopyalama veya paylaşma. Depoda yalnız güvenli .env.example örneğini kullan.
+
+## Feo’nun aşamalı teslim kuralı
+
+Her bağımsız işte neyin neden değiştiğini, nasıl uygulandığını, test sonucunu ve sınırını Türkçe açıkla. İlgili testleri çalıştır. Kök dizinde git status ile kapsamı kontrol et, ilgisiz veya gizli dosya varsa ayır. Temiz kapsamda sırasıyla `git add .`, `git diff --cached --check`, `git commit -m "English description"` ve `git push -u origin main` çalıştır. Başarılı gönderimi doğrula ve commit kimliğini paylaş. Ham maçları sürüm kontrolüne ekleme.
+
+[Deney protokolü](ProjectParts/OpenVolleyKDS/reports/protocol.md) ve [kabul yönergesi](ProjectParts/OpenVolleyKDS/reports/validation.md) geçerlidir. NORMAL rastgele maçtır. Alarm adedini tek başına yanlış pozitif veya başarı oranı diye sunma.

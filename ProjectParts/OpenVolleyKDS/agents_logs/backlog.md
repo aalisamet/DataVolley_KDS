@@ -12,7 +12,7 @@ Ayrıntılı kapsam ve kabul koşulları [final ekip isterlerinde](../docs/bitir
 |---|---|---|---|---|
 | OV-03 | P0 | DVW yeniden oynatma | Ekran sentetik REST akışıyla çalışıyor | Yerel DVW bağlantı ve tüketim akışını belirle |
 | OV-07 | P0 | Öğrenilmiş hücum alarmı entegrasyonu | Model CLI’da çalışıyor | DVW akışında kanıt ve pencereyi ekrana taşı |
-| OV-08 | P0 | Uzman ve sentetik doğrulama | Sentetik kabul var, uzman etiketi yok | DVW olayları için değerlendirme ölçütünü hazırla |
+| OV-08 | P0 | Uzman ve sentetik doğrulama | [Kör değerlendirme yönergesi](../reports/validation.md) ve beş demo kontrolü hazır | OV-07 sonrası öğrenilmiş modelleri doğrula, uzman etiketi edin |
 | OV-09 | P1 | Manşet bağlamı | 715 rallide manşet var | Sonuç sızıntısını ve uygun alt kümeyi kontrol et |
 | OV-10 | P0 | İzleme ve gerekçeli KDS | Simülatör alarm ekranı var | Gerçek olay, model seçimi ve alarm açıklamasını bağla |
 | OV-11 | P1 | DVW bölge görünümü | Sentetik hücum çıkış grafiği var | İki maçta bulunan kodların anlamını doğrula |
