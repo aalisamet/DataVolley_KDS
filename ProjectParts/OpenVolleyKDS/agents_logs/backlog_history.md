@@ -63,3 +63,9 @@ Dört sayfalık teknik rapor, dokuz bölümlü sunum ve iki demo teslim edildi. 
 ## v2.02 · 2026-12-15
 
 [199 DVW dosyasının incelemesi](../reports/v2-dvw-research.md) tamamlandı. 189 yapısal adayın 7’sinde geçiş uyarısı var. Kullanım izni ve profil kontrolü açık.
+
+## v2.03 · 2026-12-15
+
+Beş dosyada 828 ralli, 826 rotasyon, 1.141 hücum ve doğrudan pas bağları doğrulandı.
+
+Python analiz ve izleyici testleri, Java paketleme ve iki pilotun tekrarı geçti. [Plan](../../../docs/V2-PLAN.md)
