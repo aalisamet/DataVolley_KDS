@@ -1,4 +1,16 @@
-# Final iş planı
+# OpenVolley geliştirme planı
+
+**Aktif kapsam** [V2 adımları ve kabul koşulları](docs/V2-PLAN.md) · [İş listesi](ProjectParts/OpenVolleyKDS/agents_logs/backlog.md)
+
+| Aşama | Teslim | Sürümler |
+|---|---|---|
+| Veri | Kaynak ve temas doğrulama | v2.01–03 |
+| Çekirdek | Yük, rotasyon, ilişkilendirme ve KDS | v2.04–08 |
+| Koşullu analiz | Pas, manşet, servis ve blok | v2.09–12 |
+| Kabul | Deneyler, ML kararı ve demo | v2.13–15 |
+
+## V1 geçmişi
+
 
 [Ana ekip isterleri ve kabul ölçütleri](ProjectParts/OpenVolleyKDS/docs/bitirme-projesi/final-ekip-isterleri.md) OV-01–OV-14 görevlerinin tek ayrıntılı kaynağıdır. [Açık iş listesi](ProjectParts/OpenVolleyKDS/agents_logs/backlog.md) güncel durum ve sonraki adımı, [ilerleme kaydı](ProjectParts/OpenVolleyKDS/progression.md) doğrulanan aşamaları gösterir.
 

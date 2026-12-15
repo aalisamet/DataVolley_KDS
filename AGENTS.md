@@ -27,3 +27,7 @@ Gerçek ortam değerlerini kopyalama veya paylaşma. Depoda yalnız güvenli .en
 Her bağımsız işte neyin neden değiştiğini, nasıl uygulandığını, test sonucunu ve sınırını Türkçe açıkla. İlgili testleri çalıştır. Kök dizinde git status ile kapsamı kontrol et, ilgisiz veya gizli dosya varsa ayır. Temiz kapsamda sırasıyla `git add .`, `git diff --cached --check`, `git commit -m "English description"` ve `git push -u origin main` çalıştır. Başarılı gönderimi doğrula ve commit kimliğini paylaş. Ham maçları sürüm kontrolüne ekleme.
 
 [Deney protokolü](ProjectParts/OpenVolleyKDS/reports/protocol.md) ve [kabul yönergesi](ProjectParts/OpenVolleyKDS/reports/validation.md) geçerlidir. NORMAL rastgele maçtır. Alarm adedini tek başına yanlış pozitif veya başarı oranı diye sunma.
+
+## V2 çalışma düzeni
+
+Aktif işlerde [V2 planını](docs/V2-PLAN.md) ve asıl açık iş listesini kullan. Commit mesajları İngilizce ve küçük v ile iki basamaklı sürüm önekli olmalı. Örnek `v2.03 Verify rally contact coverage`. Planlanan özelliği çalışıyor gibi anlatma. Her yeni ölçüm için payda, eksik kayıt, zaman aralığı, kaynak ralliler ve test kanıtını yaz. Kişisel bilgileri ve ham DVW dosyalarını commit etme.

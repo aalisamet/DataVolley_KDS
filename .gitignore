@@ -6,3 +6,5 @@
 *.py[cod]
 **/.idea/
 **/.venv/
+
+*.[dD][vV][wW]

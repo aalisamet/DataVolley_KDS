@@ -49,3 +49,7 @@ Bu bölüm simülatör sözleşmesinin üstüne eklenecek ürün davranışını
 - OV-10. İzleme ekranı kaynak, model, ralli, skor ve gerekçeli takım/oyuncu alarmı gösterir. KDS çıktısı kanıtla desteklenen inceleme önerisidir.
 - OV-09 ve OV-11. Manşet bağlamı ve gerçek bölge görünümü DVW kapsamasına bağlıdır. Pasör hareketi ve birinci tempo imkânı aktif kapsam dışıdır.
 - OV-12 ve OV-13. Bir gerçek ve bir sentetik maçın uçtan uca kabulü, yeniden üretilebilir deney ve final raporu/sunumu teslim edilir.
+
+## V2 gereksinimleri
+
+[İş bazında girdiler, kapsam ve kabul testleri](../../docs/V2-PLAN.md) V2 için geçerlidir. P0 yük, rotasyon, alarm ilişkisi ve kanıtlı inceleme önerisini kapsar. P1 yalnız desteklenen maçlarda pas, manşet, servis ve blok bağlamını ekler. P2 yeterli bağımsız veri koşuluna bağlıdır. V1 dedektörleri ve beş maçın regresyonu korunur.

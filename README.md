@@ -1,6 +1,30 @@
-# OpenVolleyFinal
+# OpenVolley KDS
 
-[İş planı](PROJECT_PLAN.md) · [Ekip rehberi](AGENTS.md) · [İzleyici](ProjectParts/OpenVolleyMonitor/README.md) · [Raporlar](Reports/README.md)
+Voleybolda rotasyon kayıplarını ve oyuncunun hücum verimindeki düşüşü izler. Her alarmdan kaynak rallilere dönebilirsiniz.
+
+**Çalışan sürüm** V1 · **Geliştirme** V2 planlama ve veri araştırması
+
+[Adım adım V2 planı](docs/V2-PLAN.md) · [İş listesi](ProjectParts/OpenVolleyKDS/agents_logs/backlog.md) · [V1 sunumu ve rapor](Reports/README.md) · [Ekip rehberi](AGENTS.md)
+
+```mermaid
+flowchart LR
+  A[Gerçek DVW dosyası] --> C[Python izleyicisi]
+  B[Java simülasyonu] -->|REST| C
+  C --> D[Rotasyon CUSUM]
+  C --> E[Oyuncu hücum penceresi]
+  D --> F[Alarm ve kaynak ralli]
+  E --> F
+  F -. V2 hedefi .-> G[Yük ve taktik bağlam]
+```
+
+| Ne yapmak istiyorsun? | Nereden başlamalı? | Beklenen sonuç |
+|---|---|---|
+| Gerçek maç izle | Aşağıdaki Python komutları | 2019 maçında 193 ralli |
+| Yöntemleri karşılaştır | [66. ralli demosu](Reports/Demo.md) | Sabit ve öğrenilmiş kuralın farkı |
+| Kontrollü kayıp üret | İkinci terminalde Java | P4 altıncı rallide alarm |
+| Tüm sistemi doğrula | Kabul betiği | Birim, HTTP ve tarayıcı testleri |
+
+> **V2 hedefi** 66. rallide oyuncunun hücum payı önceki 10 rallide 1/5 iken son 10 rallide 5/7 oldu. V2 bu değişimi alarmın yanında gösterecek. Beş denemeden neden veya yorgunluk çıkarılamaz.
 
 ## Gerçek maç ve öğrenilmiş analiz
 

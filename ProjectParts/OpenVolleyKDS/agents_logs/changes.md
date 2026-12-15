@@ -23,3 +23,7 @@ Feo mevcut Python sunucusunda beş izinli DVW dosyasını listelemeyi ve seçile
 ## 2026-12-15 · OV-07 / OV-11
 
 Feo yalnız Python izleyicisinde isteğe bağlı model seçimi ve kanıt alanlarını onayladı. [Model seçimi](../../OpenVolleyMonitor/README.md) önceki istemciler için demo varsayılanını korur. Java API değişmedi.
+
+## v2.01 · 2026-12-15
+
+Feo DataVolley sınırıyla dört P0, dört koşullu P1 ve veri yeterliliğine bağlı P2 kapsamını onayladı. [Sürüm planı](../../../docs/V2-PLAN.md) İngilizce commitlerde v2.01, v2.02 biçimini kullanır. Yeni servis veya proje taşıma kararı alınmadı.

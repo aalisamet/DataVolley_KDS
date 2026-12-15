@@ -55,3 +55,7 @@ Java paketleme, Python testleri, deney tekrarları ve Chrome içinde iki kaynak 
 ## OV-13 · 2026-12-15
 
 Dört sayfalık teknik rapor, dokuz bölümlü sunum ve iki demo teslim edildi. 66. ralli iki yöntemle doğrulandı. [Kanıt](../../../Reports/README.md)
+
+## v2.01 · 2026-12-15
+
+[15 adımlı plan](../../../docs/V2-PLAN.md), kabul örnekleri, görsel README ve ekip kuralları hazır.
