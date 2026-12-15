@@ -2,7 +2,7 @@
 
 Voleybolda rotasyon kayıplarını ve oyuncunun hücum verimindeki düşüşü izler. Her alarmdan kaynak rallilere dönebilirsiniz.
 
-**Çalışan sürüm** V1 · **Geliştirme** V2 planlama ve veri araştırması
+**Çalışan sürüm** V1 · **Geliştirme** v2.02 veri araştırması tamamlandı
 
 [Adım adım V2 planı](docs/V2-PLAN.md) · [İş listesi](ProjectParts/OpenVolleyKDS/agents_logs/backlog.md) · [V1 sunumu ve rapor](Reports/README.md) · [Ekip rehberi](AGENTS.md)
 
@@ -25,6 +25,16 @@ flowchart LR
 | Tüm sistemi doğrula | Kabul betiği | Birim, HTTP ve tarayıcı testleri |
 
 > **V2 hedefi** 66. rallide oyuncunun hücum payı önceki 10 rallide 1/5 iken son 10 rallide 5/7 oldu. V2 bu değişimi alarmın yanında gösterecek. Beş denemeden neden veya yorgunluk çıkarılamaz.
+
+## V2 veri araştırması
+
+[199 kayıtlık envanter](ProjectParts/OpenVolleyKDS/reports/v2-candidates.json) · [Kaynaklar ve kalite raporu](ProjectParts/OpenVolleyKDS/reports/v2-dvw-research.md)
+
+| Yapısal kontrolden geçen | Pasla eşleşen hücum | İnceleme bekleyen |
+|---|---|---|
+| 189 maç ve 29.790 ralli | 44.483 / 46.736 (%95,18) | 7 maçta rotasyon uyarısı ve arşiv izinleri |
+
+Bu adaylar yalnız araştırmada incelendi. İzleyicide beş izinli kayıt açık.
 
 ## Gerçek maç ve öğrenilmiş analiz
 

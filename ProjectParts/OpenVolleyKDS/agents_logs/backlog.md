@@ -4,8 +4,7 @@
 
 | Sürüm | Öncelik | İş | Durum |
 |---|---|---|---|
-| v2.02 | P0 | Veri, ayrıntılı DVW araştırması | Araştırılıyor |
-| v2.03 | P0 | Veri, kalite kontrolü ve temas eşlemesi | Planlandı |
+| v2.03 | P0 | Veri, kalite kontrolü ve temas eşlemesi | Sırada, önce V1 pilotu |
 | v2.04 | P0 | Analiz, hücum payı | Planlandı |
 | v2.05 | P0 | Analiz, oyuncu ve rotasyon | Planlandı |
 | v2.06 | P0 | Analiz, alarmları bulgularla ilişkilendirme | Planlandı |

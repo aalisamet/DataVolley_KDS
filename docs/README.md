@@ -6,3 +6,5 @@
 - [Proje notları ve kararlar](../notes.md)
 
 - [V2 teslim sırası ve kabul matrisi](V2-PLAN.md)
+
+- [V2 DVW kaynakları ve doğrulama](../ProjectParts/OpenVolleyKDS/reports/v2-dvw-research.md)

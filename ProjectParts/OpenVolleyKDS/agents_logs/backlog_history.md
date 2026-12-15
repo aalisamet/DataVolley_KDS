@@ -59,3 +59,7 @@ Dört sayfalık teknik rapor, dokuz bölümlü sunum ve iki demo teslim edildi. 
 ## v2.01 · 2026-12-15
 
 [15 adımlı plan](../../../docs/V2-PLAN.md), kabul örnekleri, görsel README ve ekip kuralları hazır.
+
+## v2.02 · 2026-12-15
+
+[199 DVW dosyasının incelemesi](../reports/v2-dvw-research.md) tamamlandı. 189 yapısal adayın 7’sinde geçiş uyarısı var. Kullanım izni ve profil kontrolü açık.

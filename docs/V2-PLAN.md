@@ -148,3 +148,7 @@ V1 kabul komutunu, V2 karşılaştırmalarını ve tarayıcı kontrollerini tek 
 ## Ekip işleyişi
 
 Her teslim için çalışma alanı, bağımlılıklar, örnek girdi, beklenen hesap, test komutu ve gerçekleşen sonucu aynı iş kimliğiyle bağla. Değişen davranışı Türkçe açıkla. İngilizce commit başlığı örneği `v2.04 Calculate player attack share over matched rally windows`. Doküman ve araştırma commitleri de bu sıraya girer. Aynı teslimde ek düzeltme gerekiyorsa aynı sürüm kimliğini koru. Git etiketi ve Java paket sürümü bu kuralla otomatik değişmez.
+
+## Gerçekleşen teslimler
+
+v2.01 kapsamı ve [v2.02 veri araştırması](../ProjectParts/OpenVolleyKDS/reports/v2-dvw-research.md) tamamlandı. Sıradaki v2.03 için izinli V1 pilotu temel alınacak.

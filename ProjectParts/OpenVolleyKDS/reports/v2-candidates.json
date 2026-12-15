@@ -1,0 +1,6578 @@
+[
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-08-30%20109691%20PITT-CINCI%28VM%29.dvw",
+    "audit": {
+      "date": "2019-08-30",
+      "sha256": "d45bd46aa9ec5b52ebcab08aed9f3a3e47dbc588707c74ae40fc45760333b28b",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 122,
+        "rotation": 122,
+        "setAttack": 158,
+        "receptionSetAttack": 91,
+        "blocked": 6,
+        "blockedPair": 6,
+        "serveZone": 122,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 238,
+        "rotationWarnings": 0,
+        "SERVE": 122,
+        "RECEPTION": 109,
+        "SET": 164,
+        "ATTACK": 168,
+        "DIG": 95,
+        "BLOCK": 73,
+        "FREEBALL": 6
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-08-30%20118402%20IUPUI-USD%28VM%29.dvw",
+    "audit": {
+      "date": "2019-08-30",
+      "sha256": "5a9d93510dc6cb29955ebe6c64c579edf8b5e1c3837f07b5e89f1ea59c882530",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "excluded": "invalid completed set 3"
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-08-31%20106857%20UL-TAMU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-08-31",
+      "sha256": "570bacc0ee4e714284068172987ae14d593b40a0280f310371de0c75ab788400",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 203,
+        "rotation": 203,
+        "setAttack": 242,
+        "receptionSetAttack": 138,
+        "blocked": 10,
+        "blockedPair": 10,
+        "serveZone": 203,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 396,
+        "rotationWarnings": 0,
+        "SERVE": 203,
+        "RECEPTION": 166,
+        "SET": 253,
+        "ATTACK": 258,
+        "BLOCK": 68,
+        "DIG": 149,
+        "FREEBALL": 15
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-08-31%20109692%20PITT-USC%28VM%29.dvw",
+    "audit": {
+      "date": "2019-08-31",
+      "sha256": "ee2280fc9f3691c10dfbe3a25d0c3c58ba9f76d2ec4eb5c3435b6109529051aa",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 132,
+        "rotation": 132,
+        "setAttack": 173,
+        "receptionSetAttack": 110,
+        "blocked": 17,
+        "blockedPair": 17,
+        "serveZone": 132,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 258,
+        "rotationWarnings": 0,
+        "SERVE": 132,
+        "RECEPTION": 117,
+        "SET": 175,
+        "ATTACK": 180,
+        "BLOCK": 65,
+        "DIG": 101,
+        "FREEBALL": 7
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-08-31%20117367%20IUPUI-MURR%28VM%29.dvw",
+    "audit": {
+      "date": "2019-08-31",
+      "sha256": "740464091a07d2f50e196f7eca30fb3823d393b15cff03885a62d482f8589efa",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 222,
+        "rotation": 222,
+        "setAttack": 326,
+        "receptionSetAttack": 169,
+        "blocked": 12,
+        "blockedPair": 12,
+        "serveZone": 222,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 434,
+        "rotationWarnings": 0,
+        "SERVE": 222,
+        "RECEPTION": 192,
+        "SET": 328,
+        "ATTACK": 334,
+        "BLOCK": 79,
+        "DIG": 218,
+        "FREEBALL": 28
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-01%20104145%20TEXAS-USC%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-01",
+      "sha256": "5f9bb7b8e6ee482d09aceae65d0d1342f0d48212bd677e8aa89da1a5b6d87eeb",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 179,
+        "rotation": 179,
+        "setAttack": 221,
+        "receptionSetAttack": 122,
+        "blocked": 14,
+        "blockedPair": 14,
+        "serveZone": 179,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 350,
+        "rotationWarnings": 0,
+        "SERVE": 179,
+        "RECEPTION": 153,
+        "SET": 231,
+        "ATTACK": 232,
+        "BLOCK": 78,
+        "DIG": 133,
+        "FREEBALL": 22
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-01%20106859%20UL-UD%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-01",
+      "sha256": "47b735652d66a875702df7d221f0e3327eb4a0df12ee6ba41355210e80ad8e6d",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 125,
+        "rotation": 125,
+        "setAttack": 178,
+        "receptionSetAttack": 93,
+        "blocked": 8,
+        "blockedPair": 8,
+        "serveZone": 125,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 244,
+        "rotationWarnings": 0,
+        "SERVE": 125,
+        "RECEPTION": 115,
+        "SET": 181,
+        "ATTACK": 190,
+        "BLOCK": 58,
+        "DIG": 117,
+        "FREEBALL": 17
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-01%20108282%20UNL-UCLA%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-01",
+      "sha256": "afd7e0e3842d82c06593f66bbb901e7c009a0a0db0bd6b980104b9a6f203b2ae",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 122,
+        "rotation": 122,
+        "setAttack": 197,
+        "receptionSetAttack": 93,
+        "blocked": 11,
+        "blockedPair": 11,
+        "serveZone": 122,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 238,
+        "rotationWarnings": 0,
+        "SERVE": 122,
+        "RECEPTION": 111,
+        "SET": 206,
+        "ATTACK": 205,
+        "BLOCK": 80,
+        "DIG": 137,
+        "FREEBALL": 16
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-05%20104147%20TEXAS-UMN%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-05",
+      "sha256": "f546386c7f8250a63bf5aac253d635011bf705b260dc2e25dd74a04c351f4d1f",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 171,
+        "rotation": 171,
+        "setAttack": 251,
+        "receptionSetAttack": 127,
+        "blocked": 14,
+        "blockedPair": 14,
+        "serveZone": 171,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 336,
+        "rotationWarnings": 0,
+        "SERVE": 171,
+        "RECEPTION": 145,
+        "SET": 257,
+        "ATTACK": 262,
+        "DIG": 164,
+        "BLOCK": 93,
+        "FREEBALL": 27
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-06%20106862%20UL-TTU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-06",
+      "sha256": "ba9d74e458951fe070bb22b68fb8f264012bb19ca340a13f8620518495d9411c",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 121,
+        "rotation": 121,
+        "setAttack": 178,
+        "receptionSetAttack": 85,
+        "blocked": 16,
+        "blockedPair": 16,
+        "serveZone": 121,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 236,
+        "rotationWarnings": 0,
+        "SERVE": 121,
+        "RECEPTION": 106,
+        "SET": 183,
+        "ATTACK": 191,
+        "BLOCK": 65,
+        "DIG": 123,
+        "FREEBALL": 17
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-06%20106883%20UL-WKU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-06",
+      "sha256": "2acd7d2e3b90d4cd22ffed4de3e5040edc3074061feb5ec582e025c8c1d58d7e",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 177,
+        "rotation": 177,
+        "setAttack": 256,
+        "receptionSetAttack": 131,
+        "blocked": 21,
+        "blockedPair": 21,
+        "serveZone": 177,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 346,
+        "rotationWarnings": 0,
+        "SERVE": 177,
+        "RECEPTION": 151,
+        "SET": 267,
+        "ATTACK": 276,
+        "DIG": 173,
+        "BLOCK": 85,
+        "FREEBALL": 23
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-06%20110424%20UNL-UA%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-06",
+      "sha256": "7d184696d8bae65acea2d4369b454753c6c7e1fab21e425d164024d67e81a2c2",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 165,
+        "rotation": 165,
+        "setAttack": 275,
+        "receptionSetAttack": 133,
+        "blocked": 15,
+        "blockedPair": 15,
+        "serveZone": 165,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 322,
+        "rotationWarnings": 0,
+        "SERVE": 165,
+        "RECEPTION": 150,
+        "SET": 287,
+        "ATTACK": 286,
+        "BLOCK": 89,
+        "DIG": 189,
+        "FREEBALL": 20
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-07%20106887%20UL-ASU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-07",
+      "sha256": "9fa91e08f091abc71e47c995d33a9fded17ced78546c5328bf42302fc5df3a6a",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 171,
+        "rotation": 171,
+        "setAttack": 264,
+        "receptionSetAttack": 133,
+        "blocked": 21,
+        "blockedPair": 21,
+        "serveZone": 171,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 334,
+        "rotationWarnings": 0,
+        "SERVE": 171,
+        "RECEPTION": 157,
+        "SET": 279,
+        "ATTACK": 280,
+        "DIG": 166,
+        "BLOCK": 117,
+        "FREEBALL": 23
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-07%20107789%20EKU-NCA_T%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-07",
+      "sha256": "d4f2cb705a629086d7a478957996793ba3e3bd1fb1dcd792c51c9a56c522bbe1",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 132,
+        "rotation": 132,
+        "setAttack": 194,
+        "receptionSetAttack": 103,
+        "blocked": 13,
+        "blockedPair": 13,
+        "serveZone": 132,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 258,
+        "rotationWarnings": 0,
+        "SERVE": 132,
+        "RECEPTION": 121,
+        "SET": 208,
+        "ATTACK": 212,
+        "BLOCK": 75,
+        "DIG": 132,
+        "FREEBALL": 28
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-07%20109693%20PITT-UWGB%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-07",
+      "sha256": "e238331395e18f84a21a4fea45f499a7c295f4f2ef27bb34baedff24329feb75",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 125,
+        "rotation": 125,
+        "setAttack": 207,
+        "receptionSetAttack": 102,
+        "blocked": 14,
+        "blockedPair": 14,
+        "serveZone": 125,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 244,
+        "rotationWarnings": 0,
+        "SERVE": 125,
+        "RECEPTION": 117,
+        "SET": 216,
+        "ATTACK": 218,
+        "DIG": 137,
+        "BLOCK": 79,
+        "FREEBALL": 17
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-07%20109719%20PITT-OSU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-07",
+      "sha256": "9bfac2be868c7a6416aa6713b922c7d4c39ea11f60b81527fba0cca567fadc48",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 134,
+        "rotation": 134,
+        "setAttack": 207,
+        "receptionSetAttack": 111,
+        "blocked": 17,
+        "blockedPair": 17,
+        "serveZone": 134,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 262,
+        "rotationWarnings": 0,
+        "SERVE": 134,
+        "RECEPTION": 124,
+        "SET": 212,
+        "ATTACK": 216,
+        "DIG": 139,
+        "BLOCK": 91,
+        "FREEBALL": 8
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-07%20113907%20EKU-DART%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-07",
+      "sha256": "e8ce35337287904856008d54f53ac9677e3e009dc70636e45e27265e9db7c9ff",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 144,
+        "rotation": 144,
+        "setAttack": 228,
+        "receptionSetAttack": 113,
+        "blocked": 15,
+        "blockedPair": 15,
+        "serveZone": 144,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 282,
+        "rotationWarnings": 0,
+        "SERVE": 144,
+        "RECEPTION": 132,
+        "SET": 234,
+        "ATTACK": 242,
+        "BLOCK": 85,
+        "DIG": 149,
+        "FREEBALL": 17
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-07%20120692%20WISC-BAY%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-07",
+      "sha256": "63642880bfed66c1092a9bbf23363c750eb4739aa1a0d7c186d14c0c483bfecb",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 187,
+        "rotation": 187,
+        "setAttack": 286,
+        "receptionSetAttack": 149,
+        "blocked": 25,
+        "blockedPair": 25,
+        "serveZone": 187,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 366,
+        "rotationWarnings": 0,
+        "SERVE": 187,
+        "RECEPTION": 175,
+        "SET": 298,
+        "ATTACK": 292,
+        "DIG": 173,
+        "FREEBALL": 22,
+        "BLOCK": 143
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-08%20109694%20PITT-DUQ%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-08",
+      "sha256": "e46749babec0c76d34c57c7e8d385014874adbef3d1cdd7d32d40f630a278166",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 117,
+        "rotation": 117,
+        "setAttack": 179,
+        "receptionSetAttack": 95,
+        "blocked": 18,
+        "blockedPair": 18,
+        "serveZone": 117,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 228,
+        "rotationWarnings": 0,
+        "SERVE": 117,
+        "RECEPTION": 109,
+        "SET": 187,
+        "ATTACK": 186,
+        "BLOCK": 89,
+        "DIG": 123,
+        "FREEBALL": 11
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-12%20109695%20PITT-ORE%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-12",
+      "sha256": "99f5d40d02ef53798cd007eb4dd85285ef925844aa82568cfaa09401b0bbe704",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 190,
+        "rotation": 190,
+        "setAttack": 271,
+        "receptionSetAttack": 149,
+        "blocked": 21,
+        "blockedPair": 21,
+        "serveZone": 190,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 372,
+        "rotationWarnings": 0,
+        "SERVE": 190,
+        "RECEPTION": 174,
+        "SET": 291,
+        "ATTACK": 283,
+        "BLOCK": 96,
+        "DIG": 168,
+        "FREEBALL": 23
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-13%20106889%20UL-PURD%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-13",
+      "sha256": "97fde6115b03eb93b1b2e8f2b8cf02a7b67e4dea831116e97abce8ae057293d6",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 180,
+        "rotation": 180,
+        "setAttack": 309,
+        "receptionSetAttack": 155,
+        "blocked": 25,
+        "blockedPair": 25,
+        "serveZone": 180,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 352,
+        "rotationWarnings": 0,
+        "SERVE": 180,
+        "RECEPTION": 169,
+        "SET": 327,
+        "ATTACK": 323,
+        "BLOCK": 131,
+        "DIG": 213,
+        "FREEBALL": 13
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-13%20108182%20EKU-SHU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-13",
+      "sha256": "ddfe77520039068128c3a3ba6de1aeac0cfed6b032405407ff1782e8f1a7d6ef",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 146,
+        "rotation": 146,
+        "setAttack": 249,
+        "receptionSetAttack": 116,
+        "blocked": 11,
+        "blockedPair": 11,
+        "serveZone": 146,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 286,
+        "rotationWarnings": 0,
+        "SERVE": 146,
+        "RECEPTION": 132,
+        "ATTACK": 264,
+        "SET": 265,
+        "BLOCK": 83,
+        "DIG": 170,
+        "FREEBALL": 18
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-13%20108456%20WISC-USC%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-13",
+      "sha256": "1471defd4b1d166e2960d79dc2bd89a10cfe43e8f45921893d73bcd33773e4eb",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 128,
+        "rotation": 128,
+        "setAttack": 165,
+        "receptionSetAttack": 89,
+        "blocked": 14,
+        "blockedPair": 14,
+        "serveZone": 128,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 250,
+        "rotationWarnings": 0,
+        "SERVE": 128,
+        "RECEPTION": 114,
+        "SET": 177,
+        "ATTACK": 172,
+        "BLOCK": 70,
+        "DIG": 96,
+        "FREEBALL": 21
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-13%20120134%20PITT-CPOLY%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-13",
+      "sha256": "c253c7d4dedb69408fec329d3fb6d4952d4533a60b0c620ec6d8521ca295c299",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 198,
+        "rotation": 198,
+        "setAttack": 299,
+        "receptionSetAttack": 147,
+        "blocked": 19,
+        "blockedPair": 19,
+        "serveZone": 198,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 388,
+        "rotationWarnings": 0,
+        "SERVE": 198,
+        "RECEPTION": 178,
+        "ATTACK": 313,
+        "SET": 317,
+        "BLOCK": 127,
+        "DIG": 205,
+        "FREEBALL": 31
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-13%20121081%20BAY-UH%28VM%29%20%2813%29.dvw",
+    "audit": {
+      "date": "2019-09-13",
+      "sha256": "7bceb59deb86354cccedf358a0f6f88ff942ddcd567001b88c2c61626b0d7f5b",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 180,
+        "rotation": 180,
+        "setAttack": 259,
+        "receptionSetAttack": 129,
+        "blocked": 17,
+        "blockedPair": 17,
+        "serveZone": 180,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 352,
+        "rotationWarnings": 0,
+        "SERVE": 180,
+        "RECEPTION": 152,
+        "ATTACK": 270,
+        "SET": 270,
+        "DIG": 153,
+        "BLOCK": 85,
+        "FREEBALL": 27
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-13%20122154%20UNL-HPU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-13",
+      "sha256": "ef1006dd779217ac932e0e43671dd9b0964e7b248289e155f6dcefadfaa3c4f9",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 121,
+        "rotation": 121,
+        "setAttack": 165,
+        "receptionSetAttack": 84,
+        "blocked": 9,
+        "blockedPair": 9,
+        "serveZone": 121,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 236,
+        "rotationWarnings": 0,
+        "SERVE": 121,
+        "RECEPTION": 102,
+        "SET": 173,
+        "ATTACK": 176,
+        "DIG": 109,
+        "FREEBALL": 15,
+        "BLOCK": 62
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-13%20122188%20FAMU-SJ%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-13",
+      "sha256": "a84bb06ceaf8f15031eea4b006911565ff063927f99e59b10fbfb0ebe403d882",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 122,
+        "rotation": 122,
+        "setAttack": 197,
+        "receptionSetAttack": 88,
+        "blocked": 13,
+        "blockedPair": 13,
+        "serveZone": 122,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 238,
+        "rotationWarnings": 0,
+        "SERVE": 122,
+        "RECEPTION": 113,
+        "SET": 200,
+        "ATTACK": 200,
+        "DIG": 141,
+        "BLOCK": 79,
+        "FREEBALL": 18
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-14%20106474%20STAN-UMN%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-14",
+      "sha256": "f187ca49a332d74d2d84e312c000e29476c5bcd3e93738158184f13b910c5edc",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 197,
+        "rotation": 197,
+        "setAttack": 341,
+        "receptionSetAttack": 165,
+        "blocked": 26,
+        "blockedPair": 26,
+        "serveZone": 197,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 386,
+        "rotationWarnings": 0,
+        "SERVE": 197,
+        "RECEPTION": 189,
+        "SET": 357,
+        "ATTACK": 360,
+        "BLOCK": 135,
+        "DIG": 224,
+        "FREEBALL": 24
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-14%20108302%20UNL-UD%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-14",
+      "sha256": "6e0abe5378531388d088008eda38ff591acf2feb54a0b39121e54edc6da42002",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 127,
+        "rotation": 127,
+        "setAttack": 172,
+        "receptionSetAttack": 100,
+        "blocked": 19,
+        "blockedPair": 19,
+        "serveZone": 127,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 248,
+        "rotationWarnings": 0,
+        "SERVE": 127,
+        "RECEPTION": 110,
+        "SET": 180,
+        "ATTACK": 182,
+        "BLOCK": 76,
+        "DIG": 100,
+        "FREEBALL": 14
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-14%20108306%20UNL-LMU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-14",
+      "sha256": "04faac87fe19c748de52442f1a5505436d283acd2ab1fabe89dbe7dfcf41f6a8",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 205,
+        "rotation": 205,
+        "setAttack": 315,
+        "receptionSetAttack": 162,
+        "blocked": 18,
+        "blockedPair": 18,
+        "serveZone": 205,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 402,
+        "rotationWarnings": 0,
+        "SERVE": 205,
+        "RECEPTION": 181,
+        "SET": 328,
+        "ATTACK": 332,
+        "DIG": 214,
+        "BLOCK": 140,
+        "FREEBALL": 22
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-14%20120300%20UW-UNO%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-14",
+      "sha256": "f7f6604749513f9887c6a13a6d00c7d218ad7ee2c964c22ebefa53fed74b6bef",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 176,
+        "rotation": 176,
+        "setAttack": 245,
+        "receptionSetAttack": 129,
+        "blocked": 14,
+        "blockedPair": 14,
+        "serveZone": 176,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 344,
+        "rotationWarnings": 0,
+        "SERVE": 176,
+        "RECEPTION": 158,
+        "SET": 257,
+        "ATTACK": 257,
+        "BLOCK": 86,
+        "DIG": 155,
+        "FREEBALL": 21
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-14%20121003%20BAY-UT%28VM%29%20%2813%29.dvw",
+    "audit": {
+      "date": "2019-09-14",
+      "sha256": "1f649b236b839cd24815ed30bb459ef9cbdb3e1263b54f6d7665010d61712074",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 126,
+        "rotation": 126,
+        "setAttack": 169,
+        "receptionSetAttack": 98,
+        "blocked": 15,
+        "blockedPair": 15,
+        "serveZone": 126,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 246,
+        "rotationWarnings": 0,
+        "SERVE": 126,
+        "RECEPTION": 116,
+        "SET": 184,
+        "ATTACK": 175,
+        "DIG": 108,
+        "BLOCK": 69,
+        "FREEBALL": 11
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-14%20122296%20TAMIU-WNMU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-14",
+      "sha256": "dc4f10414216204baef516272f7ce96a5971b7f97edc4e8eaad54efa722e5c3f",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 136,
+        "rotation": 136,
+        "setAttack": 182,
+        "receptionSetAttack": 99,
+        "blocked": 12,
+        "blockedPair": 12,
+        "serveZone": 136,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 266,
+        "rotationWarnings": 0,
+        "SERVE": 136,
+        "RECEPTION": 124,
+        "SET": 201,
+        "ATTACK": 191,
+        "DIG": 126,
+        "BLOCK": 70,
+        "FREEBALL": 19
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-14%20122306%20FAMU-SBU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-14",
+      "sha256": "342b4d4cc071c855b2bccc376ce3e899827b90da04fd0382ea0c71d2d79a1d49",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 191,
+        "rotation": 191,
+        "setAttack": 270,
+        "receptionSetAttack": 143,
+        "blocked": 6,
+        "blockedPair": 6,
+        "serveZone": 191,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 374,
+        "rotationWarnings": 0,
+        "SERVE": 191,
+        "RECEPTION": 179,
+        "ATTACK": 288,
+        "SET": 295,
+        "DIG": 177,
+        "BLOCK": 86,
+        "FREEBALL": 27
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-17%20101165%20EKU-MARSH%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-17",
+      "sha256": "fcd3e0668bc500228aa8cb9f240b33f3655c4905488686bacff4b8e6ae8b9056",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 141,
+        "rotation": 141,
+        "setAttack": 231,
+        "receptionSetAttack": 114,
+        "blocked": 18,
+        "blockedPair": 18,
+        "serveZone": 141,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 276,
+        "rotationWarnings": 0,
+        "SERVE": 141,
+        "RECEPTION": 131,
+        "SET": 246,
+        "ATTACK": 237,
+        "BLOCK": 104,
+        "DIG": 164,
+        "FREEBALL": 20
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-19%20108314%20UNL-STAN%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-19",
+      "sha256": "63b28e2bea9c59553bcda859d8ef8f00f409eb0689c7cf027d0399cfff0e130c",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 176,
+        "rotation": 176,
+        "setAttack": 289,
+        "receptionSetAttack": 139,
+        "blocked": 20,
+        "blockedPair": 20,
+        "serveZone": 176,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 344,
+        "rotationWarnings": 0,
+        "SERVE": 176,
+        "RECEPTION": 156,
+        "SET": 299,
+        "ATTACK": 303,
+        "BLOCK": 110,
+        "DIG": 193,
+        "FREEBALL": 29
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-20%20105860%20IUPUI-MSU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-20",
+      "sha256": "ba366808859155689fae6c14e67cfb6f0f94244512c8e23381f9c87fc9070cc2",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 170,
+        "rotation": 170,
+        "setAttack": 240,
+        "receptionSetAttack": 123,
+        "blocked": 20,
+        "blockedPair": 20,
+        "serveZone": 170,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 332,
+        "rotationWarnings": 0,
+        "SERVE": 170,
+        "RECEPTION": 144,
+        "SET": 257,
+        "ATTACK": 250,
+        "BLOCK": 98,
+        "DIG": 159,
+        "FREEBALL": 22
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-20%20109796%20WISC-UW%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-20",
+      "sha256": "67526b235ca24060b031ed7bd684d1eac3e1f2584778628881435be2e2c13ceb",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 191,
+        "rotation": 191,
+        "setAttack": 295,
+        "receptionSetAttack": 150,
+        "blocked": 22,
+        "blockedPair": 22,
+        "serveZone": 191,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 374,
+        "rotationWarnings": 0,
+        "SERVE": 191,
+        "RECEPTION": 177,
+        "SET": 312,
+        "ATTACK": 307,
+        "BLOCK": 82,
+        "DIG": 174,
+        "FREEBALL": 31
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-20%20117560%20FAMU-SUBR%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-20",
+      "sha256": "56942237f53ec517980030c1a68db33a1c74b8a7d6cfa4594c5dea2d3764c385",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 196,
+        "rotation": 196,
+        "setAttack": 319,
+        "receptionSetAttack": 146,
+        "blocked": 16,
+        "blockedPair": 16,
+        "serveZone": 196,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 384,
+        "rotationWarnings": 0,
+        "SERVE": 196,
+        "RECEPTION": 179,
+        "SET": 357,
+        "ATTACK": 338,
+        "BLOCK": 101,
+        "DIG": 223,
+        "FREEBALL": 44
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-20%20123093%20BAY-UM%28VM%29%20%2813%29.dvw",
+    "audit": {
+      "date": "2019-09-20",
+      "sha256": "3a884690d7992ba7e84fef102ca257dc892e04ad2d6e5afdb338ed1f0aacbf1e",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 140,
+        "rotation": 140,
+        "setAttack": 195,
+        "receptionSetAttack": 113,
+        "blocked": 12,
+        "blockedPair": 12,
+        "serveZone": 140,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 274,
+        "rotationWarnings": 0,
+        "SERVE": 140,
+        "RECEPTION": 121,
+        "SET": 201,
+        "ATTACK": 211,
+        "BLOCK": 75,
+        "DIG": 124,
+        "FREEBALL": 10
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-21%20104148%20TEXAS-TAMU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-21",
+      "sha256": "25cb9104faab36001607868094223f24cf9102280bb9e0d2019f742e973c2338",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 149,
+        "rotation": 149,
+        "setAttack": 182,
+        "receptionSetAttack": 113,
+        "blocked": 19,
+        "blockedPair": 19,
+        "serveZone": 147,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 292,
+        "rotationWarnings": 0,
+        "SERVE": 149,
+        "RECEPTION": 129,
+        "SET": 188,
+        "ATTACK": 188,
+        "BLOCK": 72,
+        "DIG": 108,
+        "FREEBALL": 18
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-21%20104647%20APSU-WSU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-21",
+      "sha256": "36bb273683130b4240a93be4f9583f1b8cf2b40413b65d2e8e1224dacd673ebf",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 141,
+        "rotation": 141,
+        "setAttack": 263,
+        "receptionSetAttack": 113,
+        "blocked": 12,
+        "blockedPair": 12,
+        "serveZone": 141,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 276,
+        "rotationWarnings": 0,
+        "SERVE": 141,
+        "RECEPTION": 130,
+        "SET": 273,
+        "ATTACK": 270,
+        "DIG": 183,
+        "BLOCK": 76,
+        "FREEBALL": 21
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-21%20106770%20STAN-BYU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-21",
+      "sha256": "baa620ab9b83b330cc14cd00892bf90cebfbda2dd39187b6e604c6f791236afd",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 198,
+        "rotation": 198,
+        "setAttack": 299,
+        "receptionSetAttack": 164,
+        "blocked": 29,
+        "blockedPair": 29,
+        "serveZone": 198,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 388,
+        "rotationWarnings": 0,
+        "SERVE": 198,
+        "RECEPTION": 177,
+        "SET": 310,
+        "ATTACK": 306,
+        "DIG": 179,
+        "FREEBALL": 22,
+        "BLOCK": 134
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-21%20108316%20UNL-WSU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-21",
+      "sha256": "69bcd5160daba2ea4baecc19e67fd4af1df33369c81bda06c933620054ea529f",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 117,
+        "rotation": 117,
+        "setAttack": 175,
+        "receptionSetAttack": 83,
+        "blocked": 11,
+        "blockedPair": 11,
+        "serveZone": 117,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 228,
+        "rotationWarnings": 0,
+        "SERVE": 117,
+        "RECEPTION": 101,
+        "SET": 193,
+        "ATTACK": 180,
+        "BLOCK": 84,
+        "FREEBALL": 20,
+        "DIG": 116
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-21%20117561%20FAMU-CIT%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-21",
+      "sha256": "07db53074c56d273c8e74c7be6d7731e988c88eb7a9cb90247e2c09d88d2695d",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 207,
+        "rotation": 207,
+        "setAttack": 350,
+        "receptionSetAttack": 158,
+        "blocked": 16,
+        "blockedPair": 16,
+        "serveZone": 207,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 404,
+        "rotationWarnings": 0,
+        "SERVE": 207,
+        "RECEPTION": 189,
+        "SET": 372,
+        "ATTACK": 364,
+        "DIG": 242,
+        "BLOCK": 101,
+        "FREEBALL": 37
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-21%20123054%20EKU-DUQ%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-21",
+      "sha256": "afdeac5ae39301c21e2703989fc8716f720b15b2ed37ceae9f49d3c44431b173",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 187,
+        "rotation": 187,
+        "setAttack": 266,
+        "receptionSetAttack": 136,
+        "blocked": 20,
+        "blockedPair": 20,
+        "serveZone": 187,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 366,
+        "rotationWarnings": 0,
+        "SERVE": 187,
+        "RECEPTION": 170,
+        "SET": 289,
+        "ATTACK": 283,
+        "DIG": 175,
+        "BLOCK": 121,
+        "FREEBALL": 25
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-22%20103573%20UW-WISC%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-22",
+      "sha256": "8eef085feeed7310b8e6ee3bca1ef646c4e08dfcfc624c3979e6423657ab0559",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 129,
+        "rotation": 129,
+        "setAttack": 177,
+        "receptionSetAttack": 94,
+        "blocked": 7,
+        "blockedPair": 7,
+        "serveZone": 128,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 252,
+        "rotationWarnings": 0,
+        "SERVE": 129,
+        "RECEPTION": 113,
+        "SET": 188,
+        "ATTACK": 188,
+        "BLOCK": 72,
+        "DIG": 121,
+        "FREEBALL": 10
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-22%20109696%20PITT-PSU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-22",
+      "sha256": "a4096149cd9ebb04b9848a2e3cac859ec7b4ebd0c3449aa545c2c32673b1d67a",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 221,
+        "rotation": 221,
+        "setAttack": 330,
+        "receptionSetAttack": 180,
+        "blocked": 37,
+        "blockedPair": 37,
+        "serveZone": 221,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 432,
+        "rotationWarnings": 0,
+        "SERVE": 221,
+        "RECEPTION": 204,
+        "SET": 339,
+        "ATTACK": 345,
+        "BLOCK": 132,
+        "DIG": 199,
+        "FREEBALL": 16
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-24%20124060%20BAY-TXST%28VM%29%20%2812%29.dvw",
+    "audit": {
+      "date": "2019-09-24",
+      "sha256": "a25ece531320e37befcb8fa7054989c66545c821d018e5f96b1ec51205c3bbd5",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 121,
+        "rotation": 121,
+        "setAttack": 149,
+        "receptionSetAttack": 88,
+        "blocked": 13,
+        "blockedPair": 13,
+        "serveZone": 121,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 236,
+        "rotationWarnings": 0,
+        "SERVE": 121,
+        "RECEPTION": 102,
+        "SET": 156,
+        "ATTACK": 154,
+        "BLOCK": 72,
+        "DIG": 88,
+        "FREEBALL": 10
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-26%20104152%20TEXAS-ISU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-26",
+      "sha256": "d0b7798206b1c738d84d75db092a2e754c1aba080cbff3334c98ae06bd6802cc",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 177,
+        "rotation": 177,
+        "setAttack": 250,
+        "receptionSetAttack": 132,
+        "blocked": 11,
+        "blockedPair": 11,
+        "serveZone": 177,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 346,
+        "rotationWarnings": 0,
+        "SERVE": 177,
+        "RECEPTION": 153,
+        "SET": 266,
+        "ATTACK": 264,
+        "BLOCK": 97,
+        "DIG": 166,
+        "FREEBALL": 32
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-27%20106891%20UL-NCST%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-27",
+      "sha256": "c819e68452b655133c1265af5cf1f2f1cdf7e585887d5e3a3d0c312b3b07552d",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 216,
+        "rotation": 216,
+        "setAttack": 319,
+        "receptionSetAttack": 171,
+        "blocked": 24,
+        "blockedPair": 24,
+        "serveZone": 216,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 422,
+        "rotationWarnings": 0,
+        "SERVE": 216,
+        "RECEPTION": 194,
+        "SET": 321,
+        "ATTACK": 340,
+        "BLOCK": 116,
+        "DIG": 203,
+        "FREEBALL": 26
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-27%20113953%20EKU-TSU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-27",
+      "sha256": "8c1da6c1a5344803710d79d2d575e465c72d0c22788b985617fafff37adfae05",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 198,
+        "rotation": 198,
+        "setAttack": 356,
+        "receptionSetAttack": 162,
+        "blocked": 24,
+        "blockedPair": 24,
+        "serveZone": 198,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 388,
+        "rotationWarnings": 0,
+        "SERVE": 198,
+        "RECEPTION": 183,
+        "SET": 371,
+        "ATTACK": 374,
+        "DIG": 259,
+        "BLOCK": 138,
+        "FREEBALL": 27
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-27%20118774%20IUPUI-CSU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-27",
+      "sha256": "c63e58c3fb9eb05438419fabe846ab70d776e1c2be5d9f6ccb9ea9cd8d0d5e67",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 206,
+        "rotation": 206,
+        "setAttack": 301,
+        "receptionSetAttack": 149,
+        "blocked": 25,
+        "blockedPair": 25,
+        "serveZone": 206,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 402,
+        "rotationWarnings": 0,
+        "SERVE": 206,
+        "RECEPTION": 181,
+        "SET": 322,
+        "ATTACK": 323,
+        "DIG": 213,
+        "FREEBALL": 31,
+        "BLOCK": 109
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-27%20121715%20TAMIU-DBU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-27",
+      "sha256": "770dad6fe35b8d5ac6c5718a674cad3951e5a371e8037afa430e267db461268e",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 181,
+        "rotation": 181,
+        "setAttack": 282,
+        "receptionSetAttack": 139,
+        "blocked": 20,
+        "blockedPair": 20,
+        "serveZone": 181,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 354,
+        "rotationWarnings": 0,
+        "SERVE": 181,
+        "RECEPTION": 170,
+        "FREEBALL": 33,
+        "SET": 307,
+        "ATTACK": 290,
+        "DIG": 182,
+        "BLOCK": 115
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-28%20104154%20TEXAS-TTU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-28",
+      "sha256": "6568e0bbbd8561ab26a9358a733ab54c367d8cdb268b4347903d0f57fd12262f",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 128,
+        "rotation": 128,
+        "setAttack": 170,
+        "receptionSetAttack": 95,
+        "blocked": 8,
+        "blockedPair": 8,
+        "serveZone": 128,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 250,
+        "rotationWarnings": 0,
+        "SERVE": 128,
+        "RECEPTION": 110,
+        "SET": 176,
+        "ATTACK": 181,
+        "DIG": 106,
+        "BLOCK": 53,
+        "FREEBALL": 13
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-28%20109797%20WISC-PURD%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-28",
+      "sha256": "9d9a36e3298cc6495db7dbf6f8b0a26b56ee36ab2dc47efa63435d8cc436cc8d",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 143,
+        "rotation": 143,
+        "setAttack": 199,
+        "receptionSetAttack": 109,
+        "blocked": 15,
+        "blockedPair": 15,
+        "serveZone": 143,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 280,
+        "rotationWarnings": 0,
+        "SERVE": 143,
+        "RECEPTION": 125,
+        "SET": 209,
+        "ATTACK": 205,
+        "DIG": 121,
+        "BLOCK": 73,
+        "FREEBALL": 15
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-28%20118775%20IUPUI-OAK%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-28",
+      "sha256": "6aca2724a283bf86b0130266937dfc5dbcef8e858d4a20b64a6ab463975a7afe",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 134,
+        "rotation": 134,
+        "setAttack": 222,
+        "receptionSetAttack": 99,
+        "blocked": 18,
+        "blockedPair": 18,
+        "serveZone": 134,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 262,
+        "rotationWarnings": 0,
+        "SERVE": 134,
+        "RECEPTION": 124,
+        "SET": 240,
+        "ATTACK": 232,
+        "BLOCK": 92,
+        "DIG": 153,
+        "FREEBALL": 26
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-28%20121716%20TAMIU-TSU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-28",
+      "sha256": "c88921e863a6e13e11c8d04cd84277b40508ef5c43bb64a7d7b42294bf1c2052",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 130,
+        "rotation": 130,
+        "setAttack": 189,
+        "receptionSetAttack": 99,
+        "blocked": 15,
+        "blockedPair": 15,
+        "serveZone": 130,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 254,
+        "rotationWarnings": 0,
+        "SERVE": 130,
+        "RECEPTION": 120,
+        "SET": 198,
+        "ATTACK": 200,
+        "BLOCK": 72,
+        "DIG": 127,
+        "FREEBALL": 15
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-28%20124666%20EKU-BEL%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-28",
+      "sha256": "117cace64c93577bdc7c92d805ffff048b837339905d5a17359f4290df77fd32",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 134,
+        "rotation": 134,
+        "setAttack": 195,
+        "receptionSetAttack": 106,
+        "blocked": 14,
+        "blockedPair": 14,
+        "serveZone": 134,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 262,
+        "rotationWarnings": 0,
+        "SERVE": 134,
+        "RECEPTION": 130,
+        "SET": 212,
+        "ATTACK": 205,
+        "DIG": 131,
+        "BLOCK": 79,
+        "FREEBALL": 20
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-29%20106771%20STAN-UW%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-29",
+      "sha256": "228d2ab8b23af88eca7abd0f86950f773852b5c14ca9c3c1ac689616f2153ad8",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 166,
+        "rotation": 166,
+        "setAttack": 259,
+        "receptionSetAttack": 129,
+        "blocked": 26,
+        "blockedPair": 26,
+        "serveZone": 166,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 324,
+        "rotationWarnings": 0,
+        "SERVE": 166,
+        "RECEPTION": 150,
+        "SET": 265,
+        "ATTACK": 275,
+        "DIG": 165,
+        "BLOCK": 106,
+        "FREEBALL": 20
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-29%20106894%20UL-UNC%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-29",
+      "sha256": "3e25761239707978c69313a5b3a8265bf442a5b0e7b9772f6f1c08b8afba86f1",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 189,
+        "rotation": 189,
+        "setAttack": 314,
+        "receptionSetAttack": 155,
+        "blocked": 30,
+        "blockedPair": 30,
+        "serveZone": 189,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 370,
+        "rotationWarnings": 0,
+        "SERVE": 189,
+        "RECEPTION": 172,
+        "SET": 325,
+        "ATTACK": 326,
+        "DIG": 213,
+        "BLOCK": 134,
+        "FREEBALL": 26
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-29%20109697%20PITT-VT%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-29",
+      "sha256": "32f960dc1c9aef49f7e63faba9308091be5e96e2e71a3c2748147813f60a5a75",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 129,
+        "rotation": 129,
+        "setAttack": 183,
+        "receptionSetAttack": 96,
+        "blocked": 8,
+        "blockedPair": 8,
+        "serveZone": 129,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 252,
+        "rotationWarnings": 0,
+        "SERVE": 129,
+        "RECEPTION": 113,
+        "SET": 197,
+        "ATTACK": 191,
+        "BLOCK": 84,
+        "DIG": 118,
+        "FREEBALL": 21
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-09-29%20109798%20WISC-IU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-09-29",
+      "sha256": "27bacd013b76674c3a131fc6f7ed59680008ad17c8d3a60a38d0774bd474c12a",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 172,
+        "rotation": 172,
+        "setAttack": 305,
+        "receptionSetAttack": 136,
+        "blocked": 17,
+        "blockedPair": 17,
+        "serveZone": 172,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 336,
+        "rotationWarnings": 0,
+        "SERVE": 172,
+        "RECEPTION": 159,
+        "SET": 317,
+        "ATTACK": 315,
+        "BLOCK": 119,
+        "DIG": 206,
+        "FREEBALL": 25
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-10-03%20109799%20WISC-PSU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-10-03",
+      "sha256": "728782c77881237b9271225b065b975ed6597768b9a58a1ea79ca9973c4d8567",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 172,
+        "rotation": 172,
+        "setAttack": 263,
+        "receptionSetAttack": 138,
+        "blocked": 20,
+        "blockedPair": 20,
+        "serveZone": 172,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 336,
+        "rotationWarnings": 0,
+        "SERVE": 172,
+        "RECEPTION": 154,
+        "SET": 270,
+        "ATTACK": 270,
+        "BLOCK": 111,
+        "DIG": 163,
+        "FREEBALL": 16
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-10-03%20125913%20BAY-OU%28VM%29%20%2813%29.dvw",
+    "audit": {
+      "date": "2019-10-03",
+      "sha256": "de74c95e7923804ca0d908a3556e7d60e637a81ff5ab4b00761b139f3c472e8b",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 122,
+        "rotation": 122,
+        "setAttack": 176,
+        "receptionSetAttack": 92,
+        "blocked": 12,
+        "blockedPair": 12,
+        "serveZone": 122,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 238,
+        "rotationWarnings": 0,
+        "SERVE": 122,
+        "RECEPTION": 109,
+        "SET": 186,
+        "ATTACK": 186,
+        "BLOCK": 64,
+        "DIG": 111,
+        "FREEBALL": 20
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-10-04%20106898%20UL-GT%28VM%29.dvw",
+    "audit": {
+      "date": "2019-10-04",
+      "sha256": "4bc7aea02c735c1edc99c87a7375782c8a43083c863192ca6412697f7c95a348",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 137,
+        "rotation": 137,
+        "setAttack": 198,
+        "receptionSetAttack": 107,
+        "blocked": 16,
+        "blockedPair": 16,
+        "serveZone": 137,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 268,
+        "rotationWarnings": 0,
+        "SERVE": 137,
+        "RECEPTION": 122,
+        "SET": 205,
+        "ATTACK": 208,
+        "DIG": 112,
+        "BLOCK": 76,
+        "FREEBALL": 18
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-10-04%20127391%20APSU-SEMO%28VM%29.dvw",
+    "audit": {
+      "date": "2019-10-04",
+      "sha256": "f0a989721db4f3b223d2b726e1072861ebfcbd8410a10ce3439d2b306f252f0b",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 231,
+        "rotation": 231,
+        "setAttack": 428,
+        "receptionSetAttack": 197,
+        "blocked": 35,
+        "blockedPair": 35,
+        "serveZone": 231,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 452,
+        "rotationWarnings": 0,
+        "SERVE": 231,
+        "RECEPTION": 224,
+        "SET": 455,
+        "ATTACK": 453,
+        "DIG": 311,
+        "BLOCK": 188,
+        "FREEBALL": 36
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-10-05%20121718%20TAMIU-TAMUK%28VM%29.dvw",
+    "audit": {
+      "date": "2019-10-05",
+      "sha256": "f0da0a7f3a851e5d0f60c773f99c76a407e4b328f7384cd86217dc3a3fc1043c",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 142,
+        "rotation": 142,
+        "setAttack": 220,
+        "receptionSetAttack": 116,
+        "blocked": 17,
+        "blockedPair": 17,
+        "serveZone": 142,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 278,
+        "rotationWarnings": 0,
+        "SERVE": 142,
+        "RECEPTION": 129,
+        "SET": 236,
+        "ATTACK": 234,
+        "DIG": 153,
+        "BLOCK": 71,
+        "FREEBALL": 18
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-10-05%20127568%20APSU-UTM%28VM%29.dvw",
+    "audit": {
+      "date": "2019-10-05",
+      "sha256": "344b4ff7862ab7e8c7eac1e38e8b0637b4a50b37d58729bdc2be4c62df420650",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 181,
+        "rotation": 181,
+        "setAttack": 291,
+        "receptionSetAttack": 150,
+        "blocked": 23,
+        "blockedPair": 23,
+        "serveZone": 181,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 354,
+        "rotationWarnings": 0,
+        "SERVE": 181,
+        "RECEPTION": 173,
+        "SET": 312,
+        "ATTACK": 300,
+        "DIG": 190,
+        "BLOCK": 99,
+        "FREEBALL": 24
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-10-06%20106901%20UL-CLEM%28VM%29.dvw",
+    "audit": {
+      "date": "2019-10-06",
+      "sha256": "ae63a26607b7fa21428b5e5e96bd70816deb41931a208c482685fb526447406e",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 136,
+        "rotation": 136,
+        "setAttack": 190,
+        "receptionSetAttack": 102,
+        "blocked": 18,
+        "blockedPair": 18,
+        "serveZone": 136,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 266,
+        "rotationWarnings": 0,
+        "SERVE": 136,
+        "RECEPTION": 124,
+        "SET": 203,
+        "ATTACK": 209,
+        "BLOCK": 75,
+        "DIG": 125,
+        "FREEBALL": 16
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-10-06%20108323%20UNL-WISC%28VM%29.dvw",
+    "audit": {
+      "date": "2019-10-06",
+      "sha256": "709f268db19c757bd61e1e3df57d82f2104e48ac8d9bc064cc515c991f9388e9",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 140,
+        "rotation": 140,
+        "setAttack": 199,
+        "receptionSetAttack": 109,
+        "blocked": 7,
+        "blockedPair": 7,
+        "serveZone": 140,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 274,
+        "rotationWarnings": 0,
+        "SERVE": 140,
+        "RECEPTION": 123,
+        "SET": 203,
+        "ATTACK": 209,
+        "DIG": 128,
+        "FREEBALL": 11,
+        "BLOCK": 75
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-10-09%20118776%20IUPUI-YSU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-10-09",
+      "sha256": "bee255bd7799a23c346b3fd201b7a62151dccce6b8096ea90d0cfad0c37fe655",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 219,
+        "rotation": 219,
+        "setAttack": 313,
+        "receptionSetAttack": 152,
+        "blocked": 14,
+        "blockedPair": 14,
+        "serveZone": 219,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 428,
+        "rotationWarnings": 0,
+        "SERVE": 219,
+        "RECEPTION": 182,
+        "SET": 330,
+        "ATTACK": 327,
+        "BLOCK": 95,
+        "DIG": 215,
+        "FREEBALL": 31
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-10-09%20129743%20APSU-MURR%28VM%29.dvw",
+    "audit": {
+      "date": "2019-10-09",
+      "sha256": "e057c34cc4b3e2bdefdd18282c44f3087ca830e44656b6dd6be086f9d25a8512",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 171,
+        "rotation": 171,
+        "setAttack": 280,
+        "receptionSetAttack": 142,
+        "blocked": 16,
+        "blockedPair": 16,
+        "serveZone": 171,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 334,
+        "rotationWarnings": 0,
+        "SERVE": 171,
+        "RECEPTION": 162,
+        "SET": 299,
+        "ATTACK": 294,
+        "BLOCK": 102,
+        "DIG": 181,
+        "FREEBALL": 32
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-10-12%20103574%20UW-ORST%28VM%29.dvw",
+    "audit": {
+      "date": "2019-10-12",
+      "sha256": "5f0f0476b497c50cb32114dbdc920f382bc487c50be14bdf6528ce84d69f85df",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 126,
+        "rotation": 126,
+        "setAttack": 163,
+        "receptionSetAttack": 98,
+        "blocked": 15,
+        "blockedPair": 15,
+        "serveZone": 126,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 246,
+        "rotationWarnings": 0,
+        "SERVE": 126,
+        "RECEPTION": 116,
+        "SET": 172,
+        "ATTACK": 171,
+        "DIG": 95,
+        "BLOCK": 67,
+        "FREEBALL": 13
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-10-12%20104156%20TEXAS-OU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-10-12",
+      "sha256": "82ecc14a21fd5af543db49e033fd8a24196337cb826e11d0cbf59aa51a7b928a",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 139,
+        "rotation": 139,
+        "setAttack": 188,
+        "receptionSetAttack": 100,
+        "blocked": 13,
+        "blockedPair": 13,
+        "serveZone": 139,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 272,
+        "rotationWarnings": 0,
+        "SERVE": 139,
+        "RECEPTION": 122,
+        "ATTACK": 198,
+        "SET": 196,
+        "DIG": 122,
+        "FREEBALL": 24,
+        "BLOCK": 72
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-10-12%20106772%20STAN-UA%28VM%29.dvw",
+    "audit": {
+      "date": "2019-10-12",
+      "sha256": "7cc87008c81eb68891fbb7800eac8abd9ed41f6649715407b164e513148fccc8",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 121,
+        "rotation": 121,
+        "setAttack": 151,
+        "receptionSetAttack": 88,
+        "blocked": 9,
+        "blockedPair": 9,
+        "serveZone": 121,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 236,
+        "rotationWarnings": 0,
+        "SERVE": 121,
+        "RECEPTION": 106,
+        "SET": 166,
+        "ATTACK": 161,
+        "DIG": 95,
+        "BLOCK": 58,
+        "FREEBALL": 15
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-10-12%20108325%20UNL-MSU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-10-12",
+      "sha256": "928de464102146d1d05292be0f5bf67d3c642a83248e4312f1c1d1759969cf6d",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 172,
+        "rotation": 172,
+        "setAttack": 291,
+        "receptionSetAttack": 138,
+        "blocked": 28,
+        "blockedPair": 28,
+        "serveZone": 172,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 336,
+        "rotationWarnings": 0,
+        "SERVE": 172,
+        "RECEPTION": 156,
+        "ATTACK": 304,
+        "DIG": 192,
+        "SET": 300,
+        "BLOCK": 136,
+        "FREEBALL": 25
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-10-12%20130152%20EKU-MURR%28VM%29.dvw",
+    "audit": {
+      "date": "2019-10-12",
+      "sha256": "8f07035dda431d5b2773fed3cd2100099ed1287f8b505041692b227e2f7c67fa",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 229,
+        "rotation": 229,
+        "setAttack": 366,
+        "receptionSetAttack": 187,
+        "blocked": 31,
+        "blockedPair": 31,
+        "serveZone": 229,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 448,
+        "rotationWarnings": 0,
+        "SERVE": 229,
+        "RECEPTION": 209,
+        "SET": 386,
+        "ATTACK": 390,
+        "BLOCK": 144,
+        "DIG": 237,
+        "FREEBALL": 28
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-10-13%20103575%20UW-ORE%28VM%29.dvw",
+    "audit": {
+      "date": "2019-10-13",
+      "sha256": "75e3d3a09ac31a0234edee8b929d131d0396cb2d12cbd20c6785fac21316f9d5",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 208,
+        "rotation": 208,
+        "setAttack": 301,
+        "receptionSetAttack": 144,
+        "blocked": 19,
+        "blockedPair": 19,
+        "serveZone": 208,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 406,
+        "rotationWarnings": 0,
+        "SERVE": 208,
+        "RECEPTION": 179,
+        "SET": 331,
+        "ATTACK": 324,
+        "DIG": 205,
+        "FREEBALL": 33,
+        "BLOCK": 119
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-10-13%20106773%20STAN-ASU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-10-13",
+      "sha256": "0917d98261bc8d775506f262cbab00ab84eac07348c2595a008683a1269aab03",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 136,
+        "rotation": 136,
+        "setAttack": 208,
+        "receptionSetAttack": 111,
+        "blocked": 11,
+        "blockedPair": 11,
+        "serveZone": 136,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 266,
+        "rotationWarnings": 0,
+        "SERVE": 136,
+        "RECEPTION": 121,
+        "SET": 215,
+        "ATTACK": 212,
+        "DIG": 126,
+        "BLOCK": 77,
+        "FREEBALL": 17
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-10-13%20107800%20FAMU-NCA_T%28VM%29.dvw",
+    "audit": {
+      "date": "2019-10-13",
+      "sha256": "3bf2260802ff06a95e1cf3c5593876c23b9724f072e1cf7e1fb80f427f9dba2e",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 180,
+        "rotation": 180,
+        "setAttack": 244,
+        "receptionSetAttack": 130,
+        "blocked": 18,
+        "blockedPair": 18,
+        "serveZone": 180,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 352,
+        "rotationWarnings": 0,
+        "SERVE": 180,
+        "RECEPTION": 161,
+        "SET": 264,
+        "ATTACK": 261,
+        "BLOCK": 87,
+        "DIG": 165,
+        "FREEBALL": 29
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-10-13%20108326%20UNL-MICH%28VM%29.dvw",
+    "audit": {
+      "date": "2019-10-13",
+      "sha256": "300332e8a53f95f301be8e2ea9adc070c4b3ef6062644e0dcaae2130f94eac73",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 132,
+        "rotation": 132,
+        "setAttack": 185,
+        "receptionSetAttack": 97,
+        "blocked": 13,
+        "blockedPair": 13,
+        "serveZone": 132,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 258,
+        "rotationWarnings": 0,
+        "SERVE": 132,
+        "RECEPTION": 116,
+        "SET": 196,
+        "ATTACK": 195,
+        "DIG": 120,
+        "BLOCK": 56,
+        "FREEBALL": 15
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-10-13%20109800%20WISC-UMN%28VM%29.dvw",
+    "audit": {
+      "date": "2019-10-13",
+      "sha256": "f70269f7f08924f1f48ee0aee5173d0cefe914b06567b9117f58d9cfd3d999d8",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 127,
+        "rotation": 127,
+        "setAttack": 208,
+        "receptionSetAttack": 103,
+        "blocked": 16,
+        "blockedPair": 16,
+        "serveZone": 127,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 248,
+        "rotationWarnings": 0,
+        "SERVE": 127,
+        "RECEPTION": 118,
+        "SET": 213,
+        "ATTACK": 216,
+        "DIG": 139,
+        "FREEBALL": 15,
+        "BLOCK": 89
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-10-17%20108327%20UNL-PURD%28VM%29.dvw",
+    "audit": {
+      "date": "2019-10-17",
+      "sha256": "c7d66a9b33c8eaa7caccbc0dd6c050ab74a332c02c8236a5231eabee889206a9",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 175,
+        "rotation": 175,
+        "setAttack": 255,
+        "receptionSetAttack": 141,
+        "blocked": 18,
+        "blockedPair": 18,
+        "serveZone": 174,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 342,
+        "rotationWarnings": 0,
+        "SERVE": 175,
+        "RECEPTION": 161,
+        "SET": 263,
+        "ATTACK": 268,
+        "DIG": 163,
+        "BLOCK": 92,
+        "FREEBALL": 20
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-10-18%20109698%20PITT-UNC%28VM%29.dvw",
+    "audit": {
+      "date": "2019-10-18",
+      "sha256": "72b3e853e6d7c8058da2dda45f4fcde2b99dc03841b91847ea52ad6ed201d412",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 135,
+        "rotation": 135,
+        "setAttack": 181,
+        "receptionSetAttack": 105,
+        "blocked": 15,
+        "blockedPair": 15,
+        "serveZone": 135,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 264,
+        "rotationWarnings": 0,
+        "SERVE": 135,
+        "RECEPTION": 118,
+        "SET": 192,
+        "ATTACK": 185,
+        "BLOCK": 81,
+        "DIG": 101,
+        "FREEBALL": 10
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-10-18%20121719%20TAMIU-UAFS%28VM%29.dvw",
+    "audit": {
+      "date": "2019-10-18",
+      "sha256": "d057921b88baf3b2816d2f804aed79e73b02ce309270b84447a858a634fa727b",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 121,
+        "rotation": 121,
+        "setAttack": 203,
+        "receptionSetAttack": 92,
+        "blocked": 8,
+        "blockedPair": 8,
+        "serveZone": 121,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 236,
+        "rotationWarnings": 0,
+        "SERVE": 121,
+        "RECEPTION": 108,
+        "SET": 218,
+        "ATTACK": 212,
+        "DIG": 144,
+        "FREEBALL": 20,
+        "BLOCK": 96
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-10-18%20133155%20APSU-TSU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-10-18",
+      "sha256": "6cc8a0d234bd13eefd9e29c60d3f2eb026b89cee994de36ba784e7023848b465",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 113,
+        "rotation": 113,
+        "setAttack": 207,
+        "receptionSetAttack": 98,
+        "blocked": 8,
+        "blockedPair": 8,
+        "serveZone": 113,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 220,
+        "rotationWarnings": 0,
+        "SERVE": 113,
+        "RECEPTION": 105,
+        "SET": 218,
+        "ATTACK": 210,
+        "DIG": 143,
+        "BLOCK": 83,
+        "FREEBALL": 14
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-10-19%20103576%20UW-ASU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-10-19",
+      "sha256": "3de9b997271eea3c16963a214fc2b42a97ff01f24d1b2e156c3e482f01283c0b",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 183,
+        "rotation": 183,
+        "setAttack": 338,
+        "receptionSetAttack": 153,
+        "blocked": 17,
+        "blockedPair": 17,
+        "serveZone": 183,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 358,
+        "rotationWarnings": 0,
+        "SERVE": 183,
+        "RECEPTION": 166,
+        "SET": 360,
+        "ATTACK": 344,
+        "DIG": 238,
+        "FREEBALL": 34,
+        "BLOCK": 109
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-10-19%20106774%20STAN-COL%28VM%29.dvw",
+    "audit": {
+      "date": "2019-10-19",
+      "sha256": "2e175db95c610755551823a7f071727887b91eab9ee9b32411440a546008da82",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 123,
+        "rotation": 123,
+        "setAttack": 164,
+        "receptionSetAttack": 85,
+        "blocked": 13,
+        "blockedPair": 13,
+        "serveZone": 123,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 240,
+        "rotationWarnings": 0,
+        "SERVE": 123,
+        "RECEPTION": 106,
+        "SET": 185,
+        "ATTACK": 173,
+        "DIG": 101,
+        "BLOCK": 54,
+        "FREEBALL": 24
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-10-19%20109155%20TAMIU-CU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-10-19",
+      "sha256": "ce15e4e69b7a80ba7541507b71b3646f1144da4a83d919b72e38be93218cf485",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "excluded": "invalid completed set 3"
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-10-19%20109801%20WISC-ILL%28VM%29.dvw",
+    "audit": {
+      "date": "2019-10-19",
+      "sha256": "0e2ea803bb9e627ce405d7386b08cdb3f0833746f189a09b2d976d7e5679ad61",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 193,
+        "rotation": 193,
+        "setAttack": 298,
+        "receptionSetAttack": 150,
+        "blocked": 19,
+        "blockedPair": 19,
+        "serveZone": 193,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 376,
+        "rotationWarnings": 0,
+        "SERVE": 193,
+        "RECEPTION": 172,
+        "SET": 300,
+        "ATTACK": 311,
+        "BLOCK": 121,
+        "DIG": 202,
+        "FREEBALL": 16
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-10-19%20125009%20APSU-BEL%28VM%29.dvw",
+    "audit": {
+      "date": "2019-10-19",
+      "sha256": "e56805691dc3fe159561767fd3ff370ffed6a38da3122d66d6066af25ebfad66",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 130,
+        "rotation": 130,
+        "setAttack": 192,
+        "receptionSetAttack": 110,
+        "blocked": 13,
+        "blockedPair": 13,
+        "serveZone": 130,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 254,
+        "rotationWarnings": 0,
+        "SERVE": 130,
+        "RECEPTION": 123,
+        "SET": 202,
+        "ATTACK": 201,
+        "BLOCK": 89,
+        "DIG": 131,
+        "FREEBALL": 13
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-10-19%20125915%20BAY-TTU%28VM%29%20%2814%29.dvw",
+    "audit": {
+      "date": "2019-10-19",
+      "sha256": "a05865c901e1db56ec7f1dad4b6f33f6a9448a7d26ea6f96f111b5fd73e97374",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 134,
+        "rotation": 134,
+        "setAttack": 223,
+        "receptionSetAttack": 105,
+        "blocked": 17,
+        "blockedPair": 17,
+        "serveZone": 134,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 262,
+        "rotationWarnings": 0,
+        "SERVE": 134,
+        "RECEPTION": 120,
+        "SET": 236,
+        "ATTACK": 237,
+        "BLOCK": 88,
+        "DIG": 159,
+        "FREEBALL": 22
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-10-20%20103577%20UW-UA%28VM%29.dvw",
+    "audit": {
+      "date": "2019-10-20",
+      "sha256": "ade4825db3306b34d36ea8656b2ade863258c43ce8241090ba2d2cd7fc460662",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 176,
+        "rotation": 176,
+        "setAttack": 330,
+        "receptionSetAttack": 137,
+        "blocked": 19,
+        "blockedPair": 19,
+        "serveZone": 176,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 344,
+        "rotationWarnings": 0,
+        "SERVE": 176,
+        "RECEPTION": 161,
+        "SET": 346,
+        "ATTACK": 345,
+        "DIG": 239,
+        "BLOCK": 108,
+        "FREEBALL": 23
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-10-20%20106775%20STAN-UofU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-10-20",
+      "sha256": "ab64934f319ab1e7df8065c4fe3a46995b4194e013e73f84cc0d531a56687639",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 212,
+        "rotation": 212,
+        "setAttack": 366,
+        "receptionSetAttack": 167,
+        "blocked": 30,
+        "blockedPair": 30,
+        "serveZone": 212,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 414,
+        "rotationWarnings": 0,
+        "SERVE": 212,
+        "RECEPTION": 193,
+        "SET": 386,
+        "ATTACK": 385,
+        "DIG": 262,
+        "BLOCK": 194,
+        "FREEBALL": 43
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-10-20%20109802%20WISC-NU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-10-20",
+      "sha256": "58b2350a2665847727aa39d737c443bd7a1a79f14b8d8594c66d630271e8451a",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 135,
+        "rotation": 135,
+        "setAttack": 195,
+        "receptionSetAttack": 92,
+        "blocked": 13,
+        "blockedPair": 13,
+        "serveZone": 135,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 264,
+        "rotationWarnings": 0,
+        "SERVE": 135,
+        "RECEPTION": 116,
+        "SET": 212,
+        "ATTACK": 212,
+        "BLOCK": 78,
+        "DIG": 119,
+        "FREEBALL": 24
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-10-20%20140524%20FAMU-MORG%28VM%29.dvw",
+    "audit": {
+      "date": "2019-10-20",
+      "sha256": "7849811a36a5d4677a06a9193cbf72d7d11fd6099cd60e54eb157553e2b9869f",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 156,
+        "rotation": 156,
+        "setAttack": 243,
+        "receptionSetAttack": 117,
+        "blocked": 14,
+        "blockedPair": 14,
+        "serveZone": 156,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 304,
+        "rotationWarnings": 0,
+        "SERVE": 156,
+        "RECEPTION": 145,
+        "SET": 276,
+        "ATTACK": 258,
+        "DIG": 173,
+        "FREEBALL": 44,
+        "BLOCK": 83
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-10-24%20104157%20TEXAS-BAY%28VM%29.dvw",
+    "audit": {
+      "date": "2019-10-24",
+      "sha256": "83864cb0d0c8769c82f523195d3c63542da5809950edb0e4f6ce5c6acd5ee7fe",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 123,
+        "rotation": 123,
+        "setAttack": 160,
+        "receptionSetAttack": 94,
+        "blocked": 15,
+        "blockedPair": 15,
+        "serveZone": 122,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 240,
+        "rotationWarnings": 0,
+        "SERVE": 123,
+        "RECEPTION": 111,
+        "SET": 175,
+        "ATTACK": 168,
+        "BLOCK": 81,
+        "DIG": 96,
+        "FREEBALL": 16
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-10-25%20106909%20UL-UVA%28VM%29.dvw",
+    "audit": {
+      "date": "2019-10-25",
+      "sha256": "6a413ee13befd149b90cb719d32fa89d834dbea6068c61272061918c8554a53b",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 118,
+        "rotation": 118,
+        "setAttack": 167,
+        "receptionSetAttack": 88,
+        "blocked": 16,
+        "blockedPair": 16,
+        "serveZone": 118,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 230,
+        "rotationWarnings": 0,
+        "SERVE": 118,
+        "RECEPTION": 104,
+        "SET": 186,
+        "ATTACK": 177,
+        "DIG": 111,
+        "BLOCK": 66,
+        "FREEBALL": 20
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-10-25%20134437%20EKU-SIUE%28VM%29.dvw",
+    "audit": {
+      "date": "2019-10-25",
+      "sha256": "8f2dab4121a50d7bd4bc265dfa438931d3ea9d4921511b85623080e45744ba07",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 135,
+        "rotation": 135,
+        "setAttack": 249,
+        "receptionSetAttack": 109,
+        "blocked": 12,
+        "blockedPair": 12,
+        "serveZone": 135,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 264,
+        "rotationWarnings": 0,
+        "SERVE": 135,
+        "RECEPTION": 128,
+        "SET": 268,
+        "ATTACK": 264,
+        "DIG": 175,
+        "BLOCK": 89,
+        "FREEBALL": 21
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-10-26%20118777%20IUPUI-WSU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-10-26",
+      "sha256": "58491ab336ce692f61386c7ee9cc6371b816ec1826f26ed997f5b249b57d4393",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 171,
+        "rotation": 171,
+        "setAttack": 258,
+        "receptionSetAttack": 125,
+        "blocked": 20,
+        "blockedPair": 20,
+        "serveZone": 171,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 334,
+        "rotationWarnings": 0,
+        "SERVE": 171,
+        "RECEPTION": 144,
+        "SET": 274,
+        "ATTACK": 267,
+        "BLOCK": 113,
+        "DIG": 179,
+        "FREEBALL": 25
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-10-26%20125916%20BAY-WVU%28VM%29%20%2813%29.dvw",
+    "audit": {
+      "date": "2019-10-26",
+      "sha256": "2ccbed0cf0e7a5e61c2670f2a488d3cdf3d4be6e85e841de65b1a647af9a6eed",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 176,
+        "rotation": 176,
+        "setAttack": 243,
+        "receptionSetAttack": 128,
+        "blocked": 20,
+        "blockedPair": 20,
+        "serveZone": 176,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 344,
+        "rotationWarnings": 0,
+        "SERVE": 176,
+        "RECEPTION": 156,
+        "SET": 263,
+        "ATTACK": 252,
+        "BLOCK": 94,
+        "DIG": 150,
+        "FREEBALL": 35
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-10-26%20134539%20EKU-EIU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-10-26",
+      "sha256": "18ed790a16fc65c64d265278fed99d2344c8495bb2f2eaf68fa7dc3542efa5d4",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 141,
+        "rotation": 141,
+        "setAttack": 269,
+        "receptionSetAttack": 111,
+        "blocked": 10,
+        "blockedPair": 10,
+        "serveZone": 141,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 276,
+        "rotationWarnings": 0,
+        "SERVE": 141,
+        "RECEPTION": 126,
+        "SET": 290,
+        "ATTACK": 278,
+        "DIG": 198,
+        "FREEBALL": 24,
+        "BLOCK": 96
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-10-27%20106913%20UL-PITT%28VM%29.dvw",
+    "audit": {
+      "date": "2019-10-27",
+      "sha256": "230334e1b205e23f5c044b474df4498e353a09fdfd0600314319c0ebe9cef5f9",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 138,
+        "rotation": 138,
+        "setAttack": 162,
+        "receptionSetAttack": 107,
+        "blocked": 18,
+        "blockedPair": 18,
+        "serveZone": 138,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 270,
+        "rotationWarnings": 0,
+        "SERVE": 138,
+        "RECEPTION": 127,
+        "SET": 176,
+        "ATTACK": 177,
+        "BLOCK": 68,
+        "DIG": 92,
+        "FREEBALL": 11
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-10-27%20118778%20IUPUI-NKU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-10-27",
+      "sha256": "9ce845060da2dba0efdeb9ab0315dbafb7453bfe4b247e8a9d75252fbbbf17f5",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 136,
+        "rotation": 136,
+        "setAttack": 232,
+        "receptionSetAttack": 103,
+        "blocked": 13,
+        "blockedPair": 13,
+        "serveZone": 136,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 266,
+        "rotationWarnings": 0,
+        "SERVE": 136,
+        "RECEPTION": 122,
+        "SET": 261,
+        "ATTACK": 239,
+        "DIG": 162,
+        "BLOCK": 92,
+        "FREEBALL": 24
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-10-31%20109803%20WISC-UMD%28VM%29.dvw",
+    "audit": {
+      "date": "2019-10-31",
+      "sha256": "7163c8686d484bcdd82f6777af9c666289beb1267bde7b4babcd3aea39886b35",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 130,
+        "rotation": 130,
+        "setAttack": 192,
+        "receptionSetAttack": 94,
+        "blocked": 10,
+        "blockedPair": 10,
+        "serveZone": 130,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 254,
+        "rotationWarnings": 0,
+        "SERVE": 130,
+        "RECEPTION": 112,
+        "SET": 203,
+        "ATTACK": 198,
+        "BLOCK": 74,
+        "DIG": 125,
+        "FREEBALL": 19
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-01%20109701%20PITT-WF%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-01",
+      "sha256": "e3b27555c69a0f2806ee5a5218705f610bd97ba61c622553da68a38a15987afa",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 118,
+        "rotation": 118,
+        "setAttack": 149,
+        "receptionSetAttack": 85,
+        "blocked": 12,
+        "blockedPair": 12,
+        "serveZone": 118,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 230,
+        "rotationWarnings": 0,
+        "SERVE": 118,
+        "RECEPTION": 102,
+        "SET": 159,
+        "ATTACK": 154,
+        "BLOCK": 48,
+        "DIG": 84,
+        "FREEBALL": 14
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-01%20118780%20IUPUI-UIC%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-01",
+      "sha256": "d6f76b1abbc57720b2f04717fe0ccc65380e3ef4cdf00e6f1bbed31233cdc639",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 200,
+        "rotation": 200,
+        "setAttack": 309,
+        "receptionSetAttack": 154,
+        "blocked": 26,
+        "blockedPair": 26,
+        "serveZone": 200,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 390,
+        "rotationWarnings": 0,
+        "SERVE": 200,
+        "RECEPTION": 184,
+        "SET": 328,
+        "ATTACK": 331,
+        "BLOCK": 145,
+        "DIG": 211,
+        "FREEBALL": 36
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-01%20121720%20TAMIU-ENMU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-01",
+      "sha256": "f842ffc668c66f3fff4e0e6e9a03188342a9822d6ab80dc8fea2a788bb0d384f",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 191,
+        "rotation": 191,
+        "setAttack": 306,
+        "receptionSetAttack": 145,
+        "blocked": 16,
+        "blockedPair": 16,
+        "serveZone": 191,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 374,
+        "rotationWarnings": 0,
+        "SERVE": 191,
+        "RECEPTION": 173,
+        "SET": 350,
+        "ATTACK": 327,
+        "DIG": 219,
+        "BLOCK": 100,
+        "FREEBALL": 49
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-01%20136019%20APSU-SIUE%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-01",
+      "sha256": "fa56c752818cf66ba4eb788a8ddf0308287402719b525ce2c80335cd5f0e7f80",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 206,
+        "rotation": 206,
+        "setAttack": 331,
+        "receptionSetAttack": 165,
+        "blocked": 22,
+        "blockedPair": 22,
+        "serveZone": 206,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 402,
+        "rotationWarnings": 0,
+        "SERVE": 206,
+        "RECEPTION": 195,
+        "SET": 370,
+        "ATTACK": 342,
+        "BLOCK": 125,
+        "DIG": 216,
+        "FREEBALL": 48
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-02%20103578%20UW-USC%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-02",
+      "sha256": "c48421f97ddf64e9a3aeb3c84536326d047f116e0713807fc27999e95d43e2e6",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 206,
+        "rotation": 206,
+        "setAttack": 307,
+        "receptionSetAttack": 157,
+        "blocked": 25,
+        "blockedPair": 25,
+        "serveZone": 206,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 402,
+        "rotationWarnings": 0,
+        "SERVE": 206,
+        "RECEPTION": 189,
+        "SET": 321,
+        "ATTACK": 317,
+        "DIG": 203,
+        "BLOCK": 122,
+        "FREEBALL": 31
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-02%20104158%20TEXAS-WVU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-02",
+      "sha256": "ae569c7d7d79ef61d6dc7758bef0627fd4d0afa2e5a7408f93054f085a65e14b",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 128,
+        "rotation": 128,
+        "setAttack": 180,
+        "receptionSetAttack": 91,
+        "blocked": 9,
+        "blockedPair": 9,
+        "serveZone": 128,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 250,
+        "rotationWarnings": 0,
+        "SERVE": 128,
+        "RECEPTION": 110,
+        "SET": 189,
+        "ATTACK": 191,
+        "BLOCK": 57,
+        "DIG": 112,
+        "FREEBALL": 26
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-02%20108329%20UNL-RU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-02",
+      "sha256": "1f121312e4250c171ab444b578951c42dd9874fda543db2472f96c134ca48acd",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 115,
+        "rotation": 115,
+        "setAttack": 182,
+        "receptionSetAttack": 90,
+        "blocked": 8,
+        "blockedPair": 8,
+        "serveZone": 115,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 224,
+        "rotationWarnings": 0,
+        "SERVE": 115,
+        "RECEPTION": 108,
+        "SET": 190,
+        "ATTACK": 195,
+        "BLOCK": 74,
+        "DIG": 117,
+        "FREEBALL": 14
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-02%20114177%20TAMIU-WTAMU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-02",
+      "sha256": "883ca988405bb8949be29d835355d7dc730bfe5bf0b6b8a642481675028eed29",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 136,
+        "rotation": 136,
+        "setAttack": 228,
+        "receptionSetAttack": 103,
+        "blocked": 9,
+        "blockedPair": 9,
+        "serveZone": 136,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 266,
+        "rotationWarnings": 0,
+        "SERVE": 136,
+        "RECEPTION": 125,
+        "SET": 244,
+        "ATTACK": 239,
+        "DIG": 157,
+        "BLOCK": 65,
+        "FREEBALL": 25
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-02%20118781%20IUPUI-MILW%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-02",
+      "sha256": "0a403f0f6c592031eff966612bace3096a447ed8e02469badbfd7cc45759889d",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 188,
+        "rotation": 188,
+        "setAttack": 310,
+        "receptionSetAttack": 145,
+        "blocked": 15,
+        "blockedPair": 15,
+        "serveZone": 188,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 368,
+        "rotationWarnings": 0,
+        "SERVE": 188,
+        "RECEPTION": 173,
+        "SET": 318,
+        "ATTACK": 322,
+        "DIG": 217,
+        "BLOCK": 116,
+        "FREEBALL": 28
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-02%20136020%20APSU-EIU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-02",
+      "sha256": "3dd522f69dd2db0394aa44f50e1a582b5c0b65a16033e9911bd8fe8dfeb1ed2e",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 181,
+        "rotation": 181,
+        "setAttack": 268,
+        "receptionSetAttack": 127,
+        "blocked": 13,
+        "blockedPair": 13,
+        "serveZone": 181,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 354,
+        "rotationWarnings": 0,
+        "SERVE": 181,
+        "RECEPTION": 165,
+        "SET": 287,
+        "ATTACK": 277,
+        "BLOCK": 90,
+        "DIG": 187,
+        "FREEBALL": 30
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-03%20103579%20UW-UCLA%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-03",
+      "sha256": "f9b1ab8b03b19085e3b4feb8d3d4bcf90788f9b8c17fb13401d89b923fdc6b48",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "excluded": "invalid completed set 4"
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-03%20106777%20STAN-ORE%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-03",
+      "sha256": "946c899f761597458353bc1590465f5c04b1f4b6b9263dd2186041f4a6498fca",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 134,
+        "rotation": 134,
+        "setAttack": 194,
+        "receptionSetAttack": 105,
+        "blocked": 17,
+        "blockedPair": 17,
+        "serveZone": 134,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 262,
+        "rotationWarnings": 0,
+        "SERVE": 134,
+        "RECEPTION": 124,
+        "SET": 203,
+        "ATTACK": 203,
+        "DIG": 121,
+        "BLOCK": 74,
+        "FREEBALL": 18
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-03%20108332%20UNL-PSU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-03",
+      "sha256": "110a8583b6f7ba1658e6978399d32fc3b46326310c0433aebe396a42ea4cd758",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 206,
+        "rotation": 206,
+        "setAttack": 338,
+        "receptionSetAttack": 174,
+        "blocked": 24,
+        "blockedPair": 24,
+        "serveZone": 206,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 402,
+        "rotationWarnings": 0,
+        "SERVE": 206,
+        "RECEPTION": 184,
+        "SET": 352,
+        "ATTACK": 355,
+        "DIG": 227,
+        "BLOCK": 121,
+        "FREEBALL": 22
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-03%20109703%20PITT-DUKE%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-03",
+      "sha256": "716f358e2620d3403be25b3c2829357bf875dd1c02dc83458a782eb7dc96fd9f",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 138,
+        "rotation": 138,
+        "setAttack": 211,
+        "receptionSetAttack": 117,
+        "blocked": 21,
+        "blockedPair": 21,
+        "serveZone": 138,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 270,
+        "rotationWarnings": 0,
+        "SERVE": 138,
+        "RECEPTION": 127,
+        "SET": 218,
+        "ATTACK": 216,
+        "BLOCK": 80,
+        "DIG": 139,
+        "FREEBALL": 16
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-03%20135811%20BAY-ISU%28VM%29%20%2814%29.dvw",
+    "audit": {
+      "date": "2019-11-03",
+      "sha256": "7aae639c89fe76a0ecfb85053772abe26fb0c2cef17eb144897c2da29206353e",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 139,
+        "rotation": 139,
+        "setAttack": 200,
+        "receptionSetAttack": 108,
+        "blocked": 12,
+        "blockedPair": 12,
+        "serveZone": 139,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 272,
+        "rotationWarnings": 0,
+        "SERVE": 139,
+        "RECEPTION": 125,
+        "SET": 206,
+        "ATTACK": 210,
+        "DIG": 127,
+        "BLOCK": 82,
+        "FREEBALL": 16
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-07%20108339%20UNL-NU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-07",
+      "sha256": "b13d6614f1d46345fa99694cf969a57336a6116e66b21d1ce573ecd0b87bdbfd",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 118,
+        "rotation": 118,
+        "setAttack": 181,
+        "receptionSetAttack": 98,
+        "blocked": 24,
+        "blockedPair": 24,
+        "serveZone": 118,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 230,
+        "rotationWarnings": 0,
+        "SERVE": 118,
+        "RECEPTION": 107,
+        "SET": 183,
+        "ATTACK": 188,
+        "BLOCK": 68,
+        "DIG": 105,
+        "FREEBALL": 15
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-08%20137198%20EKU-JSU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-08",
+      "sha256": "bb176f3b33855f4d5a1fb3eace5a0ce19a21420806d3fe51d144bf6c2c10b59d",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "excluded": "invalid completed set 3"
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-09%20109706%20PITT-GT%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-09",
+      "sha256": "c1e2f482747578abe8f6e4ae65e622ad3bb0661c299b61baa1a558a09c6288f3",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 206,
+        "rotation": 206,
+        "setAttack": 323,
+        "receptionSetAttack": 170,
+        "blocked": 19,
+        "blockedPair": 19,
+        "serveZone": 206,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 402,
+        "rotationWarnings": 0,
+        "SERVE": 206,
+        "RECEPTION": 184,
+        "SET": 331,
+        "ATTACK": 339,
+        "DIG": 214,
+        "BLOCK": 116,
+        "FREEBALL": 17
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-09%20137297%20EKU-TTU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-09",
+      "sha256": "9b8bdbdffbf00fbb9c41e1692daccf18197f4b64bd88d68f8366de855d5fad05",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "excluded": "invalid completed set 1"
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-10%20109711%20PITT-CLEM%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-10",
+      "sha256": "a65b406e3b3a25846533e1c8419c99d13d51fd603c2a9afdfe019eda571c02e1",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 176,
+        "rotation": 176,
+        "setAttack": 262,
+        "receptionSetAttack": 141,
+        "blocked": 30,
+        "blockedPair": 30,
+        "serveZone": 176,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 344,
+        "rotationWarnings": 0,
+        "SERVE": 176,
+        "RECEPTION": 159,
+        "FREEBALL": 26,
+        "SET": 281,
+        "ATTACK": 273,
+        "BLOCK": 116,
+        "DIG": 166
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-10%20118779%20IUPUI-UWGB%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-10",
+      "sha256": "967146d426d85575ec01064e47a9ed8bae67392a8e9c07da3f9232cb8eda5d87",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 135,
+        "rotation": 135,
+        "setAttack": 215,
+        "receptionSetAttack": 101,
+        "blocked": 9,
+        "blockedPair": 9,
+        "serveZone": 135,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 264,
+        "rotationWarnings": 0,
+        "SERVE": 135,
+        "RECEPTION": 124,
+        "SET": 232,
+        "ATTACK": 231,
+        "DIG": 148,
+        "BLOCK": 93,
+        "FREEBALL": 17
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-13%20137945%20EKU-MORE%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-13",
+      "sha256": "8ce5fbb69b18e0910fb5f8cc7e40f1ed05e2b7dd80ee0a876b1ac95f7e585efa",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 132,
+        "rotation": 132,
+        "setAttack": 230,
+        "receptionSetAttack": 114,
+        "blocked": 13,
+        "blockedPair": 13,
+        "serveZone": 132,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 258,
+        "rotationWarnings": 0,
+        "SERVE": 132,
+        "RECEPTION": 126,
+        "SET": 237,
+        "ATTACK": 241,
+        "BLOCK": 102,
+        "DIG": 160,
+        "FREEBALL": 19
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-14%20104159%20TEXAS-KSU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-14",
+      "sha256": "375b02f21d10105c048cf2ba9b4d0dda47476354b9cf6c1a5d83ad56239c4604",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 126,
+        "rotation": 126,
+        "setAttack": 193,
+        "receptionSetAttack": 91,
+        "blocked": 17,
+        "blockedPair": 17,
+        "serveZone": 126,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 246,
+        "rotationWarnings": 0,
+        "SERVE": 126,
+        "RECEPTION": 109,
+        "SET": 202,
+        "ATTACK": 212,
+        "DIG": 136,
+        "BLOCK": 103,
+        "FREEBALL": 21
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-14%20137312%20BAY-KU%28VM%29%20%2813%29.dvw",
+    "audit": {
+      "date": "2019-11-14",
+      "sha256": "67160e162f31f9ee04e796a28caf34a22028ccb98c9ea6d38b188ba7ecc7babf",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 137,
+        "rotation": 137,
+        "setAttack": 202,
+        "receptionSetAttack": 104,
+        "blocked": 11,
+        "blockedPair": 11,
+        "serveZone": 137,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 268,
+        "rotationWarnings": 0,
+        "SERVE": 137,
+        "RECEPTION": 132,
+        "SET": 213,
+        "ATTACK": 216,
+        "BLOCK": 83,
+        "DIG": 132,
+        "FREEBALL": 16
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-15%20138188%20TAMIU-SEU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-15",
+      "sha256": "4e3df39416fea1cf44971cf4044d98c072d19e6159414fb55244b6524ae5a6fe",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 167,
+        "rotation": 167,
+        "setAttack": 282,
+        "receptionSetAttack": 125,
+        "blocked": 17,
+        "blockedPair": 17,
+        "serveZone": 167,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 326,
+        "rotationWarnings": 0,
+        "SERVE": 167,
+        "RECEPTION": 151,
+        "SET": 296,
+        "ATTACK": 294,
+        "BLOCK": 118,
+        "DIG": 200,
+        "FREEBALL": 28
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-16%20103600%20UW-COL%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-16",
+      "sha256": "6cd4c7212f14be1ff052c130f04f4b4a255f8d3994d90fa0165f9cfe20d69bdf",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "excluded": "invalid completed set 4"
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-16%20106778%20STAN-USC%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-16",
+      "sha256": "0290d85f6a69cf33fe539a065d9e53dc5ffd6337bbc65d6fa1f2b9fec7bb5a38",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 171,
+        "rotation": 171,
+        "setAttack": 260,
+        "receptionSetAttack": 136,
+        "blocked": 21,
+        "blockedPair": 21,
+        "serveZone": 171,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 334,
+        "rotationWarnings": 0,
+        "SERVE": 171,
+        "RECEPTION": 156,
+        "SET": 264,
+        "ATTACK": 277,
+        "DIG": 162,
+        "BLOCK": 131,
+        "FREEBALL": 21
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-16%20106918%20UL-CUSE%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-16",
+      "sha256": "acea83db2c665594fc9bc5c78208c889fa525359ac3f3bb9dabfa8cd4696964b",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 124,
+        "rotation": 124,
+        "setAttack": 176,
+        "receptionSetAttack": 96,
+        "blocked": 8,
+        "blockedPair": 8,
+        "serveZone": 124,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 242,
+        "rotationWarnings": 0,
+        "SERVE": 124,
+        "RECEPTION": 110,
+        "SET": 189,
+        "ATTACK": 185,
+        "DIG": 108,
+        "BLOCK": 54,
+        "FREEBALL": 17
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-16%20121722%20TAMIU-SMUT%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-16",
+      "sha256": "2c9d64c39bd05722825803eba29f81c4bae16c432960c2eb545fa549879b4221",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 198,
+        "rotation": 198,
+        "setAttack": 321,
+        "receptionSetAttack": 147,
+        "blocked": 12,
+        "blockedPair": 12,
+        "serveZone": 198,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 386,
+        "rotationWarnings": 0,
+        "SERVE": 198,
+        "RECEPTION": 172,
+        "SET": 346,
+        "ATTACK": 336,
+        "BLOCK": 115,
+        "DIG": 243,
+        "FREEBALL": 25
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-16%20138176%20APSU-EKU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-16",
+      "sha256": "e7ca478b2d94713a24b90e5d1e0cc4646fd67103b2c7edd8cec785d1dabe50b4",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 121,
+        "rotation": 121,
+        "setAttack": 202,
+        "receptionSetAttack": 94,
+        "blocked": 9,
+        "blockedPair": 9,
+        "serveZone": 121,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 236,
+        "rotationWarnings": 0,
+        "SERVE": 121,
+        "RECEPTION": 116,
+        "SET": 223,
+        "FREEBALL": 21,
+        "ATTACK": 214,
+        "BLOCK": 65,
+        "DIG": 140
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-17%20103580%20UW-UofU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-17",
+      "sha256": "9b1891bcf6fd28539364b3f2e6fef3b9d0e8296ff452abf80b767961ce77dc5b",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 210,
+        "rotation": 210,
+        "setAttack": 289,
+        "receptionSetAttack": 163,
+        "blocked": 24,
+        "blockedPair": 24,
+        "serveZone": 210,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 410,
+        "rotationWarnings": 0,
+        "SERVE": 210,
+        "RECEPTION": 193,
+        "SET": 295,
+        "ATTACK": 319,
+        "DIG": 191,
+        "BLOCK": 116,
+        "FREEBALL": 25
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-17%20104160%20TEXAS-TCU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-17",
+      "sha256": "ac5182db4a4ec5dab465f0f044157b7dcc8b87edb585bf2e1b975e4bed830830",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 133,
+        "rotation": 133,
+        "setAttack": 163,
+        "receptionSetAttack": 92,
+        "blocked": 15,
+        "blockedPair": 15,
+        "serveZone": 133,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 260,
+        "rotationWarnings": 0,
+        "SERVE": 133,
+        "RECEPTION": 113,
+        "SET": 171,
+        "ATTACK": 172,
+        "DIG": 95,
+        "BLOCK": 53,
+        "FREEBALL": 11
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-17%20106779%20STAN-UCLA%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-17",
+      "sha256": "b8e86479fe55cfc29d14d2342a54e9a06955ccaa1b14ef8db1ba1804016c912b",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 131,
+        "rotation": 131,
+        "setAttack": 188,
+        "receptionSetAttack": 110,
+        "blocked": 18,
+        "blockedPair": 18,
+        "serveZone": 131,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 256,
+        "rotationWarnings": 0,
+        "SERVE": 131,
+        "RECEPTION": 124,
+        "SET": 195,
+        "ATTACK": 192,
+        "BLOCK": 83,
+        "DIG": 111,
+        "FREEBALL": 18
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-17%20108341%20UNL-IOWA%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-17",
+      "sha256": "b4fa365688a073f4f08949a2c5dd5dc2561593fe88f04432860e773ae9d749b6",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 209,
+        "rotation": 209,
+        "setAttack": 329,
+        "receptionSetAttack": 162,
+        "blocked": 19,
+        "blockedPair": 19,
+        "serveZone": 209,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 408,
+        "rotationWarnings": 0,
+        "SERVE": 209,
+        "RECEPTION": 192,
+        "SET": 343,
+        "ATTACK": 369,
+        "BLOCK": 139,
+        "DIG": 235,
+        "FREEBALL": 25
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-17%20109804%20WISC-MSU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-17",
+      "sha256": "c0b589aee6b8680ff68e0d49328f001271e37501e2d605e6fb87feb1484911cd",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 139,
+        "rotation": 139,
+        "setAttack": 204,
+        "receptionSetAttack": 107,
+        "blocked": 19,
+        "blockedPair": 19,
+        "serveZone": 139,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 272,
+        "rotationWarnings": 0,
+        "SERVE": 139,
+        "RECEPTION": 125,
+        "SET": 219,
+        "ATTACK": 214,
+        "DIG": 131,
+        "FREEBALL": 20,
+        "BLOCK": 82
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-21%20137313%20BAY-TEXAS%28VM%29%20%2812%29.dvw",
+    "audit": {
+      "date": "2019-11-21",
+      "sha256": "b856f4501f642c94bc3ab5e494b521ac1a157d0445f81371611ee24930750a2d",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 214,
+        "rotation": 214,
+        "setAttack": 336,
+        "receptionSetAttack": 176,
+        "blocked": 19,
+        "blockedPair": 19,
+        "serveZone": 214,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 418,
+        "rotationWarnings": 0,
+        "SERVE": 214,
+        "RECEPTION": 192,
+        "SET": 356,
+        "ATTACK": 357,
+        "BLOCK": 144,
+        "DIG": 227,
+        "FREEBALL": 33
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-22%20109712%20PITT-FSU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-22",
+      "sha256": "0122aab73acc2bf080d41e4b99decbc41dddd511121ef5b503f8339fd1f05c01",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 189,
+        "rotation": 189,
+        "setAttack": 334,
+        "receptionSetAttack": 161,
+        "blocked": 17,
+        "blockedPair": 17,
+        "serveZone": 189,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 370,
+        "rotationWarnings": 0,
+        "SERVE": 189,
+        "RECEPTION": 176,
+        "SET": 354,
+        "ATTACK": 343,
+        "DIG": 223,
+        "BLOCK": 125,
+        "FREEBALL": 25
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-23%20106923%20UL-ND%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-23",
+      "sha256": "a793e437f1420b48d91c1243f39205c220215ea056330c6d2d168627346882f9",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 129,
+        "rotation": 129,
+        "setAttack": 186,
+        "receptionSetAttack": 110,
+        "blocked": 17,
+        "blockedPair": 17,
+        "serveZone": 129,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 252,
+        "rotationWarnings": 0,
+        "SERVE": 129,
+        "RECEPTION": 121,
+        "SET": 194,
+        "ATTACK": 193,
+        "DIG": 106,
+        "BLOCK": 64,
+        "FREEBALL": 20
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-23%20129824%20WISC-IOWA%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-23",
+      "sha256": "eb6e86328d0ebb3e8957fb4fac9cfd78dd727a2e04ea5cf4914246e19a0aa722",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 121,
+        "rotation": 121,
+        "setAttack": 189,
+        "receptionSetAttack": 97,
+        "blocked": 16,
+        "blockedPair": 16,
+        "serveZone": 121,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 236,
+        "rotationWarnings": 0,
+        "SERVE": 121,
+        "RECEPTION": 112,
+        "SET": 201,
+        "ATTACK": 195,
+        "DIG": 131,
+        "FREEBALL": 22,
+        "BLOCK": 75
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-24%20104161%20TEXAS-KU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-24",
+      "sha256": "3fffd39ce688153cb01b341dc79285e9e16d308244b0c8166b3c07ba592d43d6",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 175,
+        "rotation": 175,
+        "setAttack": 250,
+        "receptionSetAttack": 132,
+        "blocked": 22,
+        "blockedPair": 22,
+        "serveZone": 175,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 342,
+        "rotationWarnings": 0,
+        "SERVE": 175,
+        "RECEPTION": 158,
+        "SET": 269,
+        "ATTACK": 266,
+        "DIG": 159,
+        "FREEBALL": 38,
+        "BLOCK": 90
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-24%20106928%20UL-MIA%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-24",
+      "sha256": "02e151a3e20ffd76c8d514a0ee53d443c0e89fbc94034b0532cf90cf48c3b788",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 134,
+        "rotation": 134,
+        "setAttack": 195,
+        "receptionSetAttack": 114,
+        "blocked": 14,
+        "blockedPair": 14,
+        "serveZone": 134,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 262,
+        "rotationWarnings": 0,
+        "SERVE": 134,
+        "RECEPTION": 121,
+        "SET": 205,
+        "ATTACK": 200,
+        "DIG": 121,
+        "BLOCK": 71,
+        "FREEBALL": 17
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-24%20109805%20WISC-UNL%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-24",
+      "sha256": "e98dfc00b5e145eb249690772c153c0cc3771aa47ea070f012d012f0198810b3",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 137,
+        "rotation": 137,
+        "setAttack": 219,
+        "receptionSetAttack": 112,
+        "blocked": 13,
+        "blockedPair": 13,
+        "serveZone": 136,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 268,
+        "rotationWarnings": 0,
+        "SERVE": 137,
+        "RECEPTION": 125,
+        "SET": 230,
+        "ATTACK": 227,
+        "BLOCK": 102,
+        "DIG": 139,
+        "FREEBALL": 20
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-27%20103601%20UW-CAL%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-27",
+      "sha256": "33ca90408fcea89a7b51284b294e7f78a6e472377a1ea5ad7c63821911e61e8c",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 210,
+        "rotation": 210,
+        "setAttack": 327,
+        "receptionSetAttack": 173,
+        "blocked": 20,
+        "blockedPair": 20,
+        "serveZone": 210,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 410,
+        "rotationWarnings": 0,
+        "SERVE": 210,
+        "RECEPTION": 195,
+        "SET": 357,
+        "ATTACK": 349,
+        "DIG": 209,
+        "BLOCK": 94,
+        "FREEBALL": 41
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-27%20109715%20PITT-UL%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-27",
+      "sha256": "d138db2b982d01261f234e3bbdfd01baebd9be82ab6f4dfb8286155b2bb3c97c",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 166,
+        "rotation": 166,
+        "setAttack": 278,
+        "receptionSetAttack": 147,
+        "blocked": 29,
+        "blockedPair": 29,
+        "serveZone": 166,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 324,
+        "rotationWarnings": 0,
+        "SERVE": 166,
+        "RECEPTION": 159,
+        "SET": 281,
+        "ATTACK": 286,
+        "DIG": 181,
+        "BLOCK": 106,
+        "FREEBALL": 12
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-29%20106780%20STAN-CAL%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-29",
+      "sha256": "c50cde7166b43389d4634b6862f9a98c9a7ad58807b8a9df7a082a64bc36d9bf",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 176,
+        "rotation": 176,
+        "setAttack": 295,
+        "receptionSetAttack": 148,
+        "blocked": 22,
+        "blockedPair": 22,
+        "serveZone": 176,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 344,
+        "rotationWarnings": 0,
+        "SERVE": 176,
+        "RECEPTION": 165,
+        "SET": 313,
+        "ATTACK": 311,
+        "DIG": 199,
+        "BLOCK": 96,
+        "FREEBALL": 33
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-29%20139393%20MARQ-VILL%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-29",
+      "sha256": "a729dce553acd50ae602bdb4cc2e822e9100fc1e08ddafcb147dcb1ccec3d83b",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 134,
+        "rotation": 134,
+        "setAttack": 183,
+        "receptionSetAttack": 108,
+        "blocked": 15,
+        "blockedPair": 15,
+        "serveZone": 134,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 262,
+        "rotationWarnings": 0,
+        "SERVE": 134,
+        "RECEPTION": 120,
+        "SET": 192,
+        "ATTACK": 200,
+        "DIG": 128,
+        "BLOCK": 90,
+        "FREEBALL": 19
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-30%20108342%20UNL-UMD%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-30",
+      "sha256": "ce45ed9c72c5da49204717adc222dd45b8532df6f37bded4bca2e5313ff4a798",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 128,
+        "rotation": 128,
+        "setAttack": 170,
+        "receptionSetAttack": 91,
+        "blocked": 13,
+        "blockedPair": 13,
+        "serveZone": 128,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 250,
+        "rotationWarnings": 0,
+        "SERVE": 128,
+        "RECEPTION": 110,
+        "SET": 181,
+        "ATTACK": 176,
+        "DIG": 96,
+        "BLOCK": 79,
+        "FREEBALL": 18
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-30%20137315%20BAY-TCU%28VM%29%20%2814%29.dvw",
+    "audit": {
+      "date": "2019-11-30",
+      "sha256": "c9fec309ee0e5951bc88e157291a8b507eeca89bc8b9f555f6012cfc364aebcc",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 126,
+        "rotation": 126,
+        "setAttack": 199,
+        "receptionSetAttack": 106,
+        "blocked": 20,
+        "blockedPair": 20,
+        "serveZone": 126,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 246,
+        "rotationWarnings": 0,
+        "SERVE": 126,
+        "RECEPTION": 120,
+        "SET": 206,
+        "ATTACK": 209,
+        "FREEBALL": 18,
+        "BLOCK": 73,
+        "DIG": 123
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-11-30%20139726%20MARQ-SJ%28VM%29.dvw",
+    "audit": {
+      "date": "2019-11-30",
+      "sha256": "ccd1e724d7a8bc00bb7dfe647002d6bec4c57eae7a91873a04c72978c2b93249",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 181,
+        "rotation": 181,
+        "setAttack": 271,
+        "receptionSetAttack": 141,
+        "blocked": 22,
+        "blockedPair": 22,
+        "serveZone": 180,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 354,
+        "rotationWarnings": 0,
+        "SERVE": 181,
+        "RECEPTION": 162,
+        "SET": 285,
+        "ATTACK": 277,
+        "DIG": 166,
+        "BLOCK": 134,
+        "FREEBALL": 37
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-12-01%20103602%20UW-WSU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-12-01",
+      "sha256": "0093c34c79a5f146f6e177b3f325902e2fe65fc1d0bc0c6548b0a672a99e06ef",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 207,
+        "rotation": 207,
+        "setAttack": 319,
+        "receptionSetAttack": 170,
+        "blocked": 33,
+        "blockedPair": 33,
+        "serveZone": 207,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 404,
+        "rotationWarnings": 0,
+        "SERVE": 207,
+        "RECEPTION": 190,
+        "SET": 330,
+        "ATTACK": 339,
+        "DIG": 210,
+        "BLOCK": 134,
+        "FREEBALL": 19
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-12-01%20108344%20UNL-OSU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-12-01",
+      "sha256": "91a4633b4b1b0a6a0522290e90dd63050767cb5ceb742619b822f58277d9bd31",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 125,
+        "rotation": 125,
+        "setAttack": 205,
+        "receptionSetAttack": 100,
+        "blocked": 17,
+        "blockedPair": 17,
+        "serveZone": 123,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 244,
+        "rotationWarnings": 0,
+        "SERVE": 125,
+        "RECEPTION": 113,
+        "SET": 214,
+        "ATTACK": 225,
+        "BLOCK": 99,
+        "DIG": 139,
+        "FREEBALL": 19
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-12-05%20140244%20UL-SAM%28VM%29.dvw",
+    "audit": {
+      "date": "2019-12-05",
+      "sha256": "001173b8016f862b95d9b27b4c8a2ea75f1ace98a76a7c97238bb0cfb90595b9",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 130,
+        "rotation": 130,
+        "setAttack": 197,
+        "receptionSetAttack": 103,
+        "blocked": 9,
+        "blockedPair": 9,
+        "serveZone": 129,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 254,
+        "rotationWarnings": 0,
+        "SERVE": 130,
+        "RECEPTION": 123,
+        "SET": 210,
+        "ATTACK": 203,
+        "BLOCK": 67,
+        "DIG": 118,
+        "FREEBALL": 20
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-12-06%20139796%20MARQ-UD%28VM%29.dvw",
+    "audit": {
+      "date": "2019-12-06",
+      "sha256": "a11164f5a580e1ee2dc9ba0a5195ffd026ef1315a38a603d7e3ca960bf97aaf0",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 139,
+        "rotation": 139,
+        "setAttack": 208,
+        "receptionSetAttack": 113,
+        "blocked": 15,
+        "blockedPair": 15,
+        "serveZone": 139,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 272,
+        "rotationWarnings": 0,
+        "SERVE": 139,
+        "RECEPTION": 127,
+        "SET": 217,
+        "ATTACK": 220,
+        "DIG": 137,
+        "FREEBALL": 20,
+        "BLOCK": 67
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-12-06%20140246%20TEXAS-ALB%28VM%29.dvw",
+    "audit": {
+      "date": "2019-12-06",
+      "sha256": "b3f2da7dd073689d28acfa4abafb6bffe957fad04954e80dfd38d84b8d55bf25",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 115,
+        "rotation": 115,
+        "setAttack": 133,
+        "receptionSetAttack": 81,
+        "blocked": 12,
+        "blockedPair": 12,
+        "serveZone": 113,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 224,
+        "rotationWarnings": 0,
+        "SERVE": 115,
+        "RECEPTION": 97,
+        "SET": 136,
+        "ATTACK": 143,
+        "BLOCK": 49,
+        "DIG": 77,
+        "FREEBALL": 13
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-12-07%20139847%20STAN-UD%28VM%29.dvw",
+    "audit": {
+      "date": "2019-12-07",
+      "sha256": "aec27eb89bcae1e79fcd760594cec8fc61e85532586b2d70269f8a0305ad68ea",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 121,
+        "rotation": 121,
+        "setAttack": 190,
+        "receptionSetAttack": 98,
+        "blocked": 17,
+        "blockedPair": 17,
+        "serveZone": 121,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 236,
+        "rotationWarnings": 0,
+        "SERVE": 121,
+        "RECEPTION": 112,
+        "SET": 193,
+        "ATTACK": 199,
+        "DIG": 128,
+        "BLOCK": 77,
+        "FREEBALL": 5
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-12-07%20139864%20UW-WU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-12-07",
+      "sha256": "ceed79a7fd72659e8c0dba48e1907a1d00ac206b585df13ba69c866a8b302ddd",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 118,
+        "rotation": 118,
+        "setAttack": 175,
+        "receptionSetAttack": 87,
+        "blocked": 14,
+        "blockedPair": 14,
+        "serveZone": 118,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 230,
+        "rotationWarnings": 0,
+        "SERVE": 118,
+        "RECEPTION": 105,
+        "SET": 190,
+        "ATTACK": 185,
+        "BLOCK": 76,
+        "DIG": 118,
+        "FREEBALL": 18
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-12-07%20139994%20UNL-BSU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-12-07",
+      "sha256": "2f1b4b72a2400bffad78eab882509586b4f0db43155af3ed62f089d86acef10b",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 116,
+        "rotation": 116,
+        "setAttack": 174,
+        "receptionSetAttack": 94,
+        "blocked": 9,
+        "blockedPair": 9,
+        "serveZone": 116,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 226,
+        "rotationWarnings": 0,
+        "SERVE": 116,
+        "RECEPTION": 107,
+        "SET": 184,
+        "ATTACK": 183,
+        "BLOCK": 80,
+        "DIG": 104,
+        "FREEBALL": 14
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-12-07%20140118%20PITT-HOW%28VM%29.dvw",
+    "audit": {
+      "date": "2019-12-07",
+      "sha256": "e5d702df7303cc26e35416c4bf6c658ed6e0bdf452054f5ade69e66318295fae",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 119,
+        "rotation": 119,
+        "setAttack": 154,
+        "receptionSetAttack": 89,
+        "blocked": 17,
+        "blockedPair": 17,
+        "serveZone": 119,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 232,
+        "rotationWarnings": 0,
+        "SERVE": 119,
+        "RECEPTION": 103,
+        "SET": 163,
+        "ATTACK": 159,
+        "DIG": 92,
+        "BLOCK": 81,
+        "FREEBALL": 13
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-12-07%20140138%20BAY-SHU%28VM%29%20%2814%29.dvw",
+    "audit": {
+      "date": "2019-12-07",
+      "sha256": "bcc9df099a47da9290888e57435b857d3b5b79dfd2fe957236462a57992b655e",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 121,
+        "rotation": 121,
+        "setAttack": 182,
+        "receptionSetAttack": 100,
+        "blocked": 15,
+        "blockedPair": 15,
+        "serveZone": 121,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 236,
+        "rotationWarnings": 0,
+        "SERVE": 121,
+        "RECEPTION": 112,
+        "SET": 193,
+        "ATTACK": 186,
+        "BLOCK": 67,
+        "DIG": 101,
+        "FREEBALL": 15
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-12-07%20140249%20TEXAS-UCSB%28VM%29.dvw",
+    "audit": {
+      "date": "2019-12-07",
+      "sha256": "b3df1264dd0eb8174a24d59736b8a725078304bba40e549eba7e800f254cdc7c",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 202,
+        "rotation": 202,
+        "setAttack": 305,
+        "receptionSetAttack": 162,
+        "blocked": 18,
+        "blockedPair": 18,
+        "serveZone": 202,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 394,
+        "rotationWarnings": 0,
+        "SERVE": 202,
+        "RECEPTION": 186,
+        "SET": 322,
+        "ATTACK": 315,
+        "BLOCK": 99,
+        "DIG": 182,
+        "FREEBALL": 34
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-12-07%20140270%20WISC-ILLST%28VM%29.dvw",
+    "audit": {
+      "date": "2019-12-07",
+      "sha256": "48853b660deae4d970fa3a5975c44651d476a9d074822a73a363cd5b356dbc07",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 127,
+        "rotation": 127,
+        "setAttack": 212,
+        "receptionSetAttack": 105,
+        "blocked": 15,
+        "blockedPair": 15,
+        "serveZone": 127,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 248,
+        "rotationWarnings": 0,
+        "SERVE": 127,
+        "RECEPTION": 121,
+        "SET": 219,
+        "ATTACK": 220,
+        "BLOCK": 91,
+        "DIG": 135,
+        "FREEBALL": 30
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-12-08%20139997%20UNL-UM%28VM%29.dvw",
+    "audit": {
+      "date": "2019-12-08",
+      "sha256": "2af7cf9d5557cace1ed43118fb4e5881b3548e49971495bf8111f1da9fd136d9",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 194,
+        "rotation": 194,
+        "setAttack": 262,
+        "receptionSetAttack": 150,
+        "blocked": 19,
+        "blockedPair": 19,
+        "serveZone": 194,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 380,
+        "rotationWarnings": 0,
+        "SERVE": 194,
+        "RECEPTION": 177,
+        "SET": 271,
+        "ATTACK": 292,
+        "BLOCK": 93,
+        "DIG": 172,
+        "FREEBALL": 20
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-12-08%20140297%20WISC-UCLA%28VM%29.dvw",
+    "audit": {
+      "date": "2019-12-08",
+      "sha256": "56ecbfab9108dff49f6ed546ba3cd48baa8dd3c2e02bcfcfb70212c7db9dab5a",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 128,
+        "rotation": 128,
+        "setAttack": 193,
+        "receptionSetAttack": 106,
+        "blocked": 16,
+        "blockedPair": 16,
+        "serveZone": 128,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 250,
+        "rotationWarnings": 0,
+        "SERVE": 128,
+        "RECEPTION": 119,
+        "SET": 201,
+        "ATTACK": 202,
+        "DIG": 124,
+        "FREEBALL": 13,
+        "BLOCK": 107
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-12-08%20140301%20PITT-CINCI%28VM%29.dvw",
+    "audit": {
+      "date": "2019-12-08",
+      "sha256": "2290cddcf369e614e16ef3f095abea6e09bba3d7318f821d1805af6df210079c",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 211,
+        "rotation": 211,
+        "setAttack": 293,
+        "receptionSetAttack": 169,
+        "blocked": 18,
+        "blockedPair": 18,
+        "serveZone": 211,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 412,
+        "rotationWarnings": 0,
+        "SERVE": 211,
+        "RECEPTION": 194,
+        "SET": 312,
+        "ATTACK": 304,
+        "DIG": 181,
+        "FREEBALL": 25,
+        "BLOCK": 106
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-12-08%20140312%20STAN-CPOLY%28VM%29.dvw",
+    "audit": {
+      "date": "2019-12-08",
+      "sha256": "6dd53822279263904284f27d8e4cbc73ff6fe3581d41bb0a5a8d5eaf7c9cf56e",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 121,
+        "rotation": 121,
+        "setAttack": 190,
+        "receptionSetAttack": 100,
+        "blocked": 13,
+        "blockedPair": 13,
+        "serveZone": 121,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 236,
+        "rotationWarnings": 0,
+        "SERVE": 121,
+        "RECEPTION": 110,
+        "SET": 195,
+        "ATTACK": 202,
+        "BLOCK": 93,
+        "DIG": 127,
+        "FREEBALL": 12
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-12-08%20140315%20BAY-USC%28VM%29%20%2816%29.dvw",
+    "audit": {
+      "date": "2019-12-08",
+      "sha256": "d6d1884256e231bea1786e9c3a2cb84406cc00fee6a598a07bfd49f137babe11",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 137,
+        "rotation": 137,
+        "setAttack": 175,
+        "receptionSetAttack": 104,
+        "blocked": 13,
+        "blockedPair": 13,
+        "serveZone": 137,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 268,
+        "rotationWarnings": 0,
+        "SERVE": 137,
+        "RECEPTION": 125,
+        "SET": 184,
+        "ATTACK": 191,
+        "BLOCK": 63,
+        "FREEBALL": 12,
+        "DIG": 105
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-12-08%20140316%20UW-USC%28VM%29.dvw",
+    "audit": {
+      "date": "2019-12-08",
+      "sha256": "a62385c1d4fb162fb96064d55b06cf1958ca13c0778572f70d345dee4e365c3b",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 131,
+        "rotation": 131,
+        "setAttack": 179,
+        "receptionSetAttack": 102,
+        "blocked": 13,
+        "blockedPair": 13,
+        "serveZone": 131,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 256,
+        "rotationWarnings": 0,
+        "SERVE": 131,
+        "RECEPTION": 120,
+        "SET": 188,
+        "ATTACK": 194,
+        "DIG": 117,
+        "BLOCK": 62,
+        "FREEBALL": 11
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-12-13%20140335%20TEXAS-UL%28VM%29.dvw",
+    "audit": {
+      "date": "2019-12-13",
+      "sha256": "41b7096f890517710b19b220e0097a9ab60dad760e9b3ac8a40f39f04fbe1cd6",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 206,
+        "rotation": 206,
+        "setAttack": 285,
+        "receptionSetAttack": 155,
+        "blocked": 24,
+        "blockedPair": 24,
+        "serveZone": 205,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 402,
+        "rotationWarnings": 0,
+        "SERVE": 206,
+        "RECEPTION": 184,
+        "SET": 302,
+        "ATTACK": 303,
+        "BLOCK": 140,
+        "DIG": 174,
+        "FREEBALL": 27
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-12-13%20140383%20BAY-PURD%28VM%29%20%2813%29.dvw",
+    "audit": {
+      "date": "2019-12-13",
+      "sha256": "084feb685f4360d619f4c70bfd6b31686b9eec70c2c1b06ffcd5b4c010f334e7",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 167,
+        "rotation": 167,
+        "setAttack": 225,
+        "receptionSetAttack": 133,
+        "blocked": 18,
+        "blockedPair": 18,
+        "serveZone": 167,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 326,
+        "rotationWarnings": 0,
+        "SERVE": 167,
+        "RECEPTION": 158,
+        "SET": 242,
+        "ATTACK": 246,
+        "BLOCK": 91,
+        "DIG": 142,
+        "FREEBALL": 21
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-12-13%20140384%20UW-UK%28VM%29.dvw",
+    "audit": {
+      "date": "2019-12-13",
+      "sha256": "22fed9cddc2caa98d67cfa0111c04bd1f2ff07d46af8d2411eaa18e3f86444f5",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 178,
+        "rotation": 178,
+        "setAttack": 250,
+        "receptionSetAttack": 136,
+        "blocked": 20,
+        "blockedPair": 20,
+        "serveZone": 178,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 348,
+        "rotationWarnings": 0,
+        "SERVE": 178,
+        "RECEPTION": 162,
+        "SET": 256,
+        "ATTACK": 264,
+        "BLOCK": 90,
+        "DIG": 153,
+        "FREEBALL": 14
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-12-13%20140601%20UNL-UH%28VM%29.dvw",
+    "audit": {
+      "date": "2019-12-13",
+      "sha256": "1417f10b8008d6d0881ae74cd391dcca54fc0af5efcbac3c21d19a81937d35b9",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 147,
+        "rotation": 147,
+        "setAttack": 227,
+        "receptionSetAttack": 118,
+        "blocked": 16,
+        "blockedPair": 16,
+        "serveZone": 147,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 288,
+        "rotationWarnings": 0,
+        "SERVE": 147,
+        "RECEPTION": 136,
+        "SET": 245,
+        "ATTACK": 234,
+        "DIG": 148,
+        "FREEBALL": 21,
+        "BLOCK": 93
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-12-13%20140603%20WISC-TAMU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-12-13",
+      "sha256": "e36b9add5bbc24e54262bb204d82f8521690f2b43391a8e0fc7a1c5ca2e50cd3",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 135,
+        "rotation": 135,
+        "setAttack": 206,
+        "receptionSetAttack": 111,
+        "blocked": 10,
+        "blockedPair": 10,
+        "serveZone": 135,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 264,
+        "rotationWarnings": 0,
+        "SERVE": 135,
+        "RECEPTION": 123,
+        "SET": 212,
+        "ATTACK": 212,
+        "BLOCK": 72,
+        "DIG": 125,
+        "FREEBALL": 18
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-12-14%20140664%20STAN-UofU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-12-14",
+      "sha256": "e98426cd95709a1ede2696bacd8dccc7eade1bcc85d35d13f5ede0fe058f86da",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 184,
+        "rotation": 184,
+        "setAttack": 303,
+        "receptionSetAttack": 152,
+        "blocked": 28,
+        "blockedPair": 28,
+        "serveZone": 184,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 358,
+        "rotationWarnings": 0,
+        "SERVE": 184,
+        "RECEPTION": 170,
+        "ATTACK": 317,
+        "DIG": 194,
+        "SET": 312,
+        "BLOCK": 159,
+        "FREEBALL": 30
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-12-14%20140727%20WISC-UNL%28VM%29.dvw",
+    "audit": {
+      "date": "2019-12-14",
+      "sha256": "32caaff45161ad2aa1b490f11e5d68dcffd93b924f5ae1f7c1707e071d3adbac",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 134,
+        "rotation": 134,
+        "setAttack": 242,
+        "receptionSetAttack": 111,
+        "blocked": 16,
+        "blockedPair": 16,
+        "serveZone": 134,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 262,
+        "rotationWarnings": 0,
+        "SERVE": 134,
+        "RECEPTION": 122,
+        "SET": 249,
+        "ATTACK": 249,
+        "BLOCK": 97,
+        "DIG": 159,
+        "FREEBALL": 11
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-12-14%20140755%20BAY-UW%28VM%29%20%2818%29.dvw",
+    "audit": {
+      "date": "2019-12-14",
+      "sha256": "3c7d80342566ce8b2be7f358080385d0f42c70249ecd13854232bfacf86058b1",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 178,
+        "rotation": 178,
+        "setAttack": 227,
+        "receptionSetAttack": 139,
+        "blocked": 15,
+        "blockedPair": 15,
+        "serveZone": 178,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 348,
+        "rotationWarnings": 0,
+        "SERVE": 178,
+        "RECEPTION": 159,
+        "SET": 228,
+        "ATTACK": 242,
+        "BLOCK": 70,
+        "DIG": 134,
+        "FREEBALL": 23
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-12-15%20140754%20STAN-PSU%28VM%29.dvw",
+    "audit": {
+      "date": "2019-12-15",
+      "sha256": "86a556bee9d1594d16e2065e47cdac309a6be392b6061be8182507609a31122b",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 129,
+        "rotation": 129,
+        "setAttack": 191,
+        "receptionSetAttack": 108,
+        "blocked": 5,
+        "blockedPair": 5,
+        "serveZone": 129,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 252,
+        "rotationWarnings": 0,
+        "SERVE": 129,
+        "RECEPTION": 120,
+        "SET": 193,
+        "ATTACK": 198,
+        "DIG": 118,
+        "BLOCK": 82,
+        "FREEBALL": 7
+      }
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-12-20%20140895%20BAY-WISC%28VM%29%20%2817%29.dvw",
+    "audit": {
+      "date": "2019-12-20",
+      "sha256": "da901287027d81bd6f215e2b525ce4b46c8d4211b2713faf1e96700fda8c449a",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "excluded": "invalid completed set 3"
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-12-20%20140896%20STAN-UMN%28VM%29.dvw",
+    "audit": {
+      "date": "2019-12-20",
+      "sha256": "ad8e8a4d0be329d22050838017e2ec5bd19e958349c118ff4a6a15050d94e652",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "excluded": "invalid completed set 4"
+    }
+  },
+  {
+    "repo": "markov-volleyball",
+    "group": "US",
+    "source": "https://raw.githubusercontent.com/bzx24/markov-volleyball/d0374a04843d55ba0a6a7c17cbb5ab73aba6325f/dvw_files/_2019-12-22%20141609%20STAN-WISC%28VM%29.dvw",
+    "audit": {
+      "date": "2019-12-22",
+      "sha256": "4f249a049f2cedcca41d926d837004afd3699603563a8e18a9b331e853da24f1",
+      "season": "2015/2016",
+      "profileFields": [
+        "",
+        "Z"
+      ],
+      "counts": {
+        "rallies": 128,
+        "rotation": 128,
+        "setAttack": 204,
+        "receptionSetAttack": 102,
+        "blocked": 12,
+        "blockedPair": 12,
+        "serveZone": 126,
+        "attackZone": 0,
+        "attackCone": 0,
+        "rotationTransitions": 250,
+        "rotationWarnings": 0,
+        "SERVE": 128,
+        "RECEPTION": 113,
+        "SET": 212,
+        "ATTACK": 212,
+        "BLOCK": 86,
+        "DIG": 137,
+        "FREEBALL": 16
+      }
+    }
+  },
+  {
+    "repo": "R_workshop_2022",
+    "group": "VNL",
+    "source": "https://raw.githubusercontent.com/openvolley/R_workshop_2022/b834d58bc2b4068f047bd5c2a55b6f394566417e/example_data/%26180527%20iri%20jpn.dvw",
+    "audit": {
+      "date": "2018-05-27",
+      "sha256": "6f6aaa1f7ef5c921dd68e9b08ed28cc6e95947b32c5a81faa46048f429897f42",
+      "season": "2018/",
+      "profileFields": [
+        "C",
+        "0"
+      ],
+      "counts": {
+        "rallies": 201,
+        "rotation": 200,
+        "setAttack": 238,
+        "receptionSetAttack": 149,
+        "blocked": 20,
+        "blockedPair": 20,
+        "serveZone": 200,
+        "attackZone": 0,
+        "attackCone": 233,
+        "rotationTransitions": 390,
+        "rotationWarnings": 0,
+        "SERVE": 200,
+        "RECEPTION": 175,
+        "SET": 248,
+        "ATTACK": 250,
+        "BLOCK": 120,
+        "DIG": 110,
+        "FREEBALL": 18
+      }
+    }
+  },
+  {
+    "repo": "R_workshop_2022",
+    "group": "DE-M",
+    "source": "https://raw.githubusercontent.com/openvolley/R_workshop_2022/b834d58bc2b4068f047bd5c2a55b6f394566417e/example_data/DE%20Men%202019/%26DE_181013_01_BUH-HER.dvw",
+    "audit": {
+      "date": "2018-10-13",
+      "sha256": "3b81be30d450ea3e0d037a88eb4ac3ff44ae32ed6dad752d139150420d444dca",
+      "season": "2018/2019",
+      "profileFields": [
+        "Z",
+        "0"
+      ],
+      "counts": {
+        "rallies": 205,
+        "rotation": 205,
+        "setAttack": 240,
+        "receptionSetAttack": 147,
+        "blocked": 19,
+        "blockedPair": 19,
+        "serveZone": 205,
+        "attackZone": 256,
+        "attackCone": 0,
+        "rotationTransitions": 400,
+        "rotationWarnings": 1,
+        "SERVE": 205,
+        "RECEPTION": 177,
+        "SET": 276,
+        "ATTACK": 256,
+        "DIG": 191,
+        "BLOCK": 110,
+        "FREEBALL": 27
+      }
+    }
+  },
+  {
+    "repo": "R_workshop_2022",
+    "group": "DE-M",
+    "source": "https://raw.githubusercontent.com/openvolley/R_workshop_2022/b834d58bc2b4068f047bd5c2a55b6f394566417e/example_data/DE%20Men%202019/%26DE_181013_01_GIE-BRV.dvw",
+    "audit": {
+      "date": "2018-10-13",
+      "sha256": "81d77d48f2dd593a4f761a2b90b0814f0d88af20c215c0439467df472ae9526b",
+      "season": "2018/2019",
+      "profileFields": [
+        "Z",
+        "0"
+      ],
+      "counts": {
+        "rallies": 134,
+        "rotation": 134,
+        "setAttack": 149,
+        "receptionSetAttack": 100,
+        "blocked": 17,
+        "blockedPair": 17,
+        "serveZone": 134,
+        "attackZone": 153,
+        "attackCone": 0,
+        "rotationTransitions": 262,
+        "rotationWarnings": 0,
+        "SERVE": 134,
+        "RECEPTION": 117,
+        "SET": 165,
+        "ATTACK": 153,
+        "DIG": 110,
+        "BLOCK": 84,
+        "FREEBALL": 12
+      }
+    }
+  },
+  {
+    "repo": "R_workshop_2022",
+    "group": "DE-M",
+    "source": "https://raw.githubusercontent.com/openvolley/R_workshop_2022/b834d58bc2b4068f047bd5c2a55b6f394566417e/example_data/DE%20Men%202019/%26DE_181013_01_LUN-RUS.dvw",
+    "audit": {
+      "date": "2018-10-13",
+      "sha256": "1ca984a0f0f80a44d942c8a295b102381615cdb612caefe7e9f6f233086a5cc9",
+      "season": "2018/2019",
+      "profileFields": [
+        "Z",
+        "0"
+      ],
+      "counts": {
+        "rallies": 179,
+        "rotation": 179,
+        "setAttack": 192,
+        "receptionSetAttack": 119,
+        "blocked": 13,
+        "blockedPair": 13,
+        "serveZone": 179,
+        "attackZone": 197,
+        "attackCone": 0,
+        "rotationTransitions": 350,
+        "rotationWarnings": 1,
+        "SERVE": 179,
+        "RECEPTION": 143,
+        "SET": 235,
+        "ATTACK": 197,
+        "BLOCK": 96,
+        "DIG": 145,
+        "FREEBALL": 23
+      }
+    }
+  },
+  {
+    "repo": "R_workshop_2022",
+    "group": "DE-M",
+    "source": "https://raw.githubusercontent.com/openvolley/R_workshop_2022/b834d58bc2b4068f047bd5c2a55b6f394566417e/example_data/DE%20Men%202019/%26DE_181013_01_ROT-VFB.dvw",
+    "audit": {
+      "date": "2018-10-13",
+      "sha256": "d702e9ace9ea3e2820c90c39025f1394043561af2f6251613b030b803f4a4ade",
+      "season": "2018/2019",
+      "profileFields": [
+        "Z",
+        "0"
+      ],
+      "counts": {
+        "rallies": 130,
+        "rotation": 130,
+        "setAttack": 158,
+        "receptionSetAttack": 100,
+        "blocked": 14,
+        "blockedPair": 14,
+        "serveZone": 130,
+        "attackZone": 164,
+        "attackCone": 0,
+        "rotationTransitions": 254,
+        "rotationWarnings": 0,
+        "SERVE": 130,
+        "RECEPTION": 115,
+        "SET": 178,
+        "ATTACK": 164,
+        "BLOCK": 74,
+        "DIG": 127,
+        "FREEBALL": 13
+      }
+    }
+  },
+  {
+    "repo": "R_workshop_2022",
+    "group": "DE-M",
+    "source": "https://raw.githubusercontent.com/openvolley/R_workshop_2022/b834d58bc2b4068f047bd5c2a55b6f394566417e/example_data/DE%20Men%202019/%26DE_181014_01_NKW-HAC.dvw",
+    "audit": {
+      "date": "2018-10-14",
+      "sha256": "b5ed67279dfd41dcbfdac946f60848833b6ca9934b654865fc68e1803a2e6b86",
+      "season": "2018/2019",
+      "profileFields": [
+        "Z",
+        "0"
+      ],
+      "counts": {
+        "rallies": 198,
+        "rotation": 198,
+        "setAttack": 237,
+        "receptionSetAttack": 144,
+        "blocked": 15,
+        "blockedPair": 15,
+        "serveZone": 197,
+        "attackZone": 247,
+        "attackCone": 0,
+        "rotationTransitions": 388,
+        "rotationWarnings": 0,
+        "SERVE": 198,
+        "RECEPTION": 164,
+        "ATTACK": 247,
+        "DIG": 179,
+        "SET": 262,
+        "FREEBALL": 21,
+        "BLOCK": 118
+      }
+    }
+  },
+  {
+    "repo": "R_workshop_2022",
+    "group": "DE-M",
+    "source": "https://raw.githubusercontent.com/openvolley/R_workshop_2022/b834d58bc2b4068f047bd5c2a55b6f394566417e/example_data/DE%20Men%202019/%26DE_181018_02_BRV-DUR.dvw",
+    "audit": {
+      "date": "2018-10-18",
+      "sha256": "b9d4f1ba73fd944e4c7ad29be5c5a002a35c9b815dd3386e73825882fa3eb9b6",
+      "season": "2018/2019",
+      "profileFields": [
+        "Z",
+        "0"
+      ],
+      "counts": {
+        "rallies": 194,
+        "rotation": 194,
+        "setAttack": 251,
+        "receptionSetAttack": 143,
+        "blocked": 18,
+        "blockedPair": 18,
+        "serveZone": 194,
+        "attackZone": 261,
+        "attackCone": 0,
+        "rotationTransitions": 378,
+        "rotationWarnings": 0,
+        "SERVE": 194,
+        "RECEPTION": 164,
+        "SET": 275,
+        "ATTACK": 261,
+        "DIG": 217,
+        "BLOCK": 115,
+        "FREEBALL": 21
+      }
+    }
+  },
+  {
+    "repo": "R_workshop_2022",
+    "group": "DE-M",
+    "source": "https://raw.githubusercontent.com/openvolley/R_workshop_2022/b834d58bc2b4068f047bd5c2a55b6f394566417e/example_data/DE%20Men%202019/%26DE_181020_02_HER-GIE.dvw",
+    "audit": {
+      "date": "2018-10-20",
+      "sha256": "927ed3b68ce2200510b6fbb85ab12ffa511720e4e9fd923cb1cd0c7db4c09e81",
+      "season": "VBL 2018/",
+      "profileFields": [
+        "Z",
+        "0"
+      ],
+      "excluded": "invalid score sequence in set 3: (3, 2) → (3, 4)"
+    }
+  },
+  {
+    "repo": "R_workshop_2022",
+    "group": "DE-M",
+    "source": "https://raw.githubusercontent.com/openvolley/R_workshop_2022/b834d58bc2b4068f047bd5c2a55b6f394566417e/example_data/DE%20Men%202019/%26DE_181020_02_RUS-ROT.dvw",
+    "audit": {
+      "date": "2018-10-20",
+      "sha256": "a972806e408e7762b48daaa2f0befc5658267ae2c402e2604a90e73ad45774e6",
+      "season": "VBL 2018/",
+      "profileFields": [
+        "Z",
+        "0"
+      ],
+      "counts": {
+        "rallies": 119,
+        "rotation": 119,
+        "setAttack": 151,
+        "receptionSetAttack": 88,
+        "blocked": 16,
+        "blockedPair": 16,
+        "serveZone": 119,
+        "attackZone": 157,
+        "attackCone": 0,
+        "rotationTransitions": 232,
+        "rotationWarnings": 1,
+        "SERVE": 119,
+        "RECEPTION": 102,
+        "SET": 175,
+        "ATTACK": 157,
+        "BLOCK": 75,
+        "DIG": 126,
+        "FREEBALL": 18
+      }
+    }
+  },
+  {
+    "repo": "R_workshop_2022",
+    "group": "DE-M",
+    "source": "https://raw.githubusercontent.com/openvolley/R_workshop_2022/b834d58bc2b4068f047bd5c2a55b6f394566417e/example_data/DE%20Men%202019/%26DE_181021_02_HAC-LUN.dvw",
+    "audit": {
+      "date": "2018-10-21",
+      "sha256": "fc4776f033a82641d5d0c9d479a66caf1eb2cb4cae922f08b66a773e5861d5bb",
+      "season": "VBL 2018/",
+      "profileFields": [
+        "Z",
+        "0"
+      ],
+      "counts": {
+        "rallies": 181,
+        "rotation": 181,
+        "setAttack": 198,
+        "receptionSetAttack": 123,
+        "blocked": 11,
+        "blockedPair": 11,
+        "serveZone": 181,
+        "attackZone": 213,
+        "attackCone": 0,
+        "rotationTransitions": 354,
+        "rotationWarnings": 1,
+        "SERVE": 181,
+        "RECEPTION": 154,
+        "SET": 218,
+        "ATTACK": 213,
+        "DIG": 159,
+        "BLOCK": 100,
+        "FREEBALL": 13
+      }
+    }
+  },
+  {
+    "repo": "R_workshop_2022",
+    "group": "DE-M",
+    "source": "https://raw.githubusercontent.com/openvolley/R_workshop_2022/b834d58bc2b4068f047bd5c2a55b6f394566417e/example_data/DE%20Men%202019/%26DE_181021_02_VFB-BUH.dvw",
+    "audit": {
+      "date": "2018-10-21",
+      "sha256": "f871ce626283c9fe5c2419ea69580a388c3c7fc5805167cad950d60bda900185",
+      "season": "VBL 2018/",
+      "profileFields": [
+        "Z",
+        "0"
+      ],
+      "counts": {
+        "rallies": 129,
+        "rotation": 129,
+        "setAttack": 156,
+        "receptionSetAttack": 96,
+        "blocked": 10,
+        "blockedPair": 10,
+        "serveZone": 129,
+        "attackZone": 160,
+        "attackCone": 0,
+        "rotationTransitions": 252,
+        "rotationWarnings": 4,
+        "SERVE": 129,
+        "RECEPTION": 113,
+        "SET": 176,
+        "ATTACK": 160,
+        "DIG": 113,
+        "BLOCK": 86,
+        "FREEBALL": 14
+      }
+    }
+  },
+  {
+    "repo": "R_workshop_2022",
+    "group": "DE-W",
+    "source": "https://raw.githubusercontent.com/openvolley/R_workshop_2022/b834d58bc2b4068f047bd5c2a55b6f394566417e/example_data/DE%20Women%202020/%2620191003%20SSC%20Palmber%20vs%20Ladies%20in%20b.dvw",
+    "audit": {
+      "date": "2019-10-03",
+      "sha256": "6f2e083966e4abb6c3f6f28a448f248376dc3dfa62397e9f86a438abb2e6c3b3",
+      "season": "VBL 2019/",
+      "profileFields": [
+        "Z",
+        "0"
+      ],
+      "counts": {
+        "rallies": 221,
+        "rotation": 221,
+        "setAttack": 309,
+        "receptionSetAttack": 162,
+        "blocked": 26,
+        "blockedPair": 26,
+        "serveZone": 221,
+        "attackZone": 321,
+        "attackCone": 0,
+        "rotationTransitions": 432,
+        "rotationWarnings": 5,
+        "SERVE": 221,
+        "RECEPTION": 189,
+        "SET": 319,
+        "ATTACK": 328,
+        "DIG": 182,
+        "BLOCK": 117,
+        "FREEBALL": 23
+      }
+    }
+  },
+  {
+    "repo": "R_workshop_2022",
+    "group": "DE-W",
+    "source": "https://raw.githubusercontent.com/openvolley/R_workshop_2022/b834d58bc2b4068f047bd5c2a55b6f394566417e/example_data/DE%20Women%202020/%2620191012%20SSC%20Palmber%20vs%20VfB%20Suhl%20L.dvw",
+    "audit": {
+      "date": "2019-10-12",
+      "sha256": "595064859e37bc3c3b44abc20ad98b9cee9d06c904598a5ef18e3e067b3c202d",
+      "season": "VBL /",
+      "profileFields": [
+        "Z",
+        "0"
+      ],
+      "counts": {
+        "rallies": 178,
+        "rotation": 176,
+        "setAttack": 211,
+        "receptionSetAttack": 124,
+        "blocked": 13,
+        "blockedPair": 13,
+        "serveZone": 176,
+        "attackZone": 220,
+        "attackCone": 0,
+        "rotationTransitions": 340,
+        "rotationWarnings": 1,
+        "SERVE": 176,
+        "RECEPTION": 157,
+        "SET": 224,
+        "ATTACK": 229,
+        "BLOCK": 78,
+        "DIG": 125,
+        "FREEBALL": 20
+      }
+    }
+  },
+  {
+    "repo": "R_workshop_2022",
+    "group": "DE-W",
+    "source": "https://raw.githubusercontent.com/openvolley/R_workshop_2022/b834d58bc2b4068f047bd5c2a55b6f394566417e/example_data/DE%20Women%202020/%2620191020%20SSC%20Palmber%20vs%20Allianz%20MTV.dvw",
+    "audit": {
+      "date": "2019-10-20",
+      "sha256": "a72cf9543d215cfbd90d93e4bdd0db2b47cff96deb08a64a67753913ff67c58e",
+      "season": "VBL /",
+      "profileFields": [
+        "Z",
+        "0"
+      ],
+      "excluded": "invalid score sequence in set 2: (8, 5) → (8, 7)"
+    }
+  }
+]

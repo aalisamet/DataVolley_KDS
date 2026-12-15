@@ -74,3 +74,5 @@ Bu bölüm ilk simülatör kabulünü kaydeder. Analiz ve gerçek DVW pilotları
 ## V2
 
 - [x] v2.01 · [Geliştirme ve kabul planı](../../docs/V2-PLAN.md) hazırlandı.
+
+- [x] v2.02 · [Aday arşivleri ve kapsama ölçümü](reports/v2-dvw-research.md). V1 verileri değişmedi.
