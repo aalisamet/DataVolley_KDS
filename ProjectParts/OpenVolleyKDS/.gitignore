@@ -1,0 +1,7 @@
+/target/
+
+# Yerel IDE ve ortam dosyaları
+/.idea/
+.env
+.env.*
+!.env.example

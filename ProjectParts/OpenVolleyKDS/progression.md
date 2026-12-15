@@ -1,0 +1,46 @@
+# İlerleme
+
+- [x] Gereksinim ve ajan çalışma sınırları
+- [x] Maç domain modeli ve REST akışı
+- [x] Java 25 Maven paketleme ve yerel HTTP kabulü
+
+HTTP istemcisi küçük sayfalarla iki senaryoyu sonuna kadar tüketti. P4 senaryosu 181, normal maç ve aynı seed ile tekrarı 177'şer ralli üretti. Sıra, skor, servis, diziliş, pas–hücum bağı, tekrar okuma ve 400/404/422 yanıtları doğrulandı.
+
+Bu bölüm ilk simülatör kabulünü kaydeder. Analiz ve gerçek DVW pilotlarının güncel durumu aşağıdadır.
+
+## Tam maç anomali prototipi
+
+- [x] P2 düşüşü, P4 toparlanması ve kontrollü hücum düşüşü senaryoları
+- [x] Python CUSUM ve hücum verimliliği dedektörleri
+- [x] Ayrı yerel izleme uygulaması ve HTTP kabulü
+- [x] Python CLI’da gerçek DVW okuma ve öğrenilmiş eşik pilotları
+- [ ] Gerçek DVW’nin izleme ekranına bağlanması ve geniş veri üzerinde alarm doğrulaması
+
+[Test bulguları](reports/anomali-kabul.md)
+
+## Gerçek maçtan öğrenilen oyuncu referansı
+
+- [x] Beş tam DVW dosyasıyla kronolojik eğitim, kalibrasyon ve bağımsız test
+- [x] Öğrenilen hücum eşiğini sabit −0,40 kuralıyla karşılaştırma
+- [ ] Aynı ligden daha geniş maç verisi ile eşik kararlılığı ve antrenör etiketli doğrulama
+- [x] Ayrı side-out olasılık modeli ve CUSUM kalibrasyon pilotu
+
+[Model deney raporu](reports/ogrenilen-hucum-modeli.md)
+
+## Gerçek maçtan öğrenilen rotasyon CUSUM
+
+- [x] Rotasyon bazlı side-out olasılığı ve ayrı maçta alarm eşiği kalibrasyonu
+- [x] Sabit CUSUM ile aynı iki test maçında karşılaştırma ve literatür incelemesi
+- [ ] Aynı ligde daha geniş ve uzman etiketli kayıtlarla alarm doğrulaması
+
+[Deney ve literatür](reports/ogrenilen-rotasyon-cusum.md)
+
+## Final uygulama sırası
+
+[Final ekip isterleri](docs/bitirme-projesi/final-ekip-isterleri.md) ve [açık iş listesi](agents_logs/backlog.md).
+
+1. OV-01, OV-02, OV-04 ile veri kapsaması, eşleme ve deney ayrımını sabitle.
+2. OV-03, OV-05 ve OV-07 ile gerçek maç akışını ve dedektörleri hazırla.
+3. OV-06, OV-08, OV-10 ile yöntem kıyası, doğrulama ve gerekçeli alarm ekranını bağla.
+4. OV-12, OV-13 ile gerçek/sentetik demo kabulünü ve final teslimini tamamla.
+5. OV-09 ve OV-11 veri kapsamasına bağlı. OV-14 seçmeli.

@@ -1,0 +1,173 @@
+{
+  "files": [
+    {
+      "date": "2012-12-28",
+      "source": "https://raw.githubusercontent.com/openvolley/ovdata/4b9cb9794d5520f24bb828763233e9bd3c8614cb/inst/extdata/scout/PM06.dvw",
+      "rallies": 118,
+      "eligible": 117,
+      "sha256": "1668357b5e044e52ff40b7c8bbd4453e5ca0c61720e242c89a1836b77e5708d2"
+    },
+    {
+      "date": "2015-01-25",
+      "source": "https://raw.githubusercontent.com/openvolley/ovdata/4b9cb9794d5520f24bb828763233e9bd3c8614cb/inst/extdata/scout/mlafin_braslovce_nkbm.dvw",
+      "rallies": 127,
+      "eligible": 126,
+      "sha256": "ddb446ed2189cf5a6b1ae33ea6847d504515434bf5f64ac4c531f8c1558d6665"
+    },
+    {
+      "date": "2018-04-21",
+      "source": "https://raw.githubusercontent.com/openvolley/ovdata/4b9cb9794d5520f24bb828763233e9bd3c8614cb/inst/extdata/scout/%26stuttgart-schwerin-2018.dvw",
+      "rallies": 213,
+      "eligible": 213,
+      "sha256": "4f768303503b3d579903f6745431c9f8d94ebdaec81f9c24ae1f3fef09c883f4"
+    },
+    {
+      "date": "2019-03-01",
+      "source": "https://raw.githubusercontent.com/openvolley/ovdata/4b9cb9794d5520f24bb828763233e9bd3c8614cb/inst/extdata/scout/%26190301_kats_beds.dvw",
+      "rallies": 193,
+      "eligible": 193,
+      "sha256": "d580d67c06c35e070119b4cd9f0e10d24e1edbf5c7fe8ef68cc25112536086b1"
+    },
+    {
+      "date": "2020-08-11",
+      "source": "https://raw.githubusercontent.com/openvolley/ovdata/4b9cb9794d5520f24bb828763233e9bd3c8614cb/inst/extdata/scout/%26DCup-7.dvw",
+      "rallies": 177,
+      "eligible": 177,
+      "sha256": "05f5a1a4bfb64a2aff9150fa0aa5e66e3812d8a9733eb9324a1d5fd48e6f4e6e"
+    }
+  ],
+  "folds": [
+    {
+      "model": {
+        "version": 1,
+        "probabilities": {
+          "1": 0.510508681084374,
+          "2": 0.49514887922382067,
+          "3": 0.4946196660482375,
+          "4": 0.5875850340136054,
+          "5": 0.503188775510204,
+          "6": 0.48829531812725085
+        },
+        "overall_probability": 0.5102040816326531,
+        "counts": {
+          "1": 47,
+          "2": 41,
+          "3": 35,
+          "4": 28,
+          "5": 44,
+          "6": 48
+        },
+        "wins": {
+          "1": 24,
+          "2": 20,
+          "3": 17,
+          "4": 18,
+          "5": 22,
+          "6": 23
+        },
+        "tolerance": 0.15,
+        "threshold": 0.8751700680272106,
+        "training_dates": [
+          "2012-12-28",
+          "2015-01-25"
+        ],
+        "calibration_date": "2018-04-21",
+        "calibration_flag_budget": 0.1
+      },
+      "test_date": "2019-03-01",
+      "training_eligible": 243,
+      "calibration_eligible": 213,
+      "calibration_flagged": 21,
+      "eligible": 193,
+      "fixed": {
+        "flagged_rallies": 0,
+        "alarms": 0,
+        "alarm_sequences": [],
+        "brier": 0.2359715025906736
+      },
+      "learned": {
+        "flagged_rallies": 12,
+        "alarms": 7,
+        "alarm_sequences": [
+          67,
+          72,
+          98,
+          131,
+          158,
+          168,
+          187
+        ],
+        "brier": 0.25038828016426357
+      },
+      "common_alarm_sequences": []
+    },
+    {
+      "model": {
+        "version": 1,
+        "probabilities": {
+          "1": 0.4956728860658992,
+          "2": 0.46800018781988073,
+          "3": 0.5062383031815346,
+          "4": 0.6384739140427488,
+          "5": 0.5314644416718652,
+          "6": 0.5398417571014743
+        },
+        "overall_probability": 0.5262008733624454,
+        "counts": {
+          "1": 90,
+          "2": 73,
+          "3": 64,
+          "4": 56,
+          "5": 92,
+          "6": 81
+        },
+        "wins": {
+          "1": 44,
+          "2": 33,
+          "3": 32,
+          "4": 38,
+          "5": 49,
+          "6": 44
+        },
+        "tolerance": 0.15,
+        "threshold": 0.9073222083593263,
+        "training_dates": [
+          "2012-12-28",
+          "2015-01-25",
+          "2018-04-21"
+        ],
+        "calibration_date": "2019-03-01",
+        "calibration_flag_budget": 0.1
+      },
+      "test_date": "2020-08-11",
+      "training_eligible": 456,
+      "calibration_eligible": 193,
+      "calibration_flagged": 18,
+      "eligible": 177,
+      "fixed": {
+        "flagged_rallies": 0,
+        "alarms": 0,
+        "alarm_sequences": [],
+        "brier": 0.24792372881355934
+      },
+      "learned": {
+        "flagged_rallies": 16,
+        "alarms": 10,
+        "alarm_sequences": [
+          28,
+          37,
+          53,
+          71,
+          83,
+          140,
+          145,
+          157,
+          167,
+          173
+        ],
+        "brier": 0.24657656147097987
+      },
+      "common_alarm_sequences": []
+    }
+  ]
+}

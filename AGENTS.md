@@ -1,0 +1,23 @@
+# OpenVolleyFinal ekip çalışma rehberi
+
+Bu dizin bitirme projesinin final geliştirme kopyasıdır. Uygulamaya başlamadan önce [iş planını](PROJECT_PLAN.md), [gereksinimleri](ProjectParts/OpenVolleyKDS/requirements.md) ve ilgili işin [durumunu](agents_logs/backlog.md) oku.
+
+## Klasörler
+
+- [ProjectParts/OpenVolleyKDS](ProjectParts/OpenVolleyKDS/) Java 25 ve Spring Boot simülatörü, Python analizi, deney modelleri ve asıl teknik kayıtlar.
+- [ProjectParts/OpenVolleyMonitor](ProjectParts/OpenVolleyMonitor/) yerel izleme uygulaması. Komşu OpenVolleyKDS içindeki Python analizini kullanır.
+- [docs](docs/README.md) teknik belgelerin dizini. [Reports](Reports/README.md) teslim edilen ara raporlar ve deney raporlarına bağlantılar.
+- [agents_logs](agents_logs/README.md) ortak devir ve iş kayıtlarının dizini. Asıl kayıtlar OpenVolleyKDS altındadır.
+
+## Kesin kapsam
+
+- Gerçek maç olayları ve model girdileri yalnız DataVolley (.dvw). Sentetik akış kontrollü yazılım kabulü içindir ve kaynak etiketi ayrıdır. Uzman etiketleri değerlendirme için kullanılabilir.
+- Pasör hareketi ve birinci tempo imkânı aktif kapsam dışında. Manşet ve gerçek bölge özellikleri DVW alan doluluğuna bağlı. Maç galibi tahmini çekirdek teslimin parçası değildir.
+- Java simülatörü N katmanlıdır. Analiz ve KDS mantığı simülatörün dışındadır. Gerçek veriyi ve öğrenilen modelleri izleme ekranına bağlama işi planlıdır. Mevcut ekran varsayılan demo dedektörleriyle çalışır.
+- Servis/modül sınırı, API sözleşmesi, veri modeli, saklama, iletişim veya temel teknoloji değişmeden önce Feo'nun açık onayını al. Öneriyi notes.md dosyasına, onaylanan kararı changes.md kaydına yaz. Bağımsız kapsam içi işlere devam et.
+
+## İş ve kabul
+
+OV-01–OV-14 kimliklerini ve kabul koşullarını iş planından kullan. İlk sıra OV-01, OV-02 ve OV-04. İş kimliğini devir ve test kanıtlarına ekle. Aynı kayda tek yazar ata. Açık işi backlog, doğrulanmış tamamlanmayı backlog_history, önemli kararı changes, tekrarlanmaması gereken denemeyi errors içinde tut. Çalıştırma ve test komutları [README](README.md) dosyasında.
+
+Gerçek ortam değerlerini kopyalama veya paylaşma. Depoda yalnız güvenli .env.example örneğini kullan.

@@ -1,0 +1,98 @@
+{
+  "files": [
+    {
+      "date": "2012-12-28",
+      "source": "https://raw.githubusercontent.com/openvolley/ovdata/4b9cb9794d5520f24bb828763233e9bd3c8614cb/inst/extdata/scout/PM06.dvw",
+      "sha256": "1668357b5e044e52ff40b7c8bbd4453e5ca0c61720e242c89a1836b77e5708d2",
+      "rallies": 118,
+      "attacks": 120
+    },
+    {
+      "date": "2015-01-25",
+      "source": "https://raw.githubusercontent.com/openvolley/ovdata/4b9cb9794d5520f24bb828763233e9bd3c8614cb/inst/extdata/scout/mlafin_braslovce_nkbm.dvw",
+      "sha256": "ddb446ed2189cf5a6b1ae33ea6847d504515434bf5f64ac4c531f8c1558d6665",
+      "rallies": 127,
+      "attacks": 210
+    },
+    {
+      "date": "2018-04-21",
+      "source": "https://raw.githubusercontent.com/openvolley/ovdata/4b9cb9794d5520f24bb828763233e9bd3c8614cb/inst/extdata/scout/%26stuttgart-schwerin-2018.dvw",
+      "sha256": "4f768303503b3d579903f6745431c9f8d94ebdaec81f9c24ae1f3fef09c883f4",
+      "rallies": 213,
+      "attacks": 342
+    },
+    {
+      "date": "2019-03-01",
+      "source": "https://raw.githubusercontent.com/openvolley/ovdata/4b9cb9794d5520f24bb828763233e9bd3c8614cb/inst/extdata/scout/%26190301_kats_beds.dvw",
+      "sha256": "d580d67c06c35e070119b4cd9f0e10d24e1edbf5c7fe8ef68cc25112536086b1",
+      "rallies": 193,
+      "attacks": 254
+    },
+    {
+      "date": "2020-08-11",
+      "source": "https://raw.githubusercontent.com/openvolley/ovdata/4b9cb9794d5520f24bb828763233e9bd3c8614cb/inst/extdata/scout/%26DCup-7.dvw",
+      "sha256": "05f5a1a4bfb64a2aff9150fa0aa5e66e3812d8a9733eb9324a1d5fd48e6f4e6e",
+      "rallies": 177,
+      "attacks": 215
+    }
+  ],
+  "folds": [
+    {
+      "training_dates": [
+        "2012-12-28",
+        "2015-01-25"
+      ],
+      "calibration_date": "2018-04-21",
+      "test_date": "2019-03-01",
+      "calibration_windows": 75,
+      "calibration_flagged": 5,
+      "original_five_rally_windows": 7,
+      "original_five_rally_alarms": 0,
+      "test_windows": 64,
+      "residual_threshold": -0.37365269461077844,
+      "fixed_flags": 11,
+      "learned_flags": 21,
+      "common_flags": 11,
+      "fixed_alarms": 4,
+      "learned_alarms": 5,
+      "common_alarms": 2,
+      "fixed_followup": {
+        "observed": 2,
+        "mean": 0.5
+      },
+      "learned_followup": {
+        "observed": 2,
+        "mean": 0.5
+      }
+    },
+    {
+      "training_dates": [
+        "2012-12-28",
+        "2015-01-25",
+        "2018-04-21"
+      ],
+      "calibration_date": "2019-03-01",
+      "test_date": "2020-08-11",
+      "calibration_windows": 64,
+      "calibration_flagged": 6,
+      "original_five_rally_windows": 2,
+      "original_five_rally_alarms": 0,
+      "test_windows": 31,
+      "residual_threshold": -0.9214990138067061,
+      "fixed_flags": 0,
+      "learned_flags": 0,
+      "common_flags": 0,
+      "fixed_alarms": 0,
+      "learned_alarms": 0,
+      "common_alarms": 0,
+      "fixed_followup": {
+        "observed": 0,
+        "mean": null
+      },
+      "learned_followup": {
+        "observed": 0,
+        "mean": null
+      }
+    }
+  ]
+}
