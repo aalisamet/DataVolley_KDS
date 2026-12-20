@@ -6,7 +6,6 @@
 
 | Sürüm | Öncelik ve bağımlılık | Çıktı | Kapanış koşulu |
 |---|---|---|---|
-| v2.26 | P0 · 25, tasarım kararı | Mevcut JavaScript panelinin düzenlenmesi | Klavye, 390 ve 1366 piksel, kaynak ve takım geçişi, yetersiz veri testleri geçer. Mevcut tasarım korunursa aynı görevler mevcut ekranda iyileştirilir. |
 | v2.27 | P1 · 20 | Servis ve karşılama fazları için 12 hücre | İki fazın paydası, kapsamı ve P1–P6 kaynakları doğrulanır. |
 | v2.28 | P1 · 20–21 | Hücum yoğunlaşması veya servis hatası EWMA deneyi | Önce HHI. EWMA yalnız eşit alarm bütçesiyle ek fayda incelenebiliyorsa. Varsayılan alarm açılmaz. |
 | v2.29 | P0 · 20–26 | Final kabulü ve güncel sunum | Tek komutla regresyon, iki gerçek vaka, kontrollü deney grafiği ve açık sınırlılıklar |

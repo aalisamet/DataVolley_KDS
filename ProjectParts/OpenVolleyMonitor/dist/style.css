@@ -89,3 +89,14 @@ td span.risk,td span.chance{display:block;font-weight:650}#analysis{overflow-wra
 #regionGrid button{display:grid;text-align:center;color:var(--ink);font-size:12px;padding:6px;background:#edf0f4}
 #regionGrid button[aria-pressed=true]{outline:2px solid var(--accent)}#regionGrid strong{font-size:16px}
 #regionRefs{max-height:170px;overflow:auto;margin-top:10px}#regionRefs small{width:100%}
+.moment{display:flex;align-items:center;flex-wrap:wrap;gap:12px;padding:12px 0;border-bottom:1px solid #ffffff30;color:#b5f5da}
+.moment b{margin-right:auto;color:white}.moment button{background:#ffffff12;border-color:#ffffff44;color:white}
+.scope{margin:22px 0 8px}.scope small{font-size:13px;font-weight:450;color:var(--muted)}
+#advice .bar{flex-wrap:wrap;gap:6px}#advice article{padding:14px;border-radius:4px 14px 14px 4px;background:#ffffff08}
+#advice button{min-height:36px}#advice p+small{font-size:12px;margin:0 0 10px}
+@media(max-width:850px){
+nav{flex-wrap:wrap;height:auto;padding-block:10px;gap:6px}
+nav .navlinks,nav:has(#historyNav:not([hidden])) .navlinks{display:flex;order:3;width:100%;overflow:auto;font-size:13px}
+nav .navlinks a:not([hidden]){display:block;flex:none;padding:10px 2px}
+.moment b{width:100%}#advice button{min-height:44px}.bar{flex-wrap:wrap}
+}

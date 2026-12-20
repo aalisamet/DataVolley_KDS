@@ -310,6 +310,8 @@ function detectorChart(panel,rally,e) {
 function inspectRow({rally, analysis, context}, scroll = true, target = null) {
   if (scroll) state.pinned=true;
   state.focus=rally.sequence;
+  byId('moment').textContent='Seçili #'+rally.sequence+' · Set '+rally.setNumber+' · '+rally.scoreAfter.HOME+'–'+rally.scoreAfter.AWAY;
+  byId('latest').hidden=rally.sequence===state.rows.length && !state.pinned;
   state.target=target;
   priorPanel();
   overview(rally, analysis, context, target);
@@ -540,11 +542,11 @@ function dashboard() {
   const completed = [...sets.entries()].filter(([n,score])=>n<last.setNumber ||
     (Math.max(score.HOME,score.AWAY)>=(n===5?15:25) && Math.abs(score.HOME-score.AWAY)>=2));
   const homeWins = completed.filter(([,score])=>score.HOME>score.AWAY).length;
-  byId('matchScore').textContent = 'Setler '+homeWins+'–'+(completed.length-homeWins);
+  byId('matchScore').textContent = 'Son durum · Setler '+homeWins+'–'+(completed.length-homeWins);
   for (const [set,score] of sets) element(byId('sets'),'span','S'+set+'   '+score.HOME+'–'+score.AWAY);
   const metrics = [
     ['Toplam ralli',state.rows.length,sets.size+' set · İki takım'],
-    ['Side-out',pct(wins(own.rotations),own.rotations.length),wins(own.rotations)+' / '+own.rotations.length+' karşılama'],
+    ['Karşılarken kazanılan',pct(wins(own.rotations),own.rotations.length),wins(own.rotations)+' / '+own.rotations.length+' karşılama'],
     ['Hücum verimi',net(own.attacks),own.attacks.length+' deneme'],
     ['Takım uyarıları',own.hits.length,own.hits.filter(h=>h.a.evidence.rotation).length+' rotasyon alarmı','risk'],
     ['Rakip uyarıları',rival.hits.length,rival.hits.filter(h=>h.a.evidence.playerId).length+' hücum alarmı','chance']
@@ -660,6 +662,10 @@ byId('plotSet').onchange=()=>{byId('cursor').value=byId('cursor').max;drawPlot()
 byId('cursor').oninput=drawPlot;
 byId('reveal').onclick=()=>inspectRow(state.rows[Number(byId('cursor').value)-1]);
 byId('mapSide').onchange=court;
+byId('latest').onclick=()=>{
+  state.pinned=false;
+  if(state.rows.length) inspectRow(state.rows.at(-1),false);
+};
 byId('settings').onclick=()=>byId('config').showModal();
 byId('close').onclick=()=>byId('config').close();
 for (const b of byId('side').children) b.onclick=()=>{
@@ -981,6 +987,7 @@ byId('setup').onsubmit = async (event) => {
     byId('skill').value = 'SERVE';
     Object.assign(state, {real,archived,rows:[],alarms:0,focus:null,target:null,pinned:false});
     byId('overview').hidden=true;
+    byId('moment').textContent='Ralli bekleniyor';
     byId('mapSide').value='';
     byId('only').checked=false;
     byId('plotSet').replaceChildren();
@@ -1005,8 +1012,8 @@ byId('setup').onsubmit = async (event) => {
       if (page.status === 'FINISHED') {
         if (jumpTo?.n && state.rows[jumpTo.n-1]) inspectRow(state.rows[jumpTo.n-1]);
         if (example && !state.pinned && state.rows[65]?.rally.sequence === 66) {
-          inspectRow(state.rows[65], false);
           state.pinned=true;
+          inspectRow(state.rows[65], false);
         }
         break;
       }

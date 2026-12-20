@@ -199,3 +199,9 @@ Python analiz ve izleyici testleri, JS sözdizimi, Maven paketleme, HTTP ve Chro
 Üç inceleme görevini içeren taslakta beş düğme 390 ve 1366 px genişlikte Enter ile sınandı.
 
 Python analiz ve izleyici testleri, JS sözdizimi, Maven paketleme geçti. [Plan](../../../docs/V2-FINAL-PLAN.md)
+
+## v2.26 · 2026-12-20
+
+Seçili skor ile maç geneli ayrıldı. Mobil menü ve 390/1366 px klavye geçişleri canlı pilot ve arşivde doğrulandı.
+
+Python analiz ve izleyici testleri, JS sözdizimi, Maven paketleme, HTTP ve Chrome kabulü geçti. [Plan](../../../docs/V2-FINAL-PLAN.md)
