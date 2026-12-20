@@ -13,7 +13,8 @@ ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT.parent / 'OpenVolleyKDS' / 'analysis'))
 from analyze import SimulatorClient
 from detectors import MatchAnalyzer
-from replay import DEFAULT_DIR, Replay, catalog
+from replay import DEFAULT_DIR, Replay, catalog, verified_file, FILES, TEAMS
+from roster import pilot_pair
 from archive import history
 
 from pilot_models import engine_for
@@ -77,10 +78,21 @@ class Monitor(BaseHTTPRequestHandler):
 
     def dashboard_html(self):
         rows = list(history(self.server.dvw_dir))
+        pilots = []
+        for key, item in FILES.items():
+            try:
+                path = verified_file(self.server.dvw_dir,key)
+                squads = pilot_pair(path,key,item['sha256'])
+            except (ValueError, OSError, IndexError):
+                continue
+            pilots.append(dict(id=key,date=key,teams=[
+                dict(code=f'pilot-{key}-{i}',name=name,squad=squads[i])
+                for i,name in enumerate(TEAMS[key])]))
         encoded = json.dumps(rows, separators=(',', ':')).replace('<', r'\u003c')
         study = (ROOT.parent / 'OpenVolleyKDS/reports/controlled.json').read_text()
         return ((ROOT / 'dist/index.html').read_text()
                 .replace('<!--STUDY-->', study.replace('<', r'\u003c'))
+                .replace('<!--PILOTS-->', json.dumps(pilots).replace('<', r'\u003c'))
                 .replace('<!--ARCHIVE-->', encoded))
 
     def do_GET(self):

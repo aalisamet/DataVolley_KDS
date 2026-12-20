@@ -679,6 +679,7 @@ byId('settings').onclick=()=>{
 byId('close').onclick=()=>byId('config').close();
 for (const b of byId('side').children) b.onclick=()=>{
   state.side=b.dataset.side;
+  if(state.real && state.activeClubs) showClub(state.activeClubs[state.side==='HOME'?0:1]);
   byId('scoreBar').classList.toggle('visiting',state.side==='AWAY');
   dashboard();
   timeline();
@@ -698,6 +699,7 @@ dashboard();
 function sourceChanged() {
   const real = byId('source').value === 'DATAVOLLEY';
   byId('archiveLabel').hidden=!real;
+  byId('browsePlayers').hidden=!real || !profileClubs.has(byId('archiveFilter').value);
   byId('homeLabel').hidden=byId('awayLabel').hidden=real;
   const home=byId('simHome').value, away=byId('simAway');
   for(const opt of away.options) opt.disabled=opt.value===home;
@@ -731,6 +733,17 @@ for (const row of archiveRows) {
   });
 }
 const rankedTeams = [...teamRecords].sort((a,b)=>b[1].matches.length-a[1].matches.length || a[1].name.localeCompare(b[1].name));
+const profileClubs=new Map(teamRecords);
+const pilotText=byId('pilotData').textContent.trim();
+if(!pilotText.startsWith('[')){
+  element(byId('top'),'p','Yeni takım seçimleri için izleyici sunucusunu güncel sürümle yeniden başlatın.','limit');
+  byId('top').prepend(byId('top').lastElementChild);
+  byId('simHome').disabled=byId('simAway').disabled=true;
+}
+for(const row of pilotText.startsWith('[')?JSON.parse(pilotText):[]){
+  row.teams.forEach((team,i)=>profileClubs.set(team.code,{name:team.name,
+    matches:[{row,team,opponent:row.teams[1-i],side:i?'AWAY':'HOME'}]}));
+}
 let archiveJump = null;
 function openArchive(entry,n) {
   byId('source').value='DATAVOLLEY';
@@ -942,6 +955,10 @@ request('/dvw-matches').then(({items}) => {
       byId('archiveFilter').add(new Option(name+' · Pilot '+id,code));
     });
   }
+  byId('club').replaceChildren(new Option('Takım seçin',''));
+  for(const opt of byId('archiveFilter').options) if(profileClubs.has(opt.value))
+    byId('club').add(new Option(opt.text,opt.value));
+  showClub('');
   byId('archiveFilter').add(new Option('Tüm maçlar · Gelişmiş','all'));
   filterArchive();
   const available = items.some(x => x.id === '2019-03-01' && !x.error);
@@ -1006,6 +1023,8 @@ byId('setup').onsubmit = async (event) => {
     const m = match.model;
     const label = [...byId('model').options].find(o => o.value === m.id).text;
     state.model = m;
+    if(real) showClub(profileClubs.has(chosenClub)?chosenClub:
+      archived?.teams[0]?.code || 'pilot-'+match.pilotId+'-0');
     byId('activeModel').textContent = source + ' · ' + label + ' v' + m.version +
       ' · ' + m.window + ' ralli · En az ' + m.minAttempts + ' hücum' +
       (m.calibration ? ' · Kalibrasyon ' + m.calibration : ' · Verim ≤ −0,40');
@@ -1017,6 +1036,8 @@ byId('setup').onsubmit = async (event) => {
     byId('timeline').replaceChildren();
     byId('quality').textContent = '';
     byId('skill').value = 'SERVE';
+    if(!real) showClub('');
+    state.activeClubs=real ? archived?.teams.map(t=>t.code) || [0,1].map(i=>'pilot-'+match.pilotId+'-'+i) : null;
     Object.assign(state, {real,archived,rows:[],alarms:0,focus:null,target:null,pinned:false});
     byId('overview').hidden=true;
     byId('moment').textContent='Ralli bekleniyor';
@@ -1162,3 +1183,108 @@ function drawStudy() {
 }
 byId('drop').onchange=drawStudy;
 drawStudy();
+
+// Retrospective profile selection stays independent of detector windows.
+let careers=new Map();
+function showClub(code, before) {
+  if(byId('club').value!==code) {
+    byId('through').value='';
+    byId('club').value=code;
+  }
+  if(before!==undefined) byId('through').value=before;
+  const club=profileClubs.get(code), cutoff=byId('through').value;
+  const select=byId('athlete'), previous=select.value;
+  careers=new Map();
+  for(const match of club?.matches||[]) {
+    if(cutoff && match.row.date>=cutoff) continue;
+    for(const p of match.team.squad?.players||[]) {
+      if(!careers.has(p.key)) careers.set(p.key,{games:[],attempts:0});
+      const career=careers.get(p.key);
+      career.games.push({match,p});
+      career.attempts+=p.attempts;
+    }
+  }
+  select.replaceChildren();
+  for(const [id,c] of [...careers].sort((a,b)=>b[1].attempts-a[1].attempts)) {
+    const {p,match}=c.games.at(-1);
+    select.add(new Option('#'+p.shirt+' · '+(p.name||'İsimsiz')+' · '+c.games.length+' kadro'+
+      (p.linked?'':' · '+match.row.date+' tek kayıt'),id));
+  }
+  if(careers.has(previous)) select.value=previous;
+  select.disabled=!careers.size;
+  if(!careers.size) select.add(new Option(club?'Kayıt yok':'Önce takım seçin',''));
+  drawProfile();
+}
+const efficiency=p=>p.attempts?(p.kills-p.errors-p.blocks)/p.attempts:null;
+const ratioText=(a,b)=>b?pct(a,b)+' · '+a+'/'+b:'—';
+const printNet=v=>v==null?'—':v.toFixed(3).replace('.',',');
+function drawProfile(){
+  const selected=careers.get(byId('athlete').value);
+  const hint=byId('profileHint'), stats=byId('profileStats'), chart=byId('profileChart'), rows=byId('profileRows');
+  for(const box of [stats,chart,rows]) box.replaceChildren();
+  byId('profileDetails').hidden=!selected;
+  if(!selected) {
+    hint.textContent=byId('club').value?'Bu tarih aralığında kadro verisi yok.':'Oyuncuları görmek için takım seçin.';
+    return;
+  }
+  const {games}=selected;
+  const totals={attempts:0,kills:0,errors:0,blocks:0,serves:0,serveErrors:0,receptions:0,receptionErrors:0};
+  let volume=0;
+  const daily=new Map();
+  for(const {match,p} of games) {
+    for(const k in totals) totals[k]+=p[k];
+    volume+=match.team.squad.total;
+    const date=match.row.date;
+    if(p.attempts) {
+      if(!daily.has(date)) daily.set(date,{attempts:0,kills:0,errors:0,blocks:0});
+      for(const k in daily.get(date)) daily.get(date)[k]+=p[k];
+    }
+    const net=efficiency(p);
+    const button=element(chart,'button','');
+    button.onclick=()=>openArchive(match,null);
+    button.title=date+' · '+match.opponent.name+' · '+p.attempts+' hücum';
+    element(button,'span',date.slice(5)+' · '+match.opponent.name);
+    const track=element(button,'span','','track');
+    if(net!=null){
+      const bar=element(track,'i','');
+      bar.style.width=Math.abs(net)*50+'%';
+      bar.style[net<0?'right':'left']='50%';
+      bar.style.background=net<0?'var(--risk)':'#247f82';
+    }
+    element(button,'b',printNet(net));
+    const tr=rows.insertRow(0);
+    element(tr.insertCell(),'button',date+' · '+match.opponent.name).onclick=button.onclick;
+    for(const value of [p.shirt,printNet(net),ratioText(p.attempts,match.team.squad.total),
+      p.kills+' / '+p.errors+' / '+p.blocks,ratioText(p.receptionErrors,p.receptions),
+      ratioText(p.serveErrors,p.serves)]) tr.insertCell().textContent=value;
+    const refs=tr.insertCell();
+    for(const n of new Set(p.refs)) element(refs,'button','#'+n).onclick=()=>openArchive(match,n);
+    if(!p.refs.length) refs.textContent='—';
+  }
+  const dates=[...daily.keys()];
+  const diff=dates.length>1?efficiency(daily.get(dates.at(-1)))-efficiency(daily.get(dates.at(-2))):null;
+  hint.textContent=games.length+' kadro kaydı · '+games.filter(x=>x.p.attempts).length+' hücum yapılan maç · '+
+    (diff==null?'Değişim için iki ayrı tarihte hücum gerekli.':
+      dates.at(-2)+' → '+dates.at(-1)+' · Günlük verim farkı '+(diff>0?'+':'')+printNet(diff))+
+    ' · Az sayıda deneme kalıcı eğilim göstermez.';
+  for(const [label,value] of [['Hücum verimi',printNet(efficiency(totals))],['Hücum payı',ratioText(totals.attempts,volume)],
+    ['Manşet hatası',ratioText(totals.receptionErrors,totals.receptions)],['Servis hatası',ratioText(totals.serveErrors,totals.serves)]]){
+    const card=element(stats,'div','');
+    element(card,'small',label);
+    element(card,'strong',value);
+  }
+}
+byId('club').onchange=()=>{byId('through').value='';showClub(byId('club').value)};
+byId('through').onchange=()=>showClub(byId('club').value);
+byId('athlete').onchange=drawProfile;
+byId('historyRoster').onclick=()=>{
+  showClub(byId('historyTeam').value,byId('historyBefore').value);
+  byId('athletes').scrollIntoView();
+  if(!byId('athlete').disabled) byId('athlete').focus({preventScroll:true});
+};
+byId('browsePlayers').onclick=()=>{
+  showClub(byId('archiveFilter').value,'');
+  byId('config').close();
+  byId('athletes').scrollIntoView();
+  byId('athlete').focus({preventScroll:true});
+};

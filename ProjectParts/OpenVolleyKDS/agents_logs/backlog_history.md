@@ -235,3 +235,9 @@ Python analiz ve izleyici testleri, JS sözdizimi, Maven paketleme, HTTP ve Chro
 Gerçek maçlar seçili takıma süzüldü. Pilot ve tüm maçlar korundu. Simülatörde üç hayali takım arasından iki farklı takım seçilebiliyor.
 
 Python analiz ve izleyici testleri, JS sözdizimi, Maven paketleme, HTTP ve Chrome kabulü geçti. [Plan](../../../docs/V2-PLAYER-PLAN.md)
+
+## v2.32 · 2026-12-20
+
+Takıma özel kadro, geçmiş maç verimi, pay, servis ve manşet oranları ile hata rallileri eklendi. Tek maç, tarih sınırı ve iki ekran boyutu kontrol edildi.
+
+Python analiz ve izleyici testleri, JS sözdizimi, Maven paketleme, HTTP ve Chrome kabulü geçti. [Plan](../../../docs/V2-PLAYER-PLAN.md)

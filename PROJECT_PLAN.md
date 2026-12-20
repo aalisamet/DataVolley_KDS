@@ -1,5 +1,7 @@
 # OpenVolley geliştirme planı
 
+**v2.32 · [Oyuncu Merkezi](docs/V2-PLAYER-PLAN.md)** · Maç seç → DataVolley → Takımım → Takımın oyuncularını incele. Aynı menüde bir maç başlatabilir veya Simülasyon ile iki hayali takım seçebilirsiniz.
+
 **v2.29 · Final** · [Sunum](Reports/V2-Final.html) · [Kabul ve sürümler](Reports/V2-Final.md) · [Deney tablosu](ProjectParts/OpenVolleyKDS/reports/final-protocol.md) · [Yol haritası](docs/V2-FINAL-PLAN.md)
 
 **v2.15 teslimi** [Kabul, demo ve açık araştırmalar](Reports/V2-Rapor.md) · [V2 adımları ve kabul koşulları](docs/V2-PLAN.md) · [İş listesi](ProjectParts/OpenVolleyKDS/agents_logs/backlog.md)

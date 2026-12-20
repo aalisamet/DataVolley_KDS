@@ -87,3 +87,9 @@ python3 server.py
 Kök dizinde `bash ProjectParts/OpenVolleyKDS/acceptance.sh` beş pilotla çalışır. İsteğe bağlı arşiv varsa Nebraska sayımlarını da denetler. Yöntem bölümündeki grafik sabit deney raporundan gelir. Maç veya takım seçimi bu grafiği değiştirmez.
 
 Ek yerleşim testi için 189 maçlık yerel arşivle izleyiciyi açın. Playwright ve Chrome bulunan ortamda bu klasörde `node check_layout.cjs http://127.0.0.1:8090` çalıştırın. CHROME değişkeni tarayıcı yolunu belirler. Test 390 ve 1366 pikselde klavyeyle pilot, takım, bölge ve arşiv maçına geçer.
+
+## v2.32 · Takım ve oyuncu seçimi
+
+Sunucuyu güncel kodla çalıştırın. İlk açılışta #66 örneği korunur. **Maç seç → DataVolley → Takımım** altında seçim yapın. Karşılaşmalar otomatik süzülür. Maç açmadan **Takımın oyuncularını incele** ile kadroya geçebilirsiniz. Tüm maçlar seçeneği listenin sonunda kalır. **Simülasyon** seçeneğinde Mavi, Kırmızı ve Yeşil arasından farklı iki takım kullanılır. Java çalışıyor olmalıdır.
+
+**Takım geçmişi → Bu takımın oyuncuları** takım ve tarih sınırını aktarır. Oyuncu Merkezi maç öncesi inceleme için bitmiş maçları kullanır. Tarih boşsa tüm kayıtlar dahil olur. Ralli düğmesi kaynak maçı açar. Ekranda oyuncu kodu ve ad eşleşmesi aynı takım içinde aranır. Kadro bilgileri yerel tarayıcıya iletildiği için sunucuyu yalnız localhost üzerinde kullanın. Tek maçta değişim hesaplanmaz. Sıfır deneme çizgiyle gösterilir.

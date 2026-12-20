@@ -9,3 +9,7 @@ Mevcut maç analizini koru. Maç seçimi ve geçmiş incelemesi aynı takım kim
 **Kabul** · Tam arşiv ve beş pilotla önceki kabul, forma değişimi ve çakışma, takım ve tarih izolasyonu, kaynak bağlantıları, tek maç ve sıfır payda, iki ekran genişliği ve gerçek simülatörde takım seçimi. Ham kadroları depoya yazma.
 
 **Sınır** · Önceki önerideki kişisel eşik, yeniden eğitim ve otomatik KDS müdahalesi bu sürümlerin dışında. Arşiv betimsel kalır. Java sözleşmesi, model girdileri ve kayıtlı sonuçlar korunur.
+
+## Kabul kaydı
+
+Nebraska 16 profil, 22 maç, 2.598 hücum ve 76 manşet hatasıyla takım toplamlarına bağlandı. Tarih sınırı 14 Aralık iken 21 kayıt, ilk maç tarihi seçildiğinde sıfır kayıt kaldı. 390 ve 1366 pikselde takım seçimi, kadro, tarih, hata rallisi ve takım geçmişi geçişleri denetlendi. [Çalıştırma](../ProjectParts/OpenVolleyMonitor/README.md).

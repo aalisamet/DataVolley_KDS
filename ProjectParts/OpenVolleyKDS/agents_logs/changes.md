@@ -31,3 +31,7 @@ Feo DataVolley sınırıyla dört P0, dört koşullu P1 ve veri yeterliliğine b
 ## v2.19 · 2026-12-20
 
 Feo mevcut maçlarla ilerlemeyi ve SRE çalışmalarını teslim sonrasına ayırmayı seçti. Profesyonel uzman gerektirmeyen değerlendirme ve anlaşılır ekran tasarımı planlandı. [Kapsam](../../../docs/V2-FINAL-PLAN.md)
+
+## v2.30–32 · 2026-12-20
+
+Takımı önce seç, ardından maçları ve kadroyu o takım içinde göster. Tek maçta mevcut ölçümleri koru. Kimlik eşleşmesi, pilot ayrımı ve geriye uyum [planda](../../../docs/V2-PLAYER-PLAN.md). Java API ve model eşikleri değişmedi. Python izleyicisi mevcut simülasyon alanlarını isteğe bağlı iletir.

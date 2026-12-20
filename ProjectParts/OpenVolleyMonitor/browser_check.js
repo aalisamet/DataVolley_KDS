@@ -7,6 +7,21 @@ const ready = setInterval(() => {
     if (byId('overview').hidden || !byId('focusTitle').textContent.includes('#66 · HOME 02') ||
         !byId('metrics').textContent.includes('5/7') || !byId('metrics').textContent.includes('1/5'))
       throw Error('Example summary');
+    if(byId('club').value!=='pilot-2019-03-01-0' || byId('profileRows').children.length!==1 ||
+       !byId('profileHint').textContent.includes('iki ayrı') || efficiency({attempts:0})!==null)
+      throw Error('Single match');
+    if(archiveRows.length===189){
+      showClub('US-98');
+      if(careers.size!==16 || byId('profileRows').children.length!==22 ||
+         byId('athletes').textContent.match(/NaN|undefined|null/)) throw Error('Athlete stats');
+      byId('through').value='2019-12-14';showClub('US-98');
+      if(byId('profileRows').children.length!==21) throw Error('Athlete date');
+      byId('through').value='2019-09-01';showClub('US-98');
+      if(careers.size || !byId('profileDetails').hidden || byId('profileRows').children.length)
+        throw Error('Empty roster');
+      showClub('pilot-2019-03-01-0');
+      if(careers.size!==14 || byId('through').value) throw Error('Roster reset');
+    }
     if (archiveRows.length === 189) {
       if (byId('pilot').options.length !== 194 || byId('historyRows').children.length !== 22 ||
           !byId('historyMetrics').textContent.includes('16 / 22')) throw Error('Archive summary');
@@ -18,6 +33,9 @@ const ready = setInterval(() => {
         const m=nebraska.find(x=>x.row.date===date);
         if (priorFor(m.row,m.side).length!==n) throw Error('History cutoff');
       }
+      byId("historyBefore").value="2019-12-14";byId("historyRoster").click();
+      if(byId("club").value!=="US-98" || byId("profileRows").children.length!==21) throw Error("History profile");
+      byId("historyBefore").value="";
       const b5=byId('regionGrid').querySelector('[data-zone="5"]');
       if (!b5.textContent.includes('17/179') || !byId('regionGrid').querySelector('[data-zone="3"]').textContent.includes('Az veri')) throw Error('Region coverage');
       b5.click();
