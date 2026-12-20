@@ -223,3 +223,9 @@ Python analiz ve izleyici testleri, JS sözdizimi, Maven paketleme, HTTP ve Chro
 Beş pilotla arşivsiz kabul ve tam arşiv kabulü, 2.500 kontrollü çalıştırmanın tekrarı, 16 sayfalık sunum ve canlı panelin iki genişlikte denetimi tamamlandı.
 
 Python analiz ve izleyici testleri, JS sözdizimi, Maven paketleme, HTTP ve Chrome kabulü geçti. [Plan](../../../docs/V2-FINAL-PLAN.md)
+
+## v2.30 · 2026-12-20
+
+189 maçta kadro kimlikleri tarandı. Nebraska 16 profil, 352 kadro kaydı ve 2.598 hücum ile doğrulandı.
+
+Python analiz ve izleyici testleri, JS sözdizimi, Maven paketleme, HTTP ve Chrome kabulü geçti. [Plan](../../../docs/V2-PLAYER-PLAN.md)

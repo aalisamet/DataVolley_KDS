@@ -1,5 +1,11 @@
 # Açık işler
 
+[Oyuncu Merkezi](../../../docs/V2-PLAYER-PLAN.md)
+
+| Sürüm | İş |
+|---|---|
+| v2.31 | Takım seçimi |
+| v2.32 | Oyuncu merkezi |
 [Uygulama ve kabul ayrıntıları](../../../docs/V2-PLAN.md)
 
 [Final planı](../../../docs/V2-FINAL-PLAN.md) · v2.20–29 tamamlandı. Uzman incelemesi ve SRE teslim dışında.

@@ -6,6 +6,7 @@ from pathlib import Path
 from urllib.parse import unquote
 
 from check_mapping import mapped_points
+from roster import roster_pair
 from inventory import REPORTS, section
 
 MANIFEST = json.loads((REPORTS / 'v2-candidates.json').read_text())
@@ -74,14 +75,17 @@ def reception_splits(rows, side):
 def summary(path, key):
     # Caller checks the pinned digest on every listing, including cache hits.
     entry = ARCHIVE[key]
-    names = teams(path.read_bytes())
+    raw = checked_bytes(path,entry)
+    names = teams(raw)
     rows = list(mapped_points(path))
     if not rows or len(rows) != entry['rallies'] or rows[0]['matchId'] != entry['sha256']:
         raise ValueError('Arşiv özeti doğrulanamadı.')
+    clubs = [entry['group']+'-'+code for code,_ in names]
+    squads = roster_pair(raw,rows,clubs,key)
     return dict(id=key, date=key[:10], group=entry['group'], warnings=entry['warnings'],
-                teams=[dict(code=entry['group']+'-'+code, name=name, stats=metrics(rows, side), zones=service_zones(rows,side),
+                teams=[dict(squad=squad, code=entry['group']+'-'+code, name=name, stats=metrics(rows, side), zones=service_zones(rows,side),
                             rotations={} if entry['warnings'] else reception_splits(rows, side))
-                       for (code,name),side in zip(names, ('HOME','AWAY'))])
+                       for (code,name),side,squad in zip(names, ('HOME','AWAY'), squads)])
 
 
 def history(folder):
