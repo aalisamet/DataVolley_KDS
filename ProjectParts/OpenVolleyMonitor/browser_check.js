@@ -30,6 +30,8 @@ const ready = setInterval(() => {
     const at=n=>alarmAt([sampleHit],state.rows.slice(0,n));
     if(at(65) || !at(66).active || at(state.rows.length).active) throw Error("Alarm lifecycle");
     const home = document.querySelector('[data-side=HOME]');
+    if([...document.querySelectorAll("#studyRows progress")].map(b=>b.value).join()!=="38,83,79,57,93") throw Error("Study");
+    for(const option of byId("drop").options) {byId("drop").value=option.value;drawStudy()}
     const hhi=ids=>attackConcentration([{rally:{touches:ids.map(playerId=>({
       playerId,team:'HOME',skill:'ATTACK',evaluationCode:'#'}))}}],'HOME');
     if(hhi([1,1]).hhi!==1 || Math.abs(hhi([1,2,3,4,5]).hhi-.2)>1e-9 || hhi([]) ||

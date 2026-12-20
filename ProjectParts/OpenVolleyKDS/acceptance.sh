@@ -6,7 +6,7 @@ scratch=$(mktemp -d)
 pid=""
 cleanup() {
   if [[ -n "$pid" ]]; then kill "$pid" 2>/dev/null || true; wait "$pid" || true; fi
-  rm -f "$scratch"/{java.log,comparison.json,reception.json,context.json}
+  rm -f "$scratch"/{java.log,comparison.json,reception.json,context.json,controlled.json}
   rmdir "$scratch"
 }
 trap cleanup EXIT
@@ -29,6 +29,8 @@ port=$(sed -nE 's/.*Tomcat started on port ([0-9]+).*/\1/p' "$scratch/java.log" 
 export OV_SIMULATOR="http://127.0.0.1:$port"
 python3 analysis/test_matches.py --simulator "$OV_SIMULATOR"
 cd ../OpenVolleyMonitor
+python3 controlled_study.py > "$scratch/controlled.json"
+cmp "$scratch/controlled.json" ../OpenVolleyKDS/reports/controlled.json
 python3 -m unittest discover
 python3 validate_context.py > "$scratch/context.json"
 cmp "$scratch/context.json" ../OpenVolleyKDS/reports/v2-validation.json

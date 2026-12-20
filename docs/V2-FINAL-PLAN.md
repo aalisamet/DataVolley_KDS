@@ -1,6 +1,6 @@
 # OpenVolley · Mevcut verilerle final yol haritası
 
-20 Aralık 2026 · v2.19 plan kaydı · Çalışan uygulama [v2.18](https://github.com/aalisamet/DataVolley_KDS/commit/fa51a803de1f51ff75b5fe0160c42501105e8f8d)
+20 Aralık 2026 · v2.19 planı, v2.20–29 [teslim kaydı](../Reports/V2-Final.md). Aşağıdaki plan ilk kapsamı korur.
 
 **Final sorusu** Antrenör işaretli bir rallide neyin değiştiğini, bunun geçmişte ne kadar sık görüldüğünü ve hangi temasları incelemesi gerektiğini anlayabiliyor mu? Kontrollü koşullarda bu değişimi kaç fırsatta yakalıyoruz?
 

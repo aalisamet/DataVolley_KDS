@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OpenVolley v2.29</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0e1c29;color:#f1f6fa;font:clamp(18px,2.1vw,36px)/1.38 Arial,sans-serif}main{max-width:1600px;margin:auto}
+section{min-height:95vh;padding:7vh 7vw 12vh;display:flex;flex-direction:column;justify-content:center}
+[hidden]{display:none}h1,h2{font-size:1.8em;line-height:1.12;margin:0 0 .55em;letter-spacing:-.035em}h1{font-size:2.8em;max-width:14em}p{margin:.45em 0;max-width:46em}strong,small,a{color:#88e4cd}small{font-size:.7em;margin-top:2em}a{text-underline-offset:.18em}table{width:100%;border-collapse:collapse;margin:.5em 0;font-size:.88em}td,th{text-align:right;border-bottom:1px solid #416076;padding:.36em}td:first-child,th:first-child{text-align:left}th{color:#88e4cd}nav{position:fixed;right:4%;bottom:3%;background:#0e1c29;padding:.3em;font-size:.72em}button{font:inherit;cursor:pointer;color:inherit;background:#18374b;border:1px solid #517184;border-radius:.25em;padding:.35em .65em}button:hover,button:focus{background:#295c73}output{display:block;color:#ffbf8e;margin:.8em 0}#score{font-size:1.6em}meter{width:100%;height:1.3em}#n{margin:0 1em} @media print{nav{display:none}section[hidden],section{display:flex;height:100vh;break-after:page}body{background:white;color:black}a,strong,small,output{color:#17536a}}
+code{overflow-wrap:anywhere} @media(max-width:600px){section{padding:4vh 4vw 15vh}table{font-size:.74em}th,td{overflow-wrap:anywhere}h1{font-size:2em}}</style>
+<main>
+<section><p><strong>OpenVolley KDS · v2.29</strong></p><h1>Voleybolda maç içi performans düşüşü</h1><p>Bir antrenör hangi rallileri yeniden incelemeli?</p><small>Bitirme projesi, Aralık 2026</small></section>
+<section><h2>Rotasyon ve oyuncu farklı sorulara yanıt verir</h2>
+<p><strong>Takım.</strong> Servisi karşılayan takım aynı rotasyonda beklenenden sık puan kaybediyor mu? P4, pasörün ralli başındaki rotasyon konumunu gösterir.</p>
+<p><strong>Oyuncu.</strong> Son hücumların verimi, oyuncunun o ana kadarki performansından ne kadar uzaklaştı?</p>
+<small><a href="https://doi.org/10.24685/jsvr.27.1_1">Rotasyon ve side-out araştırması</a> ve <a href="https://doi.org/10.3390/ijerph17176326">pasör ve manşet bağlamı</a>. DVW kayıtlarından pasör hareketi veya birinci tempo imkânı çıkarmadık.</small></section>
+<section><h2>Beş maçta 828 ralliyi izledik</h2>
+<p>Java simülatörü kontrollü kayıplar üretir. Python izleyicisi gerçek maçları doğrulanmış DVW dosyalarından okur. İki kaynak aynı analiz motorunu kullanır.</p>
+<table><tr><th>Eğitim</th><th>Eşik ayarı</th><th>Test</th><th>Uygun ralli</th></tr><tr><td>2012, 2015</td><td>2018</td><td>2019</td><td>193</td></tr><tr><td>2012, 2015, 2018</td><td>2019</td><td>2020</td><td>177</td></tr></table>
+<p>İki rallide servis bilgisi belirsizdi. Bu puanları skorda koruduk ve rotasyon hesabından çıkardık.</p>
+<small><a href="../ProjectParts/OpenVolleyKDS/reports/quality.md">Veri kalitesi</a> ve <a href="../ProjectParts/OpenVolleyKDS/reports/protocol.md">deney protokolü</a></small></section>
+<section><h2>Altıncı ralli alarmı nasıl değiştirir?</h2>
+<p>Kontrollü P4 örneğinde ilk beş kayıp CUSUM değerini 2,50’ye taşır. Kural, alarm için eşiğin kesin olarak aşılmasını gerektirir.</p>
+<p>S = max(0, önceki S + 0,65 − kazanım − 0,15)</p>
+<p><button onclick="point(0)">Altıncı ralliyi kaybet</button> <button onclick="point(1)">Altıncı ralliyi kazan</button></p>
+<meter min="0" max="3" value="2.5" aria-label="CUSUM"></meter>
+<output id="score">2,50 eşik değerinde alarm yok</output>
+<small><a href="../ProjectParts/OpenVolleyKDS/reports/validation.md">P4 kontrollü maç kabulü</a></small></section>
+<section><h2>Aynı olasılıkla iki CUSUM yöntemi</h2>
+<p><strong>Fark yöntemi</strong> beklenen kazanım ile sonuç arasındaki farktan 0,15 tolerans çıkarır. Birikim sıfırın altına inmez.</p>
+<p><strong>Olabilirlik yöntemi</strong> normal olasılığın %25 azalması varsayımını sınar. Kazanımda ln(p₁/p₀), kayıpta ln((1−p₁)/(1−p₀)) ekler.</p>
+<p>Her yöntem için ayrı eşik seçtik. Kalibrasyonda uygun rallilerin en fazla %10’u sınırı geçti.</p>
+<small><a href="https://doi.org/10.1093/biostatistics/1.4.441">Steiner ve arkadaşlarının risk ayarlı CUSUM yaklaşımı</a> ve <a href="../ProjectParts/OpenVolleyKDS/reports/likelihood.md">projedeki uyarlama</a></small></section>
+<section><h2>Eşik seçimi alarm sayısını değiştiriyor</h2>
+<table><tr><th>Rotasyon yöntemi</th><th>2019</th><th>2020</th><th>Toplam alarm</th></tr>
+<tr><td>%65, sabit eşik</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>%65, öğrenilen eşik</td><td>4</td><td>7</td><td>11</td></tr>
+<tr><td>Genel oran</td><td>7</td><td>7</td><td>14</td></tr>
+<tr><td>Rotasyona göre fark</td><td>7</td><td>10</td><td>17</td></tr>
+<tr><td>Rotasyona göre olabilirlik</td><td>5</td><td>7</td><td>12</td></tr></table>
+<p>Yalnız eşiği değiştirince 11 alarm oluştu. Uzman etiketi olmadan bu alarmların kaçının yararlı olduğunu ölçemiyoruz.</p>
+<small><a href="../ProjectParts/OpenVolleyKDS/reports/comparison.md">Aynı 370 test rallisinde beş ayar</a></small></section>
+<section><h2>66. rallide sabit kural neden sessiz kaldı?</h2>
+<p>2019 maçında ev sahibinin 02 numaralı oyuncusu 57–66 aralığında beş hücum yaptı. Bir sayı ve iki hata ile verimi <strong>−0,20</strong> oldu. Sabit sınır −0,40 idi.</p>
+<p>Önceki dokuz hücumu hesaba katan model 0,2783 bekliyordu. Sapma −0,4783 oldu ve −0,3737 sınırının altına indi.</p>
+<p><strong>İnceleme önerisi</strong> Bu beş hücumun öncesindeki manşet ve pas koşullarını karşılaştırın.</p>
+<small><a href="OpenVolley-Final.pdf#page=4">Vaka hesabı</a> ve <a href="http://127.0.0.1:8090">yerel izleyici</a></small></section>
+<section><h2>02 numaranın hücum payı 51,43 puan arttı</h2>
+<p>47–56 · 1/5 · %20</p><meter min="0" max="1" value="0.2" aria-label="Önceki pay"></meter>
+<p>57–66 · 5/7 · %71,43</p><meter min="0" max="1" value="0.7143" aria-label="Güncel pay"></meter>
+<p>04’ün bu oyuncuya verdiği eşleşmiş pasların oranı da 1/3’ten 4/6’ya yükseldi. İki ölçüm aynı hücumları içeriyor.</p>
+<small>Yük değişimi tek başına alarm açmaz. Pas dağılımında %80 eşleşme koşulu bir tasarım varsayımıdır.</small></section>
+<section><h2>Önce 65 ve 66’yı inceleyelim</h2>
+<table><tr><th>Ralli</th><th>Servis</th><th>Manşet</th><th>Bölge</th></tr>
+<tr><td>65</td><td>05</td><td>07</td><td>9</td></tr>
+<tr><td>66</td><td>05</td><td>14</td><td>6</td></tr></table>
+<p>İki hücum hatası da P6’da. Manşet ve pas dizisini 58 ve 63 ile karşılaştırın.</p>
+<p><strong>Karşı bulgu</strong> 61’de blok teması sonrası oyun sürdü. Beş hücumda doğrudan blok kaybı yok.</p>
+<small>İki hata kalıcı bir rotasyon zayıflığı göstermeye yetmez.</small></section>
+<section><h2>Manşet bilgisi bu pilotta hatayı artırdı</h2>
+<p>Devam eden 287 rallide iki yöntemi aynı gözlemlerle sınadık. Brier skoru düştükçe olasılık tahmini iyileşir.</p>
+<table><tr><th>Test maçı</th><th>Rotasyon</th><th>Rotasyon ve manşet</th></tr><tr><td>2019</td><td>0,25143</td><td>0,25586</td></tr><tr><td>2020</td><td>0,24509</td><td>0,24828</td></tr></table>
+<p>Manşet modelini deney aşamasında bıraktık. İki test maçıyla lig geneline ilişkin sonuç çıkaramayız.</p>
+<small><a href="../ProjectParts/OpenVolleyKDS/reports/reception.md">Manşet sonrası tahmin deneyi</a></small></section>
+<section><h2>47 alarmın her biri kaynak rallilere bağlandı</h2>
+<p>Beş maç ve dokuz çalıştırmada açıklamasız alarm, yinelenen kimlik veya kurala aykırı bağ görmedik. Aynı maç farklı yöntemlerle tekrar işlendi.</p>
+<p>2019’da öğrenilmiş fark modeli 7 rotasyon ve 5 oyuncu alarmı verdi. 2020’de 10 rotasyon alarmı oluştu.</p>
+<small><a href="../ProjectParts/OpenVolleyKDS/reports/v2-validation.md">Denetim sonuçları</a> · Yazılım tutarlılığını ölçtük. Saha doğruluğu henüz bilinmiyor.</small></section>
+<section><h2>Yeni model için veri kararı</h2><p>Beş pilot maç farklı organizasyonlardan geliyor. Ham kayıtları dağıtmıyoruz. Yeni 199 adayın 189’u yapısal kontrolden geçti. Eğitim izni ve sezon bilgileri doğrulanmayı bekliyor.</p>
+<p>Çok değişkenli modeli erteledik. Sonraki deney için aynı organizasyondan bağımsız maç grupları gerekiyor.</p>
+<small><a href="../ProjectParts/OpenVolleyKDS/reports/v2-ml-decision.md">Veri kararı</a> · Proje kökünde <code>bash ProjectParts/OpenVolleyKDS/acceptance.sh</code></small></section>
+<section><h2>Nebraska’da P5 ile B5 neden farklı?</h2>
+<p><strong>P5 · Pasör konumu.</strong> 22 maçta 234 karşılamanın 22’si hatalı. Diğer rotasyonlarda 54/1.076. P5 hata oranı 13 maçta daha yüksek.</p>
+<p><strong>B5 · Servis bölgesi.</strong> 179 eşleşmiş manşette 17 hata. B3’te tek temas var. 1/1 ile bölgeyi riskli ilan etmiyoruz.</p>
+<small>İki ayrı dağılım P5 ile B5’in birlikte sorun yarattığını göstermez. 14 Aralık karşılaştırmasında yalnız önceki 21 maç kullanılır.</small></section>
+<section><h2>Hangi oyun fazı değişti?</h2><p>Her rotasyonda servis atarken kazanılan rallileri ve karşılama başarısını ayrı gösteriyoruz. Yedi maçta rotasyon şüpheli olduğu için iki fazı da kapatıyoruz.</p>
+<p>İki 10 rallilik aralıkta oyuncu hücum paylarının karelerini topluyoruz. Beş eşit payda HHI 0,20 olur. Tek oyuncuda 1,00 olur.</p><small>Oyuncu grubu ve deneme sayısı değişebilir. Yoğunlaşma tek başına alarm üretmez.</small></section>
+<section><h2>Düşüşü yakalamanın bir bedeli var</h2><p>%25 göreli düşüş · 100 ortak tohum · 41–80. adımlar</p>
+<table><thead><tr><th>Yöntem</th><th>Yakalanan / 100</th><th>Kontrol / 100 fırsat</th></tr></thead><tbody><tr><td>Sabit rotasyon</td><td><progress max="100" value="38" aria-label="Sabit rotasyon" style="width:9vw"></progress> 38</td><td>0,57</td></tr>
+<tr><td>Fark CUSUM</td><td><progress max="100" value="83" aria-label="Fark CUSUM" style="width:9vw"></progress> 83</td><td>4,12</td></tr>
+<tr><td>Olabilirlik</td><td><progress max="100" value="79" aria-label="Olabilirlik" style="width:9vw"></progress> 79</td><td>4,90</td></tr>
+<tr><td>Sabit hücum</td><td><progress max="100" value="57" aria-label="Sabit hücum" style="width:9vw"></progress> 57</td><td>0,60</td></tr>
+<tr><td>Öğrenilmiş hücum</td><td><progress max="100" value="93" aria-label="Öğrenilmiş hücum" style="width:9vw"></progress> 93</td><td>3,17</td></tr>
+</tbody></table>
+<small>Kontrolde düşüş yok. Daha sık alarm da daha çok yakalama sağlayabilir. <a href="../ProjectParts/OpenVolleyKDS/reports/final-protocol.md">Deney kuralları ve gecikmeler</a></small></section>
+<section><h2>Sonuçları nerede kullanabiliriz?</h2><p>Kontrollü dizilerde değişimin başlangıcını biliyoruz. Gerçek maçlarda alarmın temaslara kadar izini sürebiliyoruz.</p><p>Uzman etiketi olmadan gerçek maç doğruluğu, hatanın nedeni ve önerinin maça etkisi belirsiz kalıyor.</p><small>Sunum akışı · P4 → #66 → Nebraska → kontrollü deney</small></section>
+</main>
+<nav><button onclick="go(i-1)" aria-label="Önceki">‹</button><span id="n"></span><button onclick="go(i+1)" aria-label="Sonraki">›</button></nav>
+<script>
+const pages=[...document.querySelectorAll('section')];
+let i=0;
+function go(k){i=Math.min(pages.length-1,Math.max(0,k));pages.forEach((p,j)=>p.hidden=i!==j);document.getElementById('n').textContent=(i+1)+' / '+pages.length;location.hash=i+1;scrollTo(0,0)}
+function point(y){let s=3-y;document.querySelector('meter[aria-label=CUSUM]').value=s;document.getElementById('score').textContent=s>2.5?'3,00 ile yeni alarm':'2,00 ile toparlanma, alarm yok'}
+onkeydown=e=>{if(e.key==='ArrowRight')go(i+1);if(e.key==='ArrowLeft')go(i-1)};
+onhashchange=()=>go(Number(location.hash.slice(1)||1)-1||0);
+onhashchange();
+</script></html>

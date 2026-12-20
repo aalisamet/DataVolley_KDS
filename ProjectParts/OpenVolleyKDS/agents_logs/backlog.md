@@ -2,11 +2,9 @@
 
 [Uygulama ve kabul ayrıntıları](../../../docs/V2-PLAN.md)
 
-[Final planı](../../../docs/V2-FINAL-PLAN.md) · v2.18 çalışan uygulama, v2.19 plan. Aşağıdaki işler henüz geliştirilmedi. SRE ve uzman incelemesi teslim dışında.
+[Final planı](../../../docs/V2-FINAL-PLAN.md) · v2.20–29 tamamlandı. Uzman incelemesi ve SRE teslim dışında.
 
-| Sürüm | Öncelik ve bağımlılık | Çıktı | Kapanış koşulu |
-|---|---|---|---|
-| v2.29 | P0 · 20–26 | Final kabulü ve güncel sunum | Tek komutla regresyon, iki gerçek vaka, kontrollü deney grafiği ve açık sınırlılıklar |
+
 
 ## V1 seçmeli iş
 

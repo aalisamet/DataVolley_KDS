@@ -128,3 +128,5 @@ Bu bölüm ilk simülatör kabulünü kaydeder. Analiz ve gerçek DVW pilotları
 - [x] v2.27 · P1–P6 için servis ve karşılama kazanımları 12 hücrede ayrıldı. Eksikler dışlandı ve hücrelerden kaynaklara geçiş sınandı.
 
 - [x] v2.28 · Aynı sette iki 10 rallilik pencerede HHI, oyuncular ve deneme sayıları gösteriliyor. Eksik kayıt ve set sınırı sınandı.
+
+- [x] v2.29 · Beş pilotla arşivsiz kabul ve tam arşiv kabulü, 2.500 kontrollü çalıştırmanın tekrarı, 16 sayfalık sunum ve canlı panelin iki genişlikte denetimi tamamlandı.

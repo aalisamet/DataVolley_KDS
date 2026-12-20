@@ -1,6 +1,6 @@
 # OpenVolley KDS
 
-**Çalışan uygulama v2.18** · [v2.19 final yol haritası ve kabul koşulları](docs/V2-FINAL-PLAN.md) · Sıradaki iş v2.20 deney protokolü. Yeni özellikler plan aşamasında.
+**v2.29 · Final** · [Sunum](Reports/V2-Final.html) · [Kabul ve sürümler](Reports/V2-Final.md) · [Deney tablosu](ProjectParts/OpenVolleyKDS/reports/final-protocol.md) · [Yol haritası](docs/V2-FINAL-PLAN.md)
 
 Voleybolda rotasyon kayıplarını ve oyuncunun hücum verimindeki düşüşü izler. Her alarmdan kaynak rallilere dönebilirsiniz.
 

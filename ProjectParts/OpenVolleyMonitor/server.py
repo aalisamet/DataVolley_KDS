@@ -73,7 +73,10 @@ class Monitor(BaseHTTPRequestHandler):
     def dashboard_html(self):
         rows = list(history(self.server.dvw_dir))
         encoded = json.dumps(rows, separators=(',', ':')).replace('<', r'\u003c')
-        return (ROOT / 'dist/index.html').read_text().replace('<!--ARCHIVE-->', encoded)
+        study = (ROOT.parent / 'OpenVolleyKDS/reports/controlled.json').read_text()
+        return ((ROOT / 'dist/index.html').read_text()
+                .replace('<!--STUDY-->', study.replace('<', r'\u003c'))
+                .replace('<!--ARCHIVE-->', encoded))
 
     def do_GET(self):
         url = urlsplit(self.path)

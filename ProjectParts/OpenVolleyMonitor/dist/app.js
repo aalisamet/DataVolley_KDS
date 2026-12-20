@@ -1111,3 +1111,25 @@ function renderConcentration() {
   if(players.length===2 && players[0]!==players[1]) element(panel,'b','Hücum eden oyuncular farklı. Değerleri doğrudan karşılaştırmayın.');
   element(panel,'p','Oyuncu paylarının kareleri toplamı. Beş eşit pay 0,20, tek hücumcu 1,00. Az deneme ve taktik tercihler değeri değiştirebilir. Alarm üretmez.');
 }
+
+function drawStudy() {
+  const study=JSON.parse(byId('study').textContent);
+  const body=byId('studyRows');
+  body.replaceChildren();
+  for(const [key,label] of Object.entries({rotationFixed:'Sabit rotasyon',difference:'Fark CUSUM',
+     likelihood:'Olabilirlik CUSUM',attackFixed:'Sabit hücum',attackLearned:'Öğrenilmiş hücum'})) {
+    const m=study[byId('drop').value][key];
+    const row=body.insertRow();
+    element(row,'th',label);
+    const cell=row.insertCell();
+    const bar=element(cell,'progress','');
+    bar.max=100;
+    bar.value=m.tp;
+    bar.setAttribute('aria-label',label);
+    cell.append(' '+m.tp+'/100');
+    row.insertCell().textContent=m.delay.median??'—';
+    row.insertCell().textContent=study.control[key].extraPer100.toFixed(2).replace('.',',');
+  }
+}
+byId('drop').onchange=drawStudy;
+drawStudy();

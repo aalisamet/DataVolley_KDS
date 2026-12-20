@@ -81,3 +81,9 @@ python3 server.py
 ```
 
 İçe aktarıcı yalnız sabit SHA-256 ile eşleşen 189 kaydı kullanıcı veri dizinine kopyalar. Ham dosyaları Git'e eklemeyin. Yeni arşiv olmadan beş pilot kullanılabilir. [Nebraska incelemesi](../OpenVolleyKDS/reports/v2-team-history.md) örnek hesapları ve sınırlılıkları içerir.
+
+## v2.29 · Ekranı doğrulama
+
+Kök dizinde `bash ProjectParts/OpenVolleyKDS/acceptance.sh` beş pilotla çalışır. İsteğe bağlı arşiv varsa Nebraska sayımlarını da denetler. Yöntem bölümündeki grafik sabit deney raporundan gelir. Maç veya takım seçimi bu grafiği değiştirmez.
+
+Ek yerleşim testi için 189 maçlık yerel arşivle izleyiciyi açın. Playwright ve Chrome bulunan ortamda bu klasörde `node check_layout.cjs http://127.0.0.1:8090` çalıştırın. CHROME değişkeni tarayıcı yolunu belirler. Test 390 ve 1366 pikselde klavyeyle pilot, takım, bölge ve arşiv maçına geçer.

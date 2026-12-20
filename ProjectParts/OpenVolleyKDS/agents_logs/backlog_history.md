@@ -217,3 +217,9 @@ Python analiz ve izleyici testleri, JS sözdizimi, Maven paketleme, HTTP ve Chro
 Aynı sette iki 10 rallilik pencerede HHI, oyuncular ve deneme sayıları gösteriliyor. Eksik kayıt ve set sınırı sınandı.
 
 Python analiz ve izleyici testleri, JS sözdizimi, Maven paketleme, HTTP ve Chrome kabulü geçti. [Plan](../../../docs/V2-FINAL-PLAN.md)
+
+## v2.29 · 2026-12-20
+
+Beş pilotla arşivsiz kabul ve tam arşiv kabulü, 2.500 kontrollü çalıştırmanın tekrarı, 16 sayfalık sunum ve canlı panelin iki genişlikte denetimi tamamlandı.
+
+Python analiz ve izleyici testleri, JS sözdizimi, Maven paketleme, HTTP ve Chrome kabulü geçti. [Plan](../../../docs/V2-FINAL-PLAN.md)
