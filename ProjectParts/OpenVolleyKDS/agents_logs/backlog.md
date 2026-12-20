@@ -6,7 +6,6 @@
 
 | Sürüm | Öncelik ve bağımlılık | Çıktı | Kapanış koşulu |
 |---|---|---|---|
-| v2.28 | P1 · 20–21 | Hücum yoğunlaşması veya servis hatası EWMA deneyi | Önce HHI. EWMA yalnız eşit alarm bütçesiyle ek fayda incelenebiliyorsa. Varsayılan alarm açılmaz. |
 | v2.29 | P0 · 20–26 | Final kabulü ve güncel sunum | Tek komutla regresyon, iki gerçek vaka, kontrollü deney grafiği ve açık sınırlılıklar |
 
 ## V1 seçmeli iş

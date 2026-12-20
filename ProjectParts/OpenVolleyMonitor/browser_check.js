@@ -30,6 +30,17 @@ const ready = setInterval(() => {
     const at=n=>alarmAt([sampleHit],state.rows.slice(0,n));
     if(at(65) || !at(66).active || at(state.rows.length).active) throw Error("Alarm lifecycle");
     const home = document.querySelector('[data-side=HOME]');
+    const hhi=ids=>attackConcentration([{rally:{touches:ids.map(playerId=>({
+      playerId,team:'HOME',skill:'ATTACK',evaluationCode:'#'}))}}],'HOME');
+    if(hhi([1,1]).hhi!==1 || Math.abs(hhi([1,2,3,4,5]).hhi-.2)>1e-9 || hhi([]) ||
+       hhi([1,null]) || document.querySelectorAll('#concentration progress').length!==2)
+       throw Error('HHI');
+    const savedFocus=state.focus;
+    state.focus=state.rows.find(r=>r.rally.setNumber===2).rally.sequence;
+    renderConcentration();
+    if(document.querySelector('#concentration progress')) throw Error('HHI set boundary');
+    state.focus=savedFocus;
+    renderConcentration();
     for(const side of ['HOME','AWAY']){
       const groups=phaseGroups(state.rows,side);
       const recv=groups.flatMap(g=>g[0]), serve=groups.flatMap(g=>g[1]);

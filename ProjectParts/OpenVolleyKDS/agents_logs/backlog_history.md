@@ -211,3 +211,9 @@ Python analiz ve izleyici testleri, JS sözdizimi, Maven paketleme, HTTP ve Chro
 P1–P6 için servis ve karşılama kazanımları 12 hücrede ayrıldı. Eksikler dışlandı ve hücrelerden kaynaklara geçiş sınandı.
 
 Python analiz ve izleyici testleri, JS sözdizimi, Maven paketleme, HTTP ve Chrome kabulü geçti. [Plan](../../../docs/V2-FINAL-PLAN.md)
+
+## v2.28 · 2026-12-20
+
+Aynı sette iki 10 rallilik pencerede HHI, oyuncular ve deneme sayıları gösteriliyor. Eksik kayıt ve set sınırı sınandı.
+
+Python analiz ve izleyici testleri, JS sözdizimi, Maven paketleme, HTTP ve Chrome kabulü geçti. [Plan](../../../docs/V2-FINAL-PLAN.md)

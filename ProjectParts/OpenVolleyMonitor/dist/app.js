@@ -314,6 +314,7 @@ function inspectRow({rally, analysis, context}, scroll = true, target = null) {
   byId('latest').hidden=rally.sequence===state.rows.length && !state.pinned;
   state.target=target;
   priorPanel();
+  renderConcentration();
   overview(rally, analysis, context, target);
   if (state.rows.length) {
     byId('plotSet').value=rally.setNumber;
@@ -534,6 +535,7 @@ function advice(data) {
 function dashboard() {
   renderPhases();
   priorPanel();
+  renderConcentration();
   const own = dataFor(state.side), rival = dataFor(opposite(state.side));
   for (const id of ['advice','kpis','comparison','rotationChart','players','sets']) byId(id).replaceChildren();
   for (const data of [own,rival]) advice(data);
@@ -1068,4 +1070,44 @@ function renderPhases() {
       };
     });
   });
+}
+
+function attackConcentration(rows,side) {
+  const counts=new Map();
+  let total=0;
+  for(const {rally:r} of rows) for(const t of r.touches) {
+    if(t.team!==side || t.skill!=='ATTACK') continue;
+    if(!t.playerId || t.playerId==='?' || !['#','=','/','+','-','!'].includes(t.evaluationCode)) return null;
+    counts.set(t.playerId,(counts.get(t.playerId)||0)+1);
+    total++;
+  }
+  if(!total) return null;
+  const hhi=[...counts.values()].reduce((s,n)=>s+(n/total)**2,0);
+  return {hhi,total,players:[...counts.keys()].sort()};
+}
+
+function renderConcentration() {
+  const panel=byId('concentration');
+  panel.replaceChildren();
+  const rows=state.rows.slice(0,state.focus||state.rows.length).slice(-20);
+  element(panel,'h2','Hücumlar kimlerde yoğunlaştı? · '+teamName(state.side));
+  if(rows.length<20 || rows[0].rally.setNumber!==rows.at(-1).rally.setNumber) {
+    element(panel,'p','Karşılaştırma için aynı sette 20 ralli gerekli.');
+    return;
+  }
+  const pair=element(panel,'div','','pair'), players=[];
+  for(const part of [rows.slice(0,10),rows.slice(10)]) {
+    const stat=attackConcentration(part,state.side);
+    const card=element(pair,'div','');
+    element(card,'h3','#'+part[0].rally.sequence+'–'+part.at(-1).rally.sequence);
+    if(!stat) {element(card,'p','— Hücum yok veya eksik kayıt var.');continue}
+    const meter=element(card,'progress','');
+    meter.max=1;
+    meter.value=stat.hhi;
+    meter.setAttribute('aria-label','Hücum yoğunlaşması');
+    element(card,'p','HHI '+stat.hhi.toFixed(2).replace('.',',')+' · '+stat.total+' hücum · Forma '+stat.players.join(', '));
+    players.push(JSON.stringify(stat.players));
+  }
+  if(players.length===2 && players[0]!==players[1]) element(panel,'b','Hücum eden oyuncular farklı. Değerleri doğrudan karşılaştırmayın.');
+  element(panel,'p','Oyuncu paylarının kareleri toplamı. Beş eşit pay 0,20, tek hücumcu 1,00. Az deneme ve taktik tercihler değeri değiştirebilir. Alarm üretmez.');
 }
