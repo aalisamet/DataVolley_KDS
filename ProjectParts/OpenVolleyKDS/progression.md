@@ -120,3 +120,5 @@ Bu bölüm ilk simülatör kabulünü kaydeder. Analiz ve gerçek DVW pilotları
 - [x] v2.23 · Seçili ralliye kadarki dört oran, son beş ve önceki tüm maçlarla karşılaştırılıyor. Nebraska için 21, 11 ve 3 maçlık tarih kesitleri sınandı.
 
 - [x] v2.24 · KDS seçili ralliye kadar alarmın durumunu, hücum payı farkını ve kaynakları gösteriyor.
+
+- [x] v2.25 · Üç inceleme görevini içeren taslakta beş düğme 390 ve 1366 px genişlikte Enter ile sınandı.

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OpenVolley · İnceleme taslağı</title>
+<style>
+body{margin:0;background:#eff4f8;color:#142744;font:16px/1.55 system-ui}
+header{background:#102441;color:#b4f6d7;padding:20px 6%;font-weight:750}
+main{width:min(92%,960px);margin:auto}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+article{padding:22px;border-radius:18px;background:white}h2{margin:0}strong{display:block;font-size:32px;color:#b32c40}
+button{background:#173758;color:white;padding:13px 16px;border:0;border-radius:9px;font:inherit;cursor:pointer;margin:3px}
+button[aria-pressed=true]{background:#07695a}output{display:block;padding:16px;background:#e2f5f1;border-radius:12px;margin-top:14px}
+</style>
+<header>◉ OpenVolley　 /　 v2.25 · Sabit örneklerle taslak</header>
+<main><h1>Önce neyi incelemeliyim?</h1>
+<section><article><h2>01　Hücum yükü</h2><p>2019 · #66 · Ev sahibi 02</p><strong>1/5 → 5/7</strong>
+<p>Ardışık iki 10 rallilik pencerede hücum payı 51,43 yüzde puan arttı. İki hatayı ayrı ayrı aç.</p>
+<button data-note="P6 · #65 · 02 hücum hatası. #58 ve #63 ile karşılaştır.">#65</button>
+<button data-note="P6 · #66 · 02 hücum hatası ve verim alarmı. 5 denemede doğrulanan blok kaybı yok.">#66</button>
+<output>Yük artışı hatanın nedenini göstermez.</output></article>
+<article><h2>02　Nebraska</h2><p>22 maç · Manşet hataları</p>
+<button data-note="P5 pasör konumudur. 22/234 hata, diğer rotasyonlarda 54/1.076.">P5</button>
+<button data-note="B5 servis bölgesidir. 179 eşleşen manşette 17 hata. P5 ile kesişim bilinmiyor.">B5</button>
+<output>Rotasyon ve saha bölgesinin paydalarını karşılaştır.</output>
+<h3>03　Örnek yeterli mi?</h3><button data-note="1/1 · Az veri. Tek temasla bu bölgeyi riskli ilan edemeyiz.">B3</button>
+<output>Bölgedeki gözlem sayısını aç.</output></article></section></main>
+<script>
+for(const b of document.querySelectorAll('button')) b.onclick=()=>{
+ let next=b.nextElementSibling;
+ while(next.tagName!=='OUTPUT') next=next.nextElementSibling;
+ next.textContent=b.dataset.note;
+ b.setAttribute('aria-pressed','true');
+ for(const other of document.querySelectorAll('button')) if(other!==b) other.removeAttribute('aria-pressed');
+};
+</script></html>

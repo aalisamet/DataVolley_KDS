@@ -193,3 +193,9 @@ Python analiz ve izleyici testleri, JS sözdizimi, Maven paketleme, HTTP ve Chro
 KDS seçili ralliye kadar alarmın durumunu, hücum payı farkını ve kaynakları gösteriyor.
 
 Python analiz ve izleyici testleri, JS sözdizimi, Maven paketleme, HTTP ve Chrome kabulü geçti. [Plan](../../../docs/V2-FINAL-PLAN.md)
+
+## v2.25 · 2026-12-20
+
+Üç inceleme görevini içeren taslakta beş düğme 390 ve 1366 px genişlikte Enter ile sınandı.
+
+Python analiz ve izleyici testleri, JS sözdizimi, Maven paketleme geçti. [Plan](../../../docs/V2-FINAL-PLAN.md)
