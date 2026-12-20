@@ -159,3 +159,7 @@ Python analiz ve izleyici testleri, Java paketleme ve acceptance.sh ile tam HTTP
 189 doğrulanmış arşiv maçı yerelde açıldı. Sabit modelle 29.790 ralli işlendi. Nebraska’nın 22 maçı, manşet hataları, P5 ve geçmişten hata rallisine dönüş doğrulandı.
 
 Python analiz ve izleyici testleri, Java paketleme ve acceptance.sh ile tam HTTP ve Chrome kabulü geçti. [Plan](../../../docs/V2-PLAN.md)
+
+## v2.19 · 2026-12-20
+
+[Final planı](../../../docs/V2-FINAL-PLAN.md) oluşturuldu. Yerel 189 maçta 135 takım kimliği ve 26.845 bölge kodlu servis–manşet çifti sayıldı. Uygulama v2.18 olarak korundu.

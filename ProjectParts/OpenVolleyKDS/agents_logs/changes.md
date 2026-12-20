@@ -27,3 +27,7 @@ Feo yalnız Python izleyicisinde isteğe bağlı model seçimi ve kanıt alanlar
 ## v2.01 · 2026-12-15
 
 Feo DataVolley sınırıyla dört P0, dört koşullu P1 ve veri yeterliliğine bağlı P2 kapsamını onayladı. [Sürüm planı](../../../docs/V2-PLAN.md) İngilizce commitlerde v2.01, v2.02 biçimini kullanır. Yeni servis veya proje taşıma kararı alınmadı.
+
+## v2.19 · 2026-12-20
+
+Feo mevcut maçlarla ilerlemeyi ve SRE çalışmalarını teslim sonrasına ayırmayı seçti. Profesyonel uzman gerektirmeyen değerlendirme ve anlaşılır ekran tasarımı planlandı. [Kapsam](../../../docs/V2-FINAL-PLAN.md)

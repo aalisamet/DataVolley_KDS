@@ -59,3 +59,7 @@ Bu bölüm simülatör sözleşmesinin üstüne eklenecek ürün davranışını
 [İki demo ve kurallar](../../Reports/V2-Rapor.md) · [Kabul kanıtı](../../ProjectParts/OpenVolleyKDS/reports/v2-validation.md)
 
 DataVolley modunda HOME 02 için 2019 maçının 66. rallisini açın. Yük, rotasyon, ortak ralliler ve koşullu temaslar Python izleyicisindeki `context.subjects` alanında bulunur. Pas için %80 eşleşme başlangıç varsayımıdır. Yük tek başına alarm üretmez. Java sözleşmesi korunur. Beş dosyalık pilot dışında yeni eğitim yapılmadı. Çok değişkenli model ve uzman değerlendirmesi açıktır.
+
+## v2.19 · Final sınırları
+
+[Final yol haritası](../../docs/V2-FINAL-PLAN.md) geçerli. Ücretli uzman ve yeni veri gerekmiyor. SRE teslim sonrasına bırakıldı. Gerçek veride betimsel bulgu, kontrollü deneyde tespit başarısı raporlanır. Arayüz değişikliği taslak aşamasında.
