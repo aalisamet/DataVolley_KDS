@@ -25,6 +25,10 @@ const ready = setInterval(() => {
       byId('historyRotation').value='';
       renderHistory();
     }
+    if (!byId("advice").textContent.includes("+51,43") || !byId("advice").textContent.includes("Yeni alarm")) throw Error("Evidence");
+    const sampleHit=dataFor("HOME").hits.find(h=>h.item.rally.sequence===66);
+    const at=n=>alarmAt([sampleHit],state.rows.slice(0,n));
+    if(at(65) || !at(66).active || at(state.rows.length).active) throw Error("Alarm lifecycle");
     const home = document.querySelector('[data-side=HOME]');
     const away = document.querySelector('[data-side=AWAY]');
     const first = document.querySelector('#alerts [data-team=HOME]');

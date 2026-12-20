@@ -417,10 +417,11 @@ function update(items) {
       link.textContent = rotation ? `#${rally.sequence} · ${team} P${rotation} · CUSUM ${cusum.toFixed(2)}`
         : `#${rally.sequence} · ${team} ${playerId} · Hücum verimi ${efficiency.toFixed(2)}`;
       byId('alerts').prepend(li);
-      if (!state.focus || !state.pinned) inspectRow(item, false,alert);
+
       state.alarms++;
     }
   }
+  if (!state.pinned) inspectRow(items.at(-1),false);
   const {rally} = items.at(-1);
   byId('homeScore').textContent = rally.scoreAfter.HOME;
   byId('awayScore').textContent = rally.scoreAfter.AWAY;
@@ -460,23 +461,61 @@ const codeCount = (list,code) => list.filter(t => t.evaluationCode === code).len
 const wins = list => list.filter(e => e.sideoutWon).length;
 const net = list => list.length ? number((codeCount(list,'#')-codeCount(list,'=')-codeCount(list,'/'))/list.length) : '—';
 
+function alarmAt(hits,rows,target) {
+  const key=a=>JSON.stringify([a.type,a.evidence.team,a.evidence.playerId,a.evidence.rotation]);
+  const latest=new Map(), starts=new Map();
+  for(const row of rows) for(const a of row.analysis.assessments) latest.set(key(a),{row,a});
+  const end=rows.at(-1)?.rally;
+  for(const hit of hits) if(hit.item.rally.sequence<=end?.sequence) starts.set(key(hit.a),hit);
+  const candidates=[];
+  for(const [id,hit] of starts) {
+    const point=latest.get(id);
+    const status=hit.item.rally.setNumber!==end.setNumber ? 'Set kapandı' :
+      hit.item.rally.sequence===end.sequence ? 'Yeni alarm' :
+      !point || (hit.a.evidence.playerId && point.row.rally.sequence!==end.sequence) ? 'Güncel veri yetersiz' :
+      point.a.conditionMet ? 'İhlal sürüyor' : 'Alarm kapandı';
+    const active=['Yeni alarm','İhlal sürüyor'].includes(status);
+    candidates.push({...hit,status,active,point,selected:target && id===key(target)});
+  }
+  return candidates.sort((x,y)=>Number(y.active)-Number(x.active) ||
+    Number(!!y.selected)-Number(!!x.selected) || y.item.rally.sequence-x.item.rally.sequence)[0];
+}
+
 function advice(data) {
   const own = data.side === state.side;
   const card = element(byId('advice'),'article','',tone(data.side));
-  const selected = data.hits.find(h => h.item.rally.sequence === state.focus && (!state.target ||
-    (state.target.type===h.a.type && state.target.evidence.team===h.a.evidence.team &&
-     state.target.evidence.playerId===h.a.evidence.playerId && state.target.evidence.rotation===h.a.evidence.rotation)));
-  const hit = selected || data.hits.at(-1);
-  element(card,'small',(own ? 'TAKIMIM · RİSK' : 'RAKİP · FIRSAT')+'   /   '+teamName(data.side));
+  const until=state.focus||state.rows.length;
+  const hit=alarmAt(data.hits,state.rows.slice(0,until),state.target);
+  element(card,'small',(own ? 'TAKIMIM · RİSK' : 'RAKİP · FIRSAT')+' / '+teamName(data.side)+' · #'+until);
   if (!hit) {
     element(card,'h3','Henüz alarm yok');
     element(card,'p','Yeterli gözlem ve eşik aşımı bekleniyor.');
     return;
   }
-  const {a,item} = hit, e = a.evidence;
-  const subject = item.context?.subjects.find(s => s.alarmId && s.team === data.side &&
+  const {a,item,status,active,point} = hit, e = a.evidence;
+  const observed=active && point ? point.row : item;
+  const subject = observed.context?.subjects.find(s => s.team === data.side &&
     (e.rotation ? e.rotation === s.rotation : e.playerId === s.playerId));
-  element(card,'h3',e.rotation ? 'P'+e.rotation+' · Side-out düşüşü' : 'Forma '+e.playerId+' · Hücum verimi düştü');
+  element(card,'h3',status+' · '+(e.rotation ? 'P'+e.rotation+' karşılama' : 'Forma '+e.playerId+' hücum verimi'));
+  if (!active) {
+    element(card,'p','Geçmiş kayıt. Güncel öneri üretilmedi.');
+    element(card,'button','Kaydı aç #'+item.rally.sequence).onclick=()=>inspectRow(item,true,a);
+    return;
+  }
+  if(subject?.share) {
+    const {current:c,previous:p}=subject.share;
+    if(c.rate!=null && p.rate!=null) {
+      const d=(c.rate-p.rate)*100;
+      element(card,'p','Hücum payı · 10’ar ralli · '+p.player+'/'+p.team+' → '+c.player+'/'+c.team+
+        ' ('+(d>0?'+':'')+d.toFixed(2).replace('.',',')+' yüzde puan)');
+    }
+    const blocks=subject.blocks;
+    if(blocks.attempts) element(card,'small','Doğrulanmış blok kaybı '+blocks.confirmed.length+'/'+blocks.attempts+' · Neden kesinleşmedi.');
+    const refs=element(card,'div','','bar');
+    for(const n of subject.rallies.filter(n=>n<=until)) jump(refs,n);
+  }
+  if(own && state.archived) element(card,'p','Önceki maçlarda takımın '+(e.rotation?'manşet':'hücum')+
+    ' hata oranı · '+priorRate(priorFor(state.archived,data.side),e.rotation?'reception':'attack'));
   const review = subject?.guidance.review || [];
   const adviceText = review.join(' ') || (e.rotation ? 'Bu rotasyondaki servis karşılama düzenini inceleyin.' : 'Hücum öncesindeki manşet ve pas dizisini karşılaştırın.');
   element(card,'p',own ? adviceText : (e.rotation
@@ -484,9 +523,9 @@ function advice(data) {
     : 'Rakibin bu oyuncuya verdiği pasları ve hücum sonuçlarını kendi blok düzeninizle karşılaştırın.'));
   if (!own) element(card,'small','Rakip değerlendirmesi · Alarm verisine dayalı inceleme');
   const footer = element(card,'div','','bar');
-  element(footer,'span',e.rotation ? 'CUSUM '+number(e.cusum)+' > '+number(e.threshold) :
-    e.attempts+' hücum · Verim '+number(e.efficiency));
-  const action = element(footer,'button',(selected ? 'Seçili' : 'Son alarm')+' #'+item.rally.sequence+' ↗');
+  element(footer,'span','Başlangıç · '+(e.rotation ? 'CUSUM '+number(e.cusum)+' > '+number(e.threshold) :
+    e.attempts+' hücum · Verim '+number(e.efficiency)));
+  const action = element(footer,'button','Başlangıç'+' #'+item.rally.sequence+' ↗');
   action.onclick = () => inspectRow(item,true,a);
 }
 

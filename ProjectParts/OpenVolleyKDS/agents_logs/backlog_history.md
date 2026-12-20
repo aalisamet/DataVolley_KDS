@@ -187,3 +187,9 @@ Python analiz ve izleyici testleri, JS sözdizimi, Maven paketleme, HTTP ve Chro
 Seçili ralliye kadarki dört oran, son beş ve önceki tüm maçlarla karşılaştırılıyor. Nebraska için 21, 11 ve 3 maçlık tarih kesitleri sınandı.
 
 Python analiz ve izleyici testleri, JS sözdizimi, Maven paketleme, HTTP ve Chrome kabulü geçti. [Plan](../../../docs/V2-FINAL-PLAN.md)
+
+## v2.24 · 2026-12-20
+
+KDS seçili ralliye kadar alarmın durumunu, hücum payı farkını ve kaynakları gösteriyor.
+
+Python analiz ve izleyici testleri, JS sözdizimi, Maven paketleme, HTTP ve Chrome kabulü geçti. [Plan](../../../docs/V2-FINAL-PLAN.md)
