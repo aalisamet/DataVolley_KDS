@@ -62,3 +62,11 @@ class ArchiveTests(unittest.TestCase):
             if meta['warnings']:
                 rows = Replay(self.folder,key,1).rows
                 self.assertTrue(all(not r['setterPositionBefore'] and r['rotationExclusion'] for r in rows))
+
+    def test_strict_cutoff(self):
+        from archive import prior_matches
+        records = [dict(date='2019-09-'+d, id=i, teams=[dict(code='US-98')])
+                   for i,d in enumerate(['14','13','14','15'])]
+        self.assertEqual(prior_matches(records,'US-98','2019-09-14'),[records[1]])
+        self.assertFalse(prior_matches(records,'DE-98','2019-09-14'))
+        self.assertFalse(prior_matches(records,'US-98','2019-09-13'))

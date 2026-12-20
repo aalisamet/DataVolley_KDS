@@ -163,3 +163,9 @@ Python analiz ve izleyici testleri, Java paketleme ve acceptance.sh ile tam HTTP
 ## v2.19 · 2026-12-20
 
 [Final planı](../../../docs/V2-FINAL-PLAN.md) oluşturuldu. Yerel 189 maçta 135 takım kimliği ve 26.845 bölge kodlu servis–manşet çifti sayıldı. Uygulama v2.18 olarak korundu.
+
+## v2.20 · 2026-12-20
+
+Aynı gün ve gelecek kayıtlarını dışlayan kesit ile olay eşleştirme, gecikme ve toparlanma kuralları sabitlendi.
+
+Python analiz ve izleyici testleri, JS sözdizimi, Maven paketleme, pilot tekrarı geçti. [Plan](../../../docs/V2-FINAL-PLAN.md)

@@ -107,3 +107,11 @@ def install(source, folder):
         checked_bytes(path,entry)
         installed += 1
     return installed
+
+
+def prior_matches(records, code, cutoff):
+    """Only earlier dates. Multiple fixtures on the same day have no known order."""
+    from datetime import date
+    limit = date.fromisoformat(cutoff)
+    return sorted((r for r in records if date.fromisoformat(r['date']) < limit
+                   and any(t['code']==code for t in r['teams'])), key=lambda r:(r['date'],r['id']))
