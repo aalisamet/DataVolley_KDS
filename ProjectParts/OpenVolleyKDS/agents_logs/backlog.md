@@ -4,7 +4,6 @@
 
 | Sürüm | İş |
 |---|---|
-| v2.31 | Takım seçimi |
 | v2.32 | Oyuncu merkezi |
 [Uygulama ve kabul ayrıntıları](../../../docs/V2-PLAN.md)
 

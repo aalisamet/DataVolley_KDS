@@ -669,7 +669,13 @@ byId('latest').onclick=()=>{
   state.pinned=false;
   if(state.rows.length) inspectRow(state.rows.at(-1),false);
 };
-byId('settings').onclick=()=>byId('config').showModal();
+byId('settings').onclick=()=>{
+  if(!byId('archiveFilter').value || byId('archiveFilter').value==='all'){
+    byId('archiveFilter').value='';
+    filterArchive();
+  }
+  byId('config').showModal();
+};
 byId('close').onclick=()=>byId('config').close();
 for (const b of byId('side').children) b.onclick=()=>{
   state.side=b.dataset.side;
@@ -691,7 +697,12 @@ dashboard();
 
 function sourceChanged() {
   const real = byId('source').value === 'DATAVOLLEY';
-  byId('archiveLabel').hidden=!real || !archiveRows.length;
+  byId('archiveLabel').hidden=!real;
+  byId('homeLabel').hidden=byId('awayLabel').hidden=real;
+  const home=byId('simHome').value, away=byId('simAway');
+  for(const opt of away.options) opt.disabled=opt.value===home;
+  if(away.value===home) away.value=[...away.options].find(o=>!o.disabled).value;
+  byId('pilot').disabled=!real || !byId('pilot').value;
   byId('pilotLabel').hidden = byId('modelLabel').hidden = !real;
   const eligible = ['2019-03-01','2020-08-11'].includes(byId('pilot').value);
   for (const option of [...byId('model').options].slice(2)) option.disabled = !eligible;
@@ -700,7 +711,7 @@ function sourceChanged() {
   byId('seed').disabled = real;
   const issue = byId('pilot').selectedOptions[0]?.dataset.error;
   byId('notice').hidden = !real;
-  byId('notice').textContent = issue || (eligible ? 'Sabit ve öğrenilmiş yöntemleri aynı 10 ralliyle karşılaştırabilirsiniz.' : 'Öğrenilmiş seçenekler yalnız 2019 ve 2020 test maçlarında açılır.');
+  byId('notice').textContent = !byId('pilot').value ? 'Önce takımınızı seçin.' : issue || (eligible ? 'Sabit ve öğrenilmiş yöntemleri aynı 10 ralliyle karşılaştırabilirsiniz.' : 'Öğrenilmiş seçenekler yalnız 2019 ve 2020 test maçlarında açılır.');
   const archived=archiveById.get(byId('pilot').value);
   if (archived) byId('notice').textContent='Arşiv · Sabit veya demo modeli. '+
     (archived.warnings?'Rotasyon geçişi şüpheli, rotasyon analizi kapalı. ':'')+
@@ -723,7 +734,7 @@ const rankedTeams = [...teamRecords].sort((a,b)=>b[1].matches.length-a[1].matche
 let archiveJump = null;
 function openArchive(entry,n) {
   byId('source').value='DATAVOLLEY';
-  byId('archiveFilter').value='';
+  byId('archiveFilter').value=entry.team.code;
   filterArchive();
   byId('pilot').value=entry.row.id;
   if (byId('pilot').value !== entry.row.id) {
@@ -732,7 +743,7 @@ function openArchive(entry,n) {
   }
   byId('model').value='fixed';
   byId('interval').value=1;
-  state.side=entry.side;
+
   sourceChanged();
   archiveJump={n};
   try { byId('setup').requestSubmit(); } finally { archiveJump=null; }
@@ -894,15 +905,19 @@ function renderHistory() {
     for (const n of new Set(own[2])) element(actions,'button','#'+n).onclick=()=>openArchive(m,n);
   }
 }
+const matchOptions=[];
+const clubMatches=new Map();
 function filterArchive() {
   const code=byId('archiveFilter').value;
-  const allowed=new Set(teamRecords.get(code)?.matches.map(m=>m.row.id));
+  const allowed=clubMatches.get(code);
   const select=byId('pilot');
-  for (const opt of select.options) opt.hidden=!!code && !allowed.has(opt.value);
-  if (select.selectedOptions[0]?.hidden) select.value=[...select.options].find(o=>!o.hidden)?.value || '';
+  const options=matchOptions.filter(o=>code==='all' || allowed?.has(o.value));
+  select.replaceChildren(...options);
+  select.value=options.find(o=>!o.dataset.error)?.value || options[0]?.value || '';
   sourceChanged();
 }
 for (const [id,record] of rankedTeams) {
+  clubMatches.set(id,new Map(record.matches.map(m=>[m.row.id,m.side])));
   const label=record.name+' · '+record.matches.length+' maç';
   for (const select of ['historyTeam','archiveFilter']) byId(select).add(new Option(label,id));
 }
@@ -913,21 +928,28 @@ byId('historyNav').hidden=!archiveRows.length;
 byId('archiveCount').textContent=archiveRows.length+' araştırma maçı';
 renderHistory();
 
-byId('source').onchange = byId('pilot').onchange = sourceChanged;
+byId('simHome').onchange=byId('source').onchange = byId('pilot').onchange = sourceChanged;
 request('/dvw-matches').then(({items}) => {
   for (const {id,teams,error} of items) {
     const record=archiveById.get(id);
     const label=record ? record.date+' · '+record.group+(record.warnings?' · Rotasyon kapalı':'') : id;
     const option = new Option(label + ' · ' + teams.join(' – ') + (error ? ' · Kullanılamıyor' : ''), id);
     option.dataset.error = error || '';
-    byId('pilot').add(option);
+    matchOptions.push(option);
+    if(!record) teams.forEach((name,i)=>{
+      const code='pilot-'+id+'-'+i;
+      clubMatches.set(code,new Map([[id,i?'AWAY':'HOME']]));
+      byId('archiveFilter').add(new Option(name+' · Pilot '+id,code));
+    });
   }
+  byId('archiveFilter').add(new Option('Tüm maçlar · Gelişmiş','all'));
+  filterArchive();
   const available = items.some(x => x.id === '2019-03-01' && !x.error);
   byId('example').disabled = !available;
   byId('exampleNote').textContent = available
     ? '2019 · HOME 02 · Hücum yükünü, pasları ve blokları karşılaştırın. Simülasyon yalnız kontrollü test içindir.'
     : '2019 örneği eksik. İzleyici klasöründe python3 prepare_matches.py çalıştırın.';
-  byId('pilot').value = items.find(x => !x.error)?.id || items[0]?.id || '';
+
   sourceChanged();
   if (available && !state.run && !byId('config').open) byId('example').click();
   else if (!state.run) byId('status').textContent='Maç seç menüsünden kayıt veya simülasyon başlatın.';
@@ -946,7 +968,7 @@ let openingExample = false;
 byId('example').onclick = event => {
   event.preventDefault();
   byId('source').value = 'DATAVOLLEY';
-  byId('archiveFilter').value='';
+  byId('archiveFilter').value='all';
   filterArchive();
   byId('pilot').value = '2019-03-01';
   sourceChanged();
@@ -965,13 +987,20 @@ byId('setup').onsubmit = async (event) => {
   byId('status').textContent = 'Maç hazırlanıyor…';
   try {
     const real = byId('source').value === 'DATAVOLLEY';
+    const chosenClub=byId('archiveFilter').value;
     const intervalMs = Number(byId('interval').value);
     const config = real ? {source:'DATAVOLLEY',pilotId:byId('pilot').value,model:byId('model').value,intervalMs}
-      : {scenario:byId('scenario').value,seed:Number(byId('seed').value),intervalMs};
+      : {homeTeamId:byId('simHome').value,awayTeamId:byId('simAway').value,scenario:byId('scenario').value,seed:Number(byId('seed').value),intervalMs};
     const match = await request('/matches', {method:'POST', headers:{'Content-Type':'application/json'},
       body: JSON.stringify(config)});
     if (run !== state.run) return;
     const archived=archiveById.get(match.pilotId);
+    state.side=real && !example ? clubMatches.get(chosenClub)?.get(match.pilotId)||'HOME' : 'HOME';
+    if(archived && teamRecords.has(chosenClub) && byId('historyTeam').value!==chosenClub){
+      byId('historyTeam').value=chosenClub;
+      byId('historyBefore').value='';
+      renderHistory();
+    }
     const source = archived ? 'Arşiv · '+archived.group+' · '+archived.date+
       (archived.warnings?' · Rotasyon kapalı':'') : real ? 'DataVolley · ' + match.pilotId : 'Sentetik veri';
     const m = match.model;

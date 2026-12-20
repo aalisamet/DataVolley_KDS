@@ -20,9 +20,9 @@ class SimulatorClient:
         with urlopen(req, timeout=5) as result:
             return json.load(result)
 
-    def start(self, scenario, seed, interval_ms):
+    def start(self, scenario, seed, interval_ms, home='MAVI', away='KIRMIZI'):
         return self.request('/v1/simulations', dict(
-            scenario=scenario, seed=seed, intervalMs=interval_ms, rulesetId='INDOOR_DEMO_V1'))
+            homeTeamId=home, awayTeamId=away, scenario=scenario, seed=seed, intervalMs=interval_ms, rulesetId='INDOOR_DEMO_V1'))
 
     def page(self, match_id, after, limit=50):
         return self.request(f'/v1/matches/{quote(match_id, safe="")}/rallies?after={after}&limit={limit}')

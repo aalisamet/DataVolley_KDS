@@ -10,6 +10,9 @@ const ready = setInterval(() => {
     if (archiveRows.length === 189) {
       if (byId('pilot').options.length !== 194 || byId('historyRows').children.length !== 22 ||
           !byId('historyMetrics').textContent.includes('16 / 22')) throw Error('Archive summary');
+      byId("archiveFilter").value="US-98"; filterArchive();
+      if(byId("pilot").options.length!==22 || [...byId("pilot").options].some(o=>!o.text.includes("Nebraska"))) throw Error("Team filter");
+      byId("archiveFilter").value="all"; filterArchive();
       const nebraska=teamRecords.get('US-98').matches;
       for (const [date,n] of [['2019-12-14',21],['2019-11-02',11],['2019-09-14',3]]) {
         const m=nebraska.find(x=>x.row.date===date);
@@ -113,6 +116,7 @@ const ready = setInterval(() => {
     byId('settings').click();
     if (!byId('config').open) throw Error('Setup');
     byId('source').value = 'SIMULATOR';
+    byId('simHome').value='YESIL';byId('simAway').value='MAVI';
     sourceChanged();
     byId('scenario').value = 'ROTATION_SIDEOUT_SLUMP';
     byId('setup').requestSubmit();
@@ -120,6 +124,7 @@ const ready = setInterval(() => {
       if (!byId('status').textContent.includes('tamamlandı')) return;
       clearInterval(simulated);
       const hit = state.rows[5].analysis.alerts.find(a => a.evidence.rotation === 4);
+      if(byId("homeName").textContent!=="Yeşil Takım" || byId("awayName").textContent!=="Mavi Takım") throw Error("Synthetic clubs");
       if (byId('metrics').textContent.includes('5/7') || !byId('focusNote').textContent.includes('Simülasyon'))
         throw Error('Stale overview');
       if (!hit || hit.evidence.cusum !== 3 || state.model.id !== 'demo' ||

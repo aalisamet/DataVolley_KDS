@@ -132,3 +132,5 @@ Bu bölüm ilk simülatör kabulünü kaydeder. Analiz ve gerçek DVW pilotları
 - [x] v2.29 · Beş pilotla arşivsiz kabul ve tam arşiv kabulü, 2.500 kontrollü çalıştırmanın tekrarı, 16 sayfalık sunum ve canlı panelin iki genişlikte denetimi tamamlandı.
 
 - [x] v2.30 · 189 maçta kadro kimlikleri tarandı. Nebraska 16 profil, 352 kadro kaydı ve 2.598 hücum ile doğrulandı.
+
+- [x] v2.31 · Gerçek maçlar seçili takıma süzüldü. Pilot ve tüm maçlar korundu. Simülatörde üç hayali takım arasından iki farklı takım seçilebiliyor.

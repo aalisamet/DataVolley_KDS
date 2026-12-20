@@ -58,7 +58,12 @@ class Monitor(BaseHTTPRequestHandler):
             elif config.get('source', 'SIMULATOR') == 'SIMULATOR':
                 if mode != 'demo':
                     raise ValueError('Simülasyon yalnız demo modeli kullanır.')
-                match = self.server.client.start(config['scenario'], int(config['seed']), int(config['intervalMs']))
+                home, away = config.get('homeTeamId','MAVI'), config.get('awayTeamId','KIRMIZI')
+                allowed = ('MAVI','KIRMIZI','YESIL')
+                if home not in allowed or away not in allowed or home == away:
+                    raise ValueError('İki farklı hayali takım seçin.')
+                match = self.server.client.start(config['scenario'], int(config['seed']),
+                                                 int(config['intervalMs']), home, away)
             else:
                 raise ValueError('Bilinmeyen veri kaynağı.')
         except (ValueError, TypeError, KeyError) as exc:

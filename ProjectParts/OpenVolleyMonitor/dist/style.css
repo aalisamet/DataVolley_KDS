@@ -100,3 +100,6 @@ nav .navlinks,nav:has(#historyNav:not([hidden])) .navlinks{display:flex;order:3;
 nav .navlinks a:not([hidden]){display:block;flex:none;padding:10px 2px}
 .moment b{width:100%}#advice button{min-height:44px}.bar{flex-wrap:wrap}
 }
+#archiveLabel,#pilotLabel{grid-column:1/-1}
+#setup select{width:100%;text-overflow:ellipsis}
+#config{max-height:92dvh;overflow:auto}

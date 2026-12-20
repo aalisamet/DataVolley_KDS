@@ -38,6 +38,12 @@ class ReplayTest(unittest.TestCase):
         return self.request('matches', dict(source='DATAVOLLEY', pilotId=key,
                                             intervalMs=60000, **options))['matchId']
 
+    def test_invalid_clubs(self):
+        for opponent in ("MAVI", "REAL", None):
+            with self.assertRaises(HTTPError) as error:
+                self.request("matches", dict(scenario="NORMAL", seed=42, intervalMs=1, homeTeamId="MAVI", awayTeamId=opponent))
+            self.assertEqual(error.exception.code,400)
+
     def test_complete_matches(self):
         catalog = self.request('dvw-matches')['items']
         catalog = [row for row in catalog if row['id'] in FILES]

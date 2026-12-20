@@ -229,3 +229,9 @@ Python analiz ve izleyici testleri, JS sözdizimi, Maven paketleme, HTTP ve Chro
 189 maçta kadro kimlikleri tarandı. Nebraska 16 profil, 352 kadro kaydı ve 2.598 hücum ile doğrulandı.
 
 Python analiz ve izleyici testleri, JS sözdizimi, Maven paketleme, HTTP ve Chrome kabulü geçti. [Plan](../../../docs/V2-PLAYER-PLAN.md)
+
+## v2.31 · 2026-12-20
+
+Gerçek maçlar seçili takıma süzüldü. Pilot ve tüm maçlar korundu. Simülatörde üç hayali takım arasından iki farklı takım seçilebiliyor.
+
+Python analiz ve izleyici testleri, JS sözdizimi, Maven paketleme, HTTP ve Chrome kabulü geçti. [Plan](../../../docs/V2-PLAYER-PLAN.md)
