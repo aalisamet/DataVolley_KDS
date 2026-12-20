@@ -112,3 +112,5 @@ Bu bölüm ilk simülatör kabulünü kaydeder. Analiz ve gerçek DVW pilotları
 - [x] v2.19 · [Mevcut verilerle final yol haritası](../../docs/V2-FINAL-PLAN.md) ve v2.20–29 kabul ölçütleri hazır. Uygulama değişmedi.
 
 - [x] v2.20 · Aynı gün ve gelecek kayıtlarını dışlayan kesit ile olay eşleştirme, gecikme ve toparlanma kuralları sabitlendi.
+
+- [x] v2.21 · Ortak tohumlarla 2.500 kontrollü çalıştırma yapıldı. %25 düşüşte fark yöntemi 83/100 olayı yakaladı, kontrolde 100 fırsatta 4,12 alarm üretti.

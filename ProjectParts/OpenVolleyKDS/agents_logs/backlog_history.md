@@ -169,3 +169,9 @@ Python analiz ve izleyici testleri, Java paketleme ve acceptance.sh ile tam HTTP
 Aynı gün ve gelecek kayıtlarını dışlayan kesit ile olay eşleştirme, gecikme ve toparlanma kuralları sabitlendi.
 
 Python analiz ve izleyici testleri, JS sözdizimi, Maven paketleme, pilot tekrarı geçti. [Plan](../../../docs/V2-FINAL-PLAN.md)
+
+## v2.21 · 2026-12-20
+
+Ortak tohumlarla 2.500 kontrollü çalıştırma yapıldı. %25 düşüşte fark yöntemi 83/100 olayı yakaladı, kontrolde 100 fırsatta 4,12 alarm üretti.
+
+Python analiz ve izleyici testleri, JS sözdizimi, Maven paketleme geçti. [Plan](../../../docs/V2-FINAL-PLAN.md)

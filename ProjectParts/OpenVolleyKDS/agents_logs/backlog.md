@@ -6,7 +6,6 @@
 
 | Sürüm | Öncelik ve bağımlılık | Çıktı | Kapanış koşulu |
 |---|---|---|---|
-| v2.21 | P0 · 20 | Bilinen değişimlerle dedektör karşılaştırması | Aynı girdide sabit, fark ve olabilirlik CUSUM ile iki hücum yöntemi tekrarlanabilir. Kontrol ve kaçırılan olaylar raporlanır. |
 | v2.22 | P0 · 20 | Servis bölgesi ve manşet hata haritası | Hacim ve hata oranı ayrı. Hücreden kaynak ralliye gidilir. Nebraska örnekleri tutar. |
 | v2.23 | P0 · 20, 22 | Geçmiş maçla karşılaştırma ve tekrar | Ev/deplasman değişimi kimliği bozmaz. P5 ve B5 ayrı, referans ve tarih ekranda görünür. |
 | v2.24 | P0 · 21–23 | KDS açıklama kartları | Gözlem, geçmiş, karşı bulgu, örneklem ve inceleme eylemi kaynaklarla gösterilir. |

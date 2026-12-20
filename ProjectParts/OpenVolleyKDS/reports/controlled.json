@@ -1,0 +1,787 @@
+{
+  "control": {
+    "rotationFixed": {
+      "tp": 0,
+      "fp": 34,
+      "fn": 0,
+      "unavailable": 0,
+      "opportunities": 6000,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "extraPer100": 0.5666666666666667,
+      "delay": {
+        "n": 0,
+        "median": null,
+        "p90": null
+      },
+      "opportunityDelay": {
+        "n": 0,
+        "median": null,
+        "p90": null
+      },
+      "recovery": {
+        "n": 0,
+        "median": null,
+        "p90": null
+      },
+      "recallCI": [
+        null,
+        null
+      ],
+      "extraRateSE": 0.1575271875417536
+    },
+    "difference": {
+      "tp": 0,
+      "fp": 247,
+      "fn": 0,
+      "unavailable": 0,
+      "opportunities": 6000,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "extraPer100": 4.116666666666666,
+      "delay": {
+        "n": 0,
+        "median": null,
+        "p90": null
+      },
+      "opportunityDelay": {
+        "n": 0,
+        "median": null,
+        "p90": null
+      },
+      "recovery": {
+        "n": 0,
+        "median": null,
+        "p90": null
+      },
+      "recallCI": [
+        null,
+        null
+      ],
+      "extraRateSE": 0.31198920094119953
+    },
+    "likelihood": {
+      "tp": 0,
+      "fp": 294,
+      "fn": 0,
+      "unavailable": 0,
+      "opportunities": 6000,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "extraPer100": 4.9,
+      "delay": {
+        "n": 0,
+        "median": null,
+        "p90": null
+      },
+      "opportunityDelay": {
+        "n": 0,
+        "median": null,
+        "p90": null
+      },
+      "recovery": {
+        "n": 0,
+        "median": null,
+        "p90": null
+      },
+      "recallCI": [
+        null,
+        null
+      ],
+      "extraRateSE": 0.33985208375523046
+    },
+    "attackFixed": {
+      "tp": 0,
+      "fp": 67,
+      "fn": 0,
+      "unavailable": 0,
+      "opportunities": 11100,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "extraPer100": 0.6036036036036037,
+      "delay": {
+        "n": 0,
+        "median": null,
+        "p90": null
+      },
+      "opportunityDelay": {
+        "n": 0,
+        "median": null,
+        "p90": null
+      },
+      "recovery": {
+        "n": 0,
+        "median": null,
+        "p90": null
+      },
+      "recallCI": [
+        null,
+        null
+      ],
+      "extraRateSE": 0.08303921603685757
+    },
+    "attackLearned": {
+      "tp": 0,
+      "fp": 352,
+      "fn": 0,
+      "unavailable": 0,
+      "opportunities": 11100,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "extraPer100": 3.171171171171171,
+      "delay": {
+        "n": 0,
+        "median": null,
+        "p90": null
+      },
+      "opportunityDelay": {
+        "n": 0,
+        "median": null,
+        "p90": null
+      },
+      "recovery": {
+        "n": 0,
+        "median": null,
+        "p90": null
+      },
+      "recallCI": [
+        null,
+        null
+      ],
+      "extraRateSE": 0.1622127098901322
+    }
+  },
+  "mild": {
+    "rotationFixed": {
+      "tp": 19,
+      "fp": 47,
+      "fn": 81,
+      "unavailable": 0,
+      "opportunities": 6000,
+      "precision": 0.2878787878787879,
+      "recall": 0.19,
+      "f1": 0.2289156626506024,
+      "extraPer100": 0.7833333333333333,
+      "delay": {
+        "n": 19,
+        "median": 12,
+        "p90": 28
+      },
+      "opportunityDelay": {
+        "n": 19,
+        "median": 6,
+        "p90": 14
+      },
+      "recovery": {
+        "n": 18,
+        "median": 0,
+        "p90": 3
+      },
+      "recallCI": [
+        0.12,
+        0.27
+      ],
+      "extraRateSE": 0.18870311720318714
+    },
+    "difference": {
+      "tp": 68,
+      "fp": 227,
+      "fn": 32,
+      "unavailable": 0,
+      "opportunities": 6000,
+      "precision": 0.2305084745762712,
+      "recall": 0.68,
+      "f1": 0.34430379746835443,
+      "extraPer100": 3.783333333333333,
+      "delay": {
+        "n": 68,
+        "median": 10,
+        "p90": 28
+      },
+      "opportunityDelay": {
+        "n": 68,
+        "median": 5,
+        "p90": 14
+      },
+      "recovery": {
+        "n": 67,
+        "median": 0,
+        "p90": 3
+      },
+      "recallCI": [
+        0.58,
+        0.77
+      ],
+      "extraRateSE": 0.30964209454071334
+    },
+    "likelihood": {
+      "tp": 71,
+      "fp": 245,
+      "fn": 29,
+      "unavailable": 0,
+      "opportunities": 6000,
+      "precision": 0.22468354430379747,
+      "recall": 0.71,
+      "f1": 0.34134615384615385,
+      "extraPer100": 4.083333333333333,
+      "delay": {
+        "n": 71,
+        "median": 12,
+        "p90": 26
+      },
+      "opportunityDelay": {
+        "n": 71,
+        "median": 6,
+        "p90": 13
+      },
+      "recovery": {
+        "n": 68,
+        "median": 0,
+        "p90": 7
+      },
+      "recallCI": [
+        0.62,
+        0.79
+      ],
+      "extraRateSE": 0.28166472415802596
+    },
+    "attackFixed": {
+      "tp": 33,
+      "fp": 57,
+      "fn": 67,
+      "unavailable": 0,
+      "opportunities": 11100,
+      "precision": 0.36666666666666664,
+      "recall": 0.33,
+      "f1": 0.3473684210526316,
+      "extraPer100": 0.5135135135135135,
+      "delay": {
+        "n": 33,
+        "median": 20,
+        "p90": 34
+      },
+      "opportunityDelay": {
+        "n": 33,
+        "median": 20,
+        "p90": 34
+      },
+      "recovery": {
+        "n": 33,
+        "median": 0,
+        "p90": 1
+      },
+      "recallCI": [
+        0.24,
+        0.42
+      ],
+      "extraRateSE": 0.07494392038168798
+    },
+    "attackLearned": {
+      "tp": 77,
+      "fp": 309,
+      "fn": 23,
+      "unavailable": 0,
+      "opportunities": 11100,
+      "precision": 0.19948186528497408,
+      "recall": 0.77,
+      "f1": 0.3168724279835391,
+      "extraPer100": 2.7837837837837838,
+      "delay": {
+        "n": 77,
+        "median": 13,
+        "p90": 30
+      },
+      "opportunityDelay": {
+        "n": 77,
+        "median": 13,
+        "p90": 30
+      },
+      "recovery": {
+        "n": 77,
+        "median": 0,
+        "p90": 2
+      },
+      "recallCI": [
+        0.69,
+        0.85
+      ],
+      "extraRateSE": 0.16943818630866317
+    }
+  },
+  "moderate": {
+    "rotationFixed": {
+      "tp": 38,
+      "fp": 68,
+      "fn": 62,
+      "unavailable": 0,
+      "opportunities": 6000,
+      "precision": 0.3584905660377358,
+      "recall": 0.38,
+      "f1": 0.36893203883495146,
+      "extraPer100": 1.1333333333333333,
+      "delay": {
+        "n": 38,
+        "median": 14,
+        "p90": 32
+      },
+      "opportunityDelay": {
+        "n": 38,
+        "median": 7,
+        "p90": 16
+      },
+      "recovery": {
+        "n": 34,
+        "median": 0,
+        "p90": 27
+      },
+      "recallCI": [
+        0.29,
+        0.47
+      ],
+      "extraRateSE": 0.21952913593957152
+    },
+    "difference": {
+      "tp": 83,
+      "fp": 266,
+      "fn": 17,
+      "unavailable": 0,
+      "opportunities": 6000,
+      "precision": 0.23782234957020057,
+      "recall": 0.83,
+      "f1": 0.36971046770601335,
+      "extraPer100": 4.433333333333334,
+      "delay": {
+        "n": 83,
+        "median": 10,
+        "p90": 28
+      },
+      "opportunityDelay": {
+        "n": 83,
+        "median": 5,
+        "p90": 14
+      },
+      "recovery": {
+        "n": 79,
+        "median": 0,
+        "p90": 15
+      },
+      "recallCI": [
+        0.75,
+        0.9
+      ],
+      "extraRateSE": 0.2903421102169088
+    },
+    "likelihood": {
+      "tp": 79,
+      "fp": 256,
+      "fn": 21,
+      "unavailable": 0,
+      "opportunities": 6000,
+      "precision": 0.23582089552238805,
+      "recall": 0.79,
+      "f1": 0.3632183908045977,
+      "extraPer100": 4.266666666666667,
+      "delay": {
+        "n": 79,
+        "median": 10,
+        "p90": 24
+      },
+      "opportunityDelay": {
+        "n": 79,
+        "median": 5,
+        "p90": 12
+      },
+      "recovery": {
+        "n": 67,
+        "median": 1,
+        "p90": 17
+      },
+      "recallCI": [
+        0.71,
+        0.87
+      ],
+      "extraRateSE": 0.30366263991091424
+    },
+    "attackFixed": {
+      "tp": 57,
+      "fp": 80,
+      "fn": 43,
+      "unavailable": 0,
+      "opportunities": 11100,
+      "precision": 0.41605839416058393,
+      "recall": 0.57,
+      "f1": 0.4810126582278481,
+      "extraPer100": 0.7207207207207207,
+      "delay": {
+        "n": 57,
+        "median": 20,
+        "p90": 34
+      },
+      "opportunityDelay": {
+        "n": 57,
+        "median": 20,
+        "p90": 34
+      },
+      "recovery": {
+        "n": 57,
+        "median": 0,
+        "p90": 2
+      },
+      "recallCI": [
+        0.47,
+        0.67
+      ],
+      "extraRateSE": 0.09054394732064973
+    },
+    "attackLearned": {
+      "tp": 93,
+      "fp": 341,
+      "fn": 7,
+      "unavailable": 0,
+      "opportunities": 11100,
+      "precision": 0.21428571428571427,
+      "recall": 0.93,
+      "f1": 0.34831460674157305,
+      "extraPer100": 3.0720720720720722,
+      "delay": {
+        "n": 93,
+        "median": 10,
+        "p90": 27
+      },
+      "opportunityDelay": {
+        "n": 93,
+        "median": 10,
+        "p90": 27
+      },
+      "recovery": {
+        "n": 93,
+        "median": 0,
+        "p90": 3
+      },
+      "recallCI": [
+        0.88,
+        0.98
+      ],
+      "extraRateSE": 0.16943818630866317
+    }
+  },
+  "severe": {
+    "rotationFixed": {
+      "tp": 66,
+      "fp": 81,
+      "fn": 34,
+      "unavailable": 0,
+      "opportunities": 6000,
+      "precision": 0.4489795918367347,
+      "recall": 0.66,
+      "f1": 0.5344129554655871,
+      "extraPer100": 1.35,
+      "delay": {
+        "n": 66,
+        "median": 16,
+        "p90": 34
+      },
+      "opportunityDelay": {
+        "n": 66,
+        "median": 8,
+        "p90": 17
+      },
+      "recovery": {
+        "n": 45,
+        "median": 3,
+        "p90": 23
+      },
+      "recallCI": [
+        0.57,
+        0.75
+      ],
+      "extraRateSE": 0.21147629234082538
+    },
+    "difference": {
+      "tp": 88,
+      "fp": 241,
+      "fn": 12,
+      "unavailable": 0,
+      "opportunities": 6000,
+      "precision": 0.2674772036474164,
+      "recall": 0.88,
+      "f1": 0.41025641025641024,
+      "extraPer100": 4.016666666666667,
+      "delay": {
+        "n": 88,
+        "median": 8,
+        "p90": 22
+      },
+      "opportunityDelay": {
+        "n": 88,
+        "median": 4,
+        "p90": 11
+      },
+      "recovery": {
+        "n": 76,
+        "median": 3,
+        "p90": 33
+      },
+      "recallCI": [
+        0.81,
+        0.94
+      ],
+      "extraRateSE": 0.28138566063540504
+    },
+    "likelihood": {
+      "tp": 77,
+      "fp": 207,
+      "fn": 23,
+      "unavailable": 0,
+      "opportunities": 6000,
+      "precision": 0.2711267605633803,
+      "recall": 0.77,
+      "f1": 0.4010416666666667,
+      "extraPer100": 3.45,
+      "delay": {
+        "n": 77,
+        "median": 8,
+        "p90": 20
+      },
+      "opportunityDelay": {
+        "n": 77,
+        "median": 4,
+        "p90": 10
+      },
+      "recovery": {
+        "n": 52,
+        "median": 7,
+        "p90": 27
+      },
+      "recallCI": [
+        0.67,
+        0.84
+      ],
+      "extraRateSE": 0.2998830673721355
+    },
+    "attackFixed": {
+      "tp": 83,
+      "fp": 149,
+      "fn": 17,
+      "unavailable": 0,
+      "opportunities": 11100,
+      "precision": 0.3577586206896552,
+      "recall": 0.83,
+      "f1": 0.5,
+      "extraPer100": 1.3423423423423424,
+      "delay": {
+        "n": 83,
+        "median": 16,
+        "p90": 29
+      },
+      "opportunityDelay": {
+        "n": 83,
+        "median": 16,
+        "p90": 29
+      },
+      "recovery": {
+        "n": 83,
+        "median": 0,
+        "p90": 3
+      },
+      "recallCI": [
+        0.76,
+        0.9
+      ],
+      "extraRateSE": 0.12314975441595026
+    },
+    "attackLearned": {
+      "tp": 97,
+      "fp": 361,
+      "fn": 3,
+      "unavailable": 0,
+      "opportunities": 11100,
+      "precision": 0.21179039301310043,
+      "recall": 0.97,
+      "f1": 0.34767025089605735,
+      "extraPer100": 3.2522522522522523,
+      "delay": {
+        "n": 97,
+        "median": 9,
+        "p90": 21
+      },
+      "opportunityDelay": {
+        "n": 97,
+        "median": 9,
+        "p90": 21
+      },
+      "recovery": {
+        "n": 97,
+        "median": 0,
+        "p90": 5
+      },
+      "recallCI": [
+        0.93,
+        1.0
+      ],
+      "extraRateSE": 0.15145217620259016
+    }
+  },
+  "gradual": {
+    "rotationFixed": {
+      "tp": 16,
+      "fp": 45,
+      "fn": 84,
+      "unavailable": 0,
+      "opportunities": 6000,
+      "precision": 0.26229508196721313,
+      "recall": 0.16,
+      "f1": 0.19875776397515527,
+      "extraPer100": 0.75,
+      "delay": {
+        "n": 16,
+        "median": 16,
+        "p90": 36
+      },
+      "opportunityDelay": {
+        "n": 16,
+        "median": 8,
+        "p90": 18
+      },
+      "recovery": {
+        "n": 15,
+        "median": 1,
+        "p90": 23
+      },
+      "recallCI": [
+        0.09,
+        0.23
+      ],
+      "extraRateSE": 0.16131996215842867
+    },
+    "difference": {
+      "tp": 68,
+      "fp": 238,
+      "fn": 32,
+      "unavailable": 0,
+      "opportunities": 6000,
+      "precision": 0.2222222222222222,
+      "recall": 0.68,
+      "f1": 0.33497536945812806,
+      "extraPer100": 3.966666666666667,
+      "delay": {
+        "n": 68,
+        "median": 14,
+        "p90": 32
+      },
+      "opportunityDelay": {
+        "n": 68,
+        "median": 7,
+        "p90": 16
+      },
+      "recovery": {
+        "n": 66,
+        "median": 0,
+        "p90": 9
+      },
+      "recallCI": [
+        0.59,
+        0.76
+      ],
+      "extraRateSE": 0.30408738185342243
+    },
+    "likelihood": {
+      "tp": 71,
+      "fp": 260,
+      "fn": 29,
+      "unavailable": 0,
+      "opportunities": 6000,
+      "precision": 0.21450151057401812,
+      "recall": 0.71,
+      "f1": 0.3294663573085847,
+      "extraPer100": 4.333333333333333,
+      "delay": {
+        "n": 71,
+        "median": 14,
+        "p90": 28
+      },
+      "opportunityDelay": {
+        "n": 71,
+        "median": 7,
+        "p90": 14
+      },
+      "recovery": {
+        "n": 65,
+        "median": 1,
+        "p90": 17
+      },
+      "recallCI": [
+        0.62,
+        0.79
+      ],
+      "extraRateSE": 0.2939723678960656
+    },
+    "attackFixed": {
+      "tp": 39,
+      "fp": 60,
+      "fn": 61,
+      "unavailable": 0,
+      "opportunities": 11100,
+      "precision": 0.3939393939393939,
+      "recall": 0.39,
+      "f1": 0.39195979899497485,
+      "extraPer100": 0.5405405405405406,
+      "delay": {
+        "n": 39,
+        "median": 26,
+        "p90": 38
+      },
+      "opportunityDelay": {
+        "n": 39,
+        "median": 26,
+        "p90": 38
+      },
+      "recovery": {
+        "n": 39,
+        "median": 0,
+        "p90": 3
+      },
+      "recallCI": [
+        0.29,
+        0.48
+      ],
+      "extraRateSE": 0.08199103149157087
+    },
+    "attackLearned": {
+      "tp": 86,
+      "fp": 319,
+      "fn": 14,
+      "unavailable": 0,
+      "opportunities": 11100,
+      "precision": 0.2123456790123457,
+      "recall": 0.86,
+      "f1": 0.3405940594059406,
+      "extraPer100": 2.873873873873874,
+      "delay": {
+        "n": 86,
+        "median": 15,
+        "p90": 31
+      },
+      "opportunityDelay": {
+        "n": 86,
+        "median": 15,
+        "p90": 31
+      },
+      "recovery": {
+        "n": 86,
+        "median": 0,
+        "p90": 4
+      },
+      "recallCI": [
+        0.79,
+        0.92
+      ],
+      "extraRateSE": 0.16130805088881503
+    }
+  }
+}
