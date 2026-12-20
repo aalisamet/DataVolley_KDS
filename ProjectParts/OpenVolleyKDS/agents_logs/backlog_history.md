@@ -181,3 +181,9 @@ Python analiz ve izleyici testleri, JS sözdizimi, Maven paketleme geçti. [Plan
 Arşivde servis hacmi, karşılanan servis ve hata oranı haritaları ayrıldı. B5 için 17/179 ve 17 kaynak bağlantısı, B3 için az veri durumu sınandı.
 
 Python analiz ve izleyici testleri, JS sözdizimi, Maven paketleme, HTTP ve Chrome kabulü geçti. [Plan](../../../docs/V2-FINAL-PLAN.md)
+
+## v2.23 · 2026-12-20
+
+Seçili ralliye kadarki dört oran, son beş ve önceki tüm maçlarla karşılaştırılıyor. Nebraska için 21, 11 ve 3 maçlık tarih kesitleri sınandı.
+
+Python analiz ve izleyici testleri, JS sözdizimi, Maven paketleme, HTTP ve Chrome kabulü geçti. [Plan](../../../docs/V2-FINAL-PLAN.md)

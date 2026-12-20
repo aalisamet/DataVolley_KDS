@@ -6,7 +6,6 @@
 
 | Sürüm | Öncelik ve bağımlılık | Çıktı | Kapanış koşulu |
 |---|---|---|---|
-| v2.23 | P0 · 20, 22 | Geçmiş maçla karşılaştırma ve tekrar | Ev/deplasman değişimi kimliği bozmaz. P5 ve B5 ayrı, referans ve tarih ekranda görünür. |
 | v2.24 | P0 · 21–23 | KDS açıklama kartları | Gözlem, geçmiş, karşı bulgu, örneklem ve inceleme eylemi kaynaklarla gösterilir. |
 | v2.25 | P0 · 24 | Ekran prototipi ve kullanıcı anlatımı | Üç görev masaüstü ve mobil taslakta çalışır. Görsel yön değerlendirilir. |
 | v2.26 | P0 · 25, tasarım kararı | Mevcut JavaScript panelinin düzenlenmesi | Klavye, 390 ve 1366 piksel, kaynak ve takım geçişi, yetersiz veri testleri geçer. Mevcut tasarım korunursa aynı görevler mevcut ekranda iyileştirilir. |

@@ -311,6 +311,7 @@ function inspectRow({rally, analysis, context}, scroll = true, target = null) {
   if (scroll) state.pinned=true;
   state.focus=rally.sequence;
   state.target=target;
+  priorPanel();
   overview(rally, analysis, context, target);
   if (state.rows.length) {
     byId('plotSet').value=rally.setNumber;
@@ -490,6 +491,7 @@ function advice(data) {
 }
 
 function dashboard() {
+  priorPanel();
   const own = dataFor(state.side), rival = dataFor(opposite(state.side));
   for (const id of ['advice','kpis','comparison','rotationChart','players','sets']) byId(id).replaceChildren();
   for (const data of [own,rival]) advice(data);
@@ -689,6 +691,54 @@ function openArchive(entry,n) {
   byId('top').scrollIntoView();
 }
 
+function priorFor(match,side) {
+  const team=match?.teams[side==='HOME'?0:1];
+  return (teamRecords.get(team?.code)?.matches||[]).filter(m=>m.row.date<match.date);
+}
+
+function priorRate(matches,metric) {
+  const [errors,n]=matches.reduce(([a,b],m)=>{
+    const [x,y]=m.team.stats[metric];
+    return [a+x,b+y];
+  },[0,0]);
+  return n ? pct(errors,n)+' ('+errors+'/'+n+')' : 'Yetersiz veri';
+}
+
+function priorPanel() {
+  const panel=byId('prior');
+  panel.hidden=!state.archived;
+  panel.replaceChildren();
+  if(!state.archived) return;
+  const side=state.side, date=state.archived.date;
+  const matches=priorFor(state.archived,side);
+  const until=state.focus||state.rows.length;
+  const prefix=state.rows.slice(0,until).flatMap(x=>x.rally.touches)
+    .filter(t=>t.team===side && ['#','=','/','+','-','!'].includes(t.evaluationCode));
+  element(panel,'h2',teamName(side)+' · '+date+' öncesi '+matches.length+' maç');
+  element(panel,'p','Maç günü hariç · Seçili ralliye kadar gözlenen oranlar. Az sayıda temas güçlü bir sonuç vermez.');
+  const wrap=element(panel,'div','','table');
+  const table=element(wrap,'table','');
+  const header=table.createTHead().insertRow();
+  for (const label of ['Hata oranı','Bu maç · #'+until,'Son '+Math.min(5,matches.length)+' maç','Tüm geçmiş'])
+    element(header,'th',label);
+  const body=table.createTBody();
+  for (const [metric,skill] of [['reception','RECEPTION'],['serve','SERVE'],['attack','ATTACK'],['blocked','ATTACK']]) {
+    const observations=prefix.filter(t=>t.skill===skill);
+    const n=observations.length, errors=codeCount(observations,metric==='blocked'?'/':'=');
+    const row=body.insertRow();
+    for (const text of [historyLabels[metric],n?pct(errors,n)+' ('+errors+'/'+n+')':'—',
+                        priorRate(matches.slice(-5),metric),priorRate(matches,metric)]) row.insertCell().textContent=text;
+  }
+  element(panel,'button','Bu tarihten önceki maçları incele').onclick=()=>{
+    byId('historyTeam').value=state.archived.teams[side==='HOME'?0:1].code;
+    byId('historyBefore').value=date;
+    byId('historySkill').value='reception';
+    byId('historyRotation').value='';
+    renderHistory();
+    byId('history').scrollIntoView();
+  };
+}
+
 function regionMap(rows) {
   const mode=byId('regionMode').value, grid=byId('regionGrid'), refs=byId('regionRefs');
   grid.replaceChildren();
@@ -740,6 +790,7 @@ function renderHistory() {
   if (!record) return;
   const metric=byId('historySkill').value;
   const cutoff=byId('historyBefore').value;
+  byId('historyScope').textContent=cutoff ? cutoff+' öncesi · Aynı gün hariç' : 'Tam arşiv · Gelecek maçları içerebilir';
   const rows=record.matches.filter(m=>!cutoff || m.row.date<cutoff);
   regionMap(rows);
   const box=byId('historyMetrics'), table=byId('historyRows');
@@ -889,7 +940,7 @@ byId('setup').onsubmit = async (event) => {
     byId('timeline').replaceChildren();
     byId('quality').textContent = '';
     byId('skill').value = 'SERVE';
-    Object.assign(state, {real,rows:[],alarms:0,focus:null,target:null,pinned:false});
+    Object.assign(state, {real,archived,rows:[],alarms:0,focus:null,target:null,pinned:false});
     byId('overview').hidden=true;
     byId('mapSide').value='';
     byId('only').checked=false;

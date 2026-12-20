@@ -10,6 +10,11 @@ const ready = setInterval(() => {
     if (archiveRows.length === 189) {
       if (byId('pilot').options.length !== 194 || byId('historyRows').children.length !== 22 ||
           !byId('historyMetrics').textContent.includes('16 / 22')) throw Error('Archive summary');
+      const nebraska=teamRecords.get('US-98').matches;
+      for (const [date,n] of [['2019-12-14',21],['2019-11-02',11],['2019-09-14',3]]) {
+        const m=nebraska.find(x=>x.row.date===date);
+        if (priorFor(m.row,m.side).length!==n) throw Error('History cutoff');
+      }
       const b5=byId('regionGrid').querySelector('[data-zone="5"]');
       if (!b5.textContent.includes('17/179') || !byId('regionGrid').querySelector('[data-zone="3"]').textContent.includes('Az veri')) throw Error('Region coverage');
       b5.click();

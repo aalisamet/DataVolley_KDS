@@ -116,3 +116,5 @@ Bu bölüm ilk simülatör kabulünü kaydeder. Analiz ve gerçek DVW pilotları
 - [x] v2.21 · Ortak tohumlarla 2.500 kontrollü çalıştırma yapıldı. %25 düşüşte fark yöntemi 83/100 olayı yakaladı, kontrolde 100 fırsatta 4,12 alarm üretti.
 
 - [x] v2.22 · Arşivde servis hacmi, karşılanan servis ve hata oranı haritaları ayrıldı. B5 için 17/179 ve 17 kaynak bağlantısı, B3 için az veri durumu sınandı.
+
+- [x] v2.23 · Seçili ralliye kadarki dört oran, son beş ve önceki tüm maçlarla karşılaştırılıyor. Nebraska için 21, 11 ve 3 maçlık tarih kesitleri sınandı.

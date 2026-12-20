@@ -46,9 +46,10 @@
 <div class="bar"><select id="mapSide" aria-label="Harita takımı"><option value="">İki takım</option><option value="HOME">Ev sahibi</option><option value="AWAY">Konuk</option></select><small>Maç geneli</small></div>
 <div id="court" aria-label="Bölge dağılımı"></div><div id="cones"></div><p id="zoneNote">Sentetik hücum çıkışları</p></section>
 </div>
+<section id="prior" hidden></section>
 <section id="history" hidden>
 <div class="bar"><h2>Takım geçmişi · Tekrarlayan hatalar</h2><small id="archiveCount"></small></div>
-<p>Maç ekranından bağımsız arşiv incelemesi. ABD kayıtlarında maç yılı ve sezon bilgisi uyuşmuyor. Tarihler maç başlığından alınır.</p>
+<p><b id="historyScope"></b> · Maç ekranından bağımsız arşiv incelemesi. ABD kayıtlarında maç yılı ve sezon bilgisi uyuşmuyor. Tarihler maç başlığından alınır.</p>
 <div class="filters"><label>Takım<select id="historyTeam"></select></label>
 <label>Gösterge<select id="historySkill"><option value="reception">Manşet hatası</option><option value="serve">Servis hatası</option><option value="attack">Hücum hatası</option><option value="blocked">Blokta kalan</option></select></label>
 <label id="historyRotationLabel">Manşet rotasyonu<select id="historyRotation"><option value="">Tümü · Rakiple kıyasla</option><option value="1">P1 · Diğer rotasyonlarla kıyasla</option><option value="2">P2 · Diğer rotasyonlarla kıyasla</option><option value="3">P3 · Diğer rotasyonlarla kıyasla</option><option value="4">P4 · Diğer rotasyonlarla kıyasla</option><option value="5">P5 · Diğer rotasyonlarla kıyasla</option><option value="6">P6 · Diğer rotasyonlarla kıyasla</option></select></label>

@@ -40,6 +40,9 @@ class ArchiveTests(unittest.TestCase):
             self.skipTest('Optional archive not installed')
         matches = list(history(self.folder))
         self.assertEqual(len(matches),189)
+        from archive import prior_matches
+        for d,n in [('2019-12-14',21),('2019-11-02',11),('2019-09-14',3)]:
+            self.assertEqual(len(prior_matches(matches,'US-98',d)),n)
         observations = []
         splits = []
         for match in matches:
