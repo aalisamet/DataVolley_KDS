@@ -30,6 +30,18 @@ const ready = setInterval(() => {
     const at=n=>alarmAt([sampleHit],state.rows.slice(0,n));
     if(at(65) || !at(66).active || at(state.rows.length).active) throw Error("Alarm lifecycle");
     const home = document.querySelector('[data-side=HOME]');
+    for(const side of ['HOME','AWAY']){
+      const groups=phaseGroups(state.rows,side);
+      const recv=groups.flatMap(g=>g[0]), serve=groups.flatMap(g=>g[1]);
+      if(recv.length!==dataFor(side).rotations.length || !serve.length ||
+        recv.some(r=>r.servingTeam===side) || serve.some(r=>r.servingTeam!==side) ||
+        new Set([...recv,...serve]).size!==recv.length+serve.length) throw Error('Phase totals');
+    }
+    const invalid=[{servingTeam:null},{rotationExclusion:true},{setterPositionBefore:{}},{winnerTeam:null}];
+    if(phaseGroups(invalid.map(x=>({rally:{...state.rows[0].rally,...x}})),'HOME').flat(2).length) throw Error('Missing phase');
+    if(document.querySelectorAll('#phases td').length!==12) throw Error('Phase matrix');
+    document.querySelector('#phases button').click();
+    if(!document.querySelector('#phases .links button')) throw Error('Phase evidence');
     const away = document.querySelector('[data-side=AWAY]');
     const first = document.querySelector('#alerts [data-team=HOME]');
     const second = document.querySelector('#alerts [data-team=AWAY]');

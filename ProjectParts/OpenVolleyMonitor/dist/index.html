@@ -36,7 +36,7 @@
 <div class="headline"><div><p id="status" role="status">Maç kayıtları kontrol ediliyor…</p><h1>Maç analizi</h1></div>
 <div class="perspective"><small>Takımım</small><div class="switch" id="side"><button data-side="HOME" aria-pressed="true">Ev sahibi</button><button data-side="AWAY" aria-pressed="false">Konuk</button></div></div></div>
 <div class="score" id="scoreBar"><span id="matchScore"></span><b id="homeName">Ev sahibi</b><div><strong id="homeScore">0</strong><span id="set">Set 1</span><strong id="awayScore">0</strong></div><b id="awayName">Konuk</b><div id="sets"></div></div>
-<section class="coach"><div class="bar"><h2><i>✦</i> Antrenör önerileri</h2><span class="caption">KARAR DESTEK SİSTEMİ · V2.26</span></div>
+<section class="coach"><div class="bar"><h2><i>✦</i> Antrenör önerileri</h2><span class="caption">KARAR DESTEK SİSTEMİ · V2.27</span></div>
 <div class="moment"><b id="moment">Ralli bekleniyor</b><a href="#analysis">Kanıtı aç ↓</a><button id="latest">Son ralliye dön</button></div>
 <div id="advice">Maçtan gelen alarmlar burada açıklanacak.</div></section>
 <h2 class="scope">Maç geneli <small>· Alınan tüm ralliler</small></h2><div id="kpis"></div>
@@ -66,6 +66,7 @@
 <section><h2>Takım karşılaştırması</h2><p>Maç geneli · Takımım / Rakip</p><div id="comparison"></div></section>
 <section><h2>Servis karşılarken kazanılan sayılar</h2><p>Karşılarken kazanılan ralli / fırsat · Maç geneli</p><div id="rotationChart"></div></section>
 </div>
+<section id="phases"></section>
 <section><div class="bar"><h2>Hücum dağılımı</h2><small id="roster"></small></div>
 <div class="table"><table><thead><tr><th>Forma</th><th>Hücum payı</th><th>Deneme</th><th>Sayı</th><th>Hata</th><th>Blok</th><th>Verim</th><th>Alarm</th></tr></thead><tbody id="players"></tbody></table></div></section>
 <div class="split"><section id="trend" hidden><div class="filters"><h2>Alarm zaman çizelgesi</h2>
@@ -85,4 +86,4 @@
 <div><h3>Oyuncu · Kayan pencere</h3><p>Verim = (sayı − hata − blok) / hücum. En az beş deneme gerekir. Sabit kural −0,40 sınırını, öğrenilmiş kural beklenenden sapmayı kullanır. Yük değişimi tek başına alarm üretmez.</p></div></div></details>
 <details><summary>Doğrulama ve sınırlar</summary><p>V2 pilotu · 5 maç, 828 ralli, 826 rotasyon gözlemi, 1.141 hücum. Dokuz yöntem-maç çalıştırmasında 47 alarmın tümü kaynak ve öneri içerdi. Bu sayı saha doğruluğunu ölçmez. Öğrenilmiş modeller 2019 ve 2020 için geçmiş maçlarla ayarlandı. Uzman etiketi yok.</p>
 <p>Kırmızı kendi takımınızın hatalarını ve uyarılarını, yeşil rakibin hatalarını ve incelenebilecek performans düşüşlerini gösterir. Hücum ve servis hataları eşittir işaretiyle kodlanan temaslardan sayılır. Rakip alarmı kalıcı zayıflık anlamına gelmez. Sentetik veride ayrıntılı DVW ilişkileri hesaplanmaz.</p></details></section>
-<footer>OpenVolley KDS · v2.26 <a href="#top">Başa dön ↑</a></footer></main><script type="application/json" id="archiveData"><!--ARCHIVE--></script><script src="/app.js"></script></body></html>
+<footer>OpenVolley KDS · v2.27 <a href="#top">Başa dön ↑</a></footer></main><script type="application/json" id="archiveData"><!--ARCHIVE--></script><script src="/app.js"></script></body></html>

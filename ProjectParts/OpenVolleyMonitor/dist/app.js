@@ -532,6 +532,7 @@ function advice(data) {
 }
 
 function dashboard() {
+  renderPhases();
   priorPanel();
   const own = dataFor(state.side), rival = dataFor(opposite(state.side));
   for (const id of ['advice','kpis','comparison','rotationChart','players','sets']) byId(id).replaceChildren();
@@ -1026,3 +1027,45 @@ byId('setup').onsubmit = async (event) => {
   }
 };
 court();
+
+function phaseGroups(rows,side) {
+  const cells=Array.from({length:6},()=>[[],[]]);
+  for(const {rally:r} of rows) {
+    const pos=r.setterPositionBefore?.[side];
+    if(r.rotationExclusion || !Number.isInteger(pos) || pos<1 || pos>6 ||
+       !['HOME','AWAY'].includes(r.servingTeam) || !['HOME','AWAY'].includes(r.winnerTeam)) continue;
+    cells[pos-1][Number(r.servingTeam===side)].push(r);
+  }
+  return cells;
+}
+
+function renderPhases() {
+  const panel=byId('phases'), side=state.side;
+  panel.replaceChildren();
+  element(panel,'h2',teamName(side)+' · Rotasyon ve sayı kazanma');
+  const groups=phaseGroups(state.rows,side);
+  const n=groups.flat(2).length;
+  element(panel,'p',n?'Maç geneli · '+n+'/'+state.rows.length+' ralli · Kazanılan / oynanan. Kaynak için bir oran seçin.':
+    'Geçerli servis ve pasör konumu yok. İki faz da kapalı.');
+  if(!n) return;
+  const wrap=element(panel,'div','','table');
+  const table=element(wrap,'table','');
+  const head=table.createTHead().insertRow();
+  for(const label of ['Pasör','Karşılarken','Servis atarken']) element(head,'th',label);
+  const body=table.createTBody(), refs=element(panel,'div','','links');
+  groups.forEach((phases,i)=>{
+    const row=body.insertRow();
+    element(row,'th','P'+(i+1));
+    phases.forEach((rallies,j)=>{
+      const cell=row.insertCell();
+      if(!rallies.length) {cell.textContent='—';return}
+      const won=rallies.filter(r=>r.winnerTeam===side).length;
+      const button=element(cell,'button',pct(won,rallies.length)+' · '+won+'/'+rallies.length);
+      button.onclick=()=>{
+        refs.replaceChildren();
+        element(refs,'b','P'+(i+1)+(j?' servis':' karşılama'));
+        for(const r of rallies) jump(refs,r.sequence,'#'+r.sequence+(r.winnerTeam===side?' ✓':' ×'));
+      };
+    });
+  });
+}

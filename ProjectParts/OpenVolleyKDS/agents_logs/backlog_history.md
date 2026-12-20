@@ -205,3 +205,9 @@ Python analiz ve izleyici testleri, JS sözdizimi, Maven paketleme geçti. [Plan
 Seçili skor ile maç geneli ayrıldı. Mobil menü ve 390/1366 px klavye geçişleri canlı pilot ve arşivde doğrulandı.
 
 Python analiz ve izleyici testleri, JS sözdizimi, Maven paketleme, HTTP ve Chrome kabulü geçti. [Plan](../../../docs/V2-FINAL-PLAN.md)
+
+## v2.27 · 2026-12-20
+
+P1–P6 için servis ve karşılama kazanımları 12 hücrede ayrıldı. Eksikler dışlandı ve hücrelerden kaynaklara geçiş sınandı.
+
+Python analiz ve izleyici testleri, JS sözdizimi, Maven paketleme, HTTP ve Chrome kabulü geçti. [Plan](../../../docs/V2-FINAL-PLAN.md)

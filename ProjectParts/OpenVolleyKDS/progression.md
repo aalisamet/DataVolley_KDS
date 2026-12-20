@@ -124,3 +124,5 @@ Bu bölüm ilk simülatör kabulünü kaydeder. Analiz ve gerçek DVW pilotları
 - [x] v2.25 · Üç inceleme görevini içeren taslakta beş düğme 390 ve 1366 px genişlikte Enter ile sınandı.
 
 - [x] v2.26 · Seçili skor ile maç geneli ayrıldı. Mobil menü ve 390/1366 px klavye geçişleri canlı pilot ve arşivde doğrulandı.
+
+- [x] v2.27 · P1–P6 için servis ve karşılama kazanımları 12 hücrede ayrıldı. Eksikler dışlandı ve hücrelerden kaynaklara geçiş sınandı.
