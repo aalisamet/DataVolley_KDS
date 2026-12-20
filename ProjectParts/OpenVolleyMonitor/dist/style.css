@@ -85,3 +85,7 @@ td span.risk,td span.chance{display:block;font-weight:650}#analysis{overflow-wra
 #history .filters label{max-width:100%}#history .filters input{font-size:13px;padding:6px}
 #archiveLabel{grid-column:1/-1}
 @media(max-width:850px){#historyMetrics{grid-template-columns:1fr}#history .filters label:first-child{flex-basis:100%}#historyNav:not([hidden]){display:block}nav:has(#historyNav:not([hidden])) .navlinks{display:flex;font-size:11px}nav .navlinks a:not(#historyNav){display:none}}
+#regionGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;border-top:4px double #677a94;padding-top:4px}
+#regionGrid button{display:grid;text-align:center;color:var(--ink);font-size:12px;padding:6px;background:#edf0f4}
+#regionGrid button[aria-pressed=true]{outline:2px solid var(--accent)}#regionGrid strong{font-size:16px}
+#regionRefs{max-height:170px;overflow:auto;margin-top:10px}#regionRefs small{width:100%}

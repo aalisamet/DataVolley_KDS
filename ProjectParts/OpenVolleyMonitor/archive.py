@@ -79,7 +79,7 @@ def summary(path, key):
     if not rows or len(rows) != entry['rallies'] or rows[0]['matchId'] != entry['sha256']:
         raise ValueError('Arşiv özeti doğrulanamadı.')
     return dict(id=key, date=key[:10], group=entry['group'], warnings=entry['warnings'],
-                teams=[dict(code=entry['group']+'-'+code, name=name, stats=metrics(rows, side),
+                teams=[dict(code=entry['group']+'-'+code, name=name, stats=metrics(rows, side), zones=service_zones(rows,side),
                             rotations={} if entry['warnings'] else reception_splits(rows, side))
                        for (code,name),side in zip(names, ('HOME','AWAY'))])
 
@@ -115,3 +115,31 @@ def prior_matches(records, code, cutoff):
     limit = date.fromisoformat(cutoff)
     return sorted((r for r in records if date.fromisoformat(r['date']) < limit
                    and any(t['code']==code for t in r['teams'])), key=lambda r:(r['date'],r['id']))
+
+
+def service_zones(rows, side):
+    """Incoming serves. Count only immediate, same-possession receptions."""
+    cells = {str(i):dict(serves=[], receptions=[], errors=[]) for i in range(1,10)}
+    excluded = dict(noZone=0, serveError=0, untouchedAce=0, missing=0, unknown=0)
+    for row in rows:
+        ts = row['touches']
+        if not ts or ts[0]['skill']!='SERVE' or ts[0]['team']==side:
+            continue
+        serve = ts[0]
+        cell = cells.get(str(serve.get('endZone')))
+        if cell is None:
+            excluded['noZone'] += 1
+            continue
+        n = row['sequence']
+        cell['serves'].append(n)
+        if serve.get('evaluationCode')=='=':
+            excluded['serveError'] += 1
+        elif len(ts)<2 or ts[1]['team']!=side or ts[1]['skill']!='RECEPTION':
+            excluded['untouchedAce' if serve.get('evaluationCode')=='#' else 'missing'] += 1
+        elif ts[1].get('evaluationCode') not in ('#','=','/','+','-','!'):
+            excluded['unknown'] += 1
+        else:
+            cell['receptions'].append(n)
+            if ts[1]['evaluationCode']=='=':
+                cell['errors'].append(n)
+    return dict(cells=cells, excluded=excluded)

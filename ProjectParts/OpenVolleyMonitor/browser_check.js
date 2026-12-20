@@ -10,6 +10,10 @@ const ready = setInterval(() => {
     if (archiveRows.length === 189) {
       if (byId('pilot').options.length !== 194 || byId('historyRows').children.length !== 22 ||
           !byId('historyMetrics').textContent.includes('16 / 22')) throw Error('Archive summary');
+      const b5=byId('regionGrid').querySelector('[data-zone="5"]');
+      if (!b5.textContent.includes('17/179') || !byId('regionGrid').querySelector('[data-zone="3"]').textContent.includes('Az veri')) throw Error('Region coverage');
+      b5.click();
+      if (byId('regionRefs').querySelectorAll('button').length!==17) throw Error('Zone links');
       byId('historyRotation').value='5';
       renderHistory();
       if (!byId('historyMetrics').textContent.includes('22 / 234')) throw Error('P5');

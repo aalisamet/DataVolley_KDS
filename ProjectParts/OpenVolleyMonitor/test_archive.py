@@ -70,3 +70,14 @@ class ArchiveTests(unittest.TestCase):
         self.assertEqual(prior_matches(records,'US-98','2019-09-14'),[records[1]])
         self.assertFalse(prior_matches(records,'DE-98','2019-09-14'))
         self.assertFalse(prior_matches(records,'US-98','2019-09-13'))
+
+    def test_region_exclusions(self):
+        from archive import service_zones
+        serve=dict(team='AWAY',skill='SERVE',evaluationCode='#',endZone=5)
+        contact=dict(team='HOME',skill='RECEPTION',evaluationCode='=')
+        rows=[dict(sequence=i,touches=ts) for i,ts in enumerate([
+            [serve,contact],[serve],[dict(serve,endZone=None)],[dict(serve,evaluationCode='=')],
+            [serve,dict(contact,evaluationCode=None)]],1)]
+        result=service_zones(rows,'HOME')
+        self.assertEqual(result['cells']['5'],dict(serves=[1,2,4,5],receptions=[1],errors=[1]))
+        self.assertEqual(sum(result['excluded'].values()),4)

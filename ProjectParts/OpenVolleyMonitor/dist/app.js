@@ -689,12 +689,59 @@ function openArchive(entry,n) {
   byId('top').scrollIntoView();
 }
 
+function regionMap(rows) {
+  const mode=byId('regionMode').value, grid=byId('regionGrid'), refs=byId('regionRefs');
+  grid.replaceChildren();
+  refs.replaceChildren();
+  const totals = {};
+  const list = [4,3,2,7,8,9,5,6,1].map(z=>{
+    const cells=rows.map(m=>m.team.zones?.cells[z]).filter(Boolean);
+    const count=field=>cells.reduce((sum,c)=>sum+c[field].length,0);
+    const n=count('receptions'), errors=count('errors');
+    return {z,n,errors,value:mode==='errors' ? (n>=20 ? errors/n : null) : count(mode)};
+  });
+  for (const m of rows) for (const [key,n] of Object.entries(m.team.zones?.excluded||{}))
+    totals[key]=(totals[key]||0)+n;
+  const max=Math.max(...list.map(c=>c.value||0)) || 1;
+  for (const {z,n,errors,value} of list) {
+    const button=element(grid,'button','');
+    button.dataset.zone=z;
+    button.disabled=!rows.length;
+    element(button,'b','B'+z);
+    element(button,'strong',value==null ? 'Az veri' : mode==='errors'?pct(errors,n):value);
+    element(button,'span',mode==='errors'?errors+'/'+n:mode==='serves'?'servis':'manşet');
+    if (value!=null) button.style.background='rgba(66,84,215,'+(.035+.32*value/max)+')';
+    button.onclick=()=>{
+      refs.replaceChildren();
+      for(const other of grid.children) other.setAttribute('aria-pressed',other===button);
+      element(refs,'b','B'+z+' · '+byId('regionMode').selectedOptions[0].text);
+      let total=0;
+      for(const m of rows.slice().reverse()){
+        const ns=m.team.zones?.cells[z][mode]||[];
+        if(!ns.length)continue;
+        total+=ns.length;
+        const row=element(refs,'div','','links');
+        element(row,'small',m.row.date+' · '+m.opponent.name);
+        for(const n of ns) element(row,'button','#'+n).onclick=()=>openArchive(m,n);
+      }
+      if(!total)element(refs,'p','Bu seçimde kayıt yok.');
+    };
+  }
+  const limits=[10,20,30].map(t=>t+'+ temas · '+list.filter(c=>c.n>=t).length+' bölge');
+  byId('regionInfo').textContent='Oran için en az 20 manşet aranır. '+limits.join(' / ')+
+    '. Bölgesiz '+(totals.noZone||0)+' · Servis hatası '+(totals.serveError||0)+
+    ' · Manşetsiz ace '+(totals.untouchedAce||0)+' · Eşleşmeyen '+(totals.missing||0)+
+    ' · Bilinmeyen kod '+(totals.unknown||0)+'.';
+}
+byId('regionMode').onchange=renderHistory;
+
 function renderHistory() {
   const record=teamRecords.get(byId('historyTeam').value);
   if (!record) return;
   const metric=byId('historySkill').value;
   const cutoff=byId('historyBefore').value;
   const rows=record.matches.filter(m=>!cutoff || m.row.date<cutoff);
+  regionMap(rows);
   const box=byId('historyMetrics'), table=byId('historyRows');
   box.replaceChildren();
   table.replaceChildren();

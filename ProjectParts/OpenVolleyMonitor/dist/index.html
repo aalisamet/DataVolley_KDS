@@ -53,6 +53,10 @@
 <label>Gösterge<select id="historySkill"><option value="reception">Manşet hatası</option><option value="serve">Servis hatası</option><option value="attack">Hücum hatası</option><option value="blocked">Blokta kalan</option></select></label>
 <label id="historyRotationLabel">Manşet rotasyonu<select id="historyRotation"><option value="">Tümü · Rakiple kıyasla</option><option value="1">P1 · Diğer rotasyonlarla kıyasla</option><option value="2">P2 · Diğer rotasyonlarla kıyasla</option><option value="3">P3 · Diğer rotasyonlarla kıyasla</option><option value="4">P4 · Diğer rotasyonlarla kıyasla</option><option value="5">P5 · Diğer rotasyonlarla kıyasla</option><option value="6">P6 · Diğer rotasyonlarla kıyasla</option></select></label>
 <label>Bu tarihten önce<input id="historyBefore" type="date"></label></div>
+<div class="pair" id="regions"><div>
+<div class="bar"><h3>Servisin geldiği bölge</h3><select id="regionMode" aria-label="Bölge ölçümü"><option value="errors">Manşet hata oranı</option><option value="receptions">Manşet sayısı</option><option value="serves">Servis sayısı</option></select></div>
+<small>FİLE · Tüm rotasyonlar · Seçili takım ve tarih</small>
+<div id="regionGrid"></div></div><div><h3>Kaynak ralliler</h3><p>Bir B bölgesine dokunun. P rotasyonu pasör konumudur. Koyu ton daha yüksek değer gösterir.</p><small id="regionInfo"></small><div id="regionRefs"></div></div></div>
 <div id="historyMetrics"></div><p id="historyNote"></p>
 <div class="table"><table><thead><tr><th>Tarih</th><th>Rakip</th><th>Takım</th><th id="referenceHeading">Rakip oranı</th><th>Fark</th><th>Maç ve hata rallileri</th></tr></thead><tbody id="historyRows"></tbody></table></div>
 </section>
